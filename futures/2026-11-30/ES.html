@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ES price map — 2026-11-30</title>
+<script>if (window.self !== window.top) document.documentElement.classList.add("framed");</script>
+<link rel="stylesheet" href="../assets/report.css?v=b22695ca">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="crumbs">
+    <a href="../../index.html#futures/2026-11-30/ES">Trading Plans</a><span>/</span><span>Futures · Mon, Nov 30, 2026</span>
+    <nav class="sib" aria-label="Products"><a href="ES.html" aria-current="page">ES</a><a href="NQ.html">NQ</a><a href="GC.html">GC</a><a href="SUM.html">Summary</a></nav>
+  </div>
+  <h1>ES1!<span class="desc">E-mini S&amp;P 500 Futures · CME</span></h1>
+  <p class="snap"><strong>2026-11-30 06:00 CT — BẢN CẬP NHẬT SÁNG: recap ETH tối Chủ nhật 11-29 (17:00 → 06:00), plan cho RTH thứ Hai 11-30</strong> (đọc MỘT lần, nến 5 phút) · Last <strong>7332.25</strong> · <strong>ETH 7374.50 / 7309.25</strong> (mở 17:00 ở 7318.00) · RTH thứ Sáu 7320.75 / 7222.75, đóng 7310.50 (settlement 7308.25) · ATH ≈ 7906.25</p>
+  <div class="kpis"><div class="kpi"><span>Last</span><b>7332.25</b><small>30m ATR 46.9</small></div><div class="kpi star"><span>★ Level</span><b>7320.75</b><small>−11.50 from last · 0.25× 30m ATR</small></div><div class="kpi"><span>Favoured branch</span><b class="d-LONG">▲ LONG</b></div></div>
+</header>
+<nav class="toc" aria-label="Sections"><a href="#primary">Setup</a><a href="#desk">Map & planner</a><a href="#ranked">Scenarios</a><a href="#read-first">⛔ Read first</a><a href="#scorecard">Scorecard</a><a href="#long-term">Long-term</a><a href="#trend-vol">Trend &amp; vol</a><a href="#price-map">Price map</a><a href="#5-min-tape">5-min tape</a><a href="#profile">Profile</a><a href="#auction">Auction</a><a href="#structure">Structure</a><a href="#full-scenarios">Full scenarios</a><a href="#takeaway">Takeaway</a><a href="#alerts">Alerts</a></nav>
+<section class="primary" id="primary">
+  <div class="lbl">★ Primary setup</div>
+  <p><strong>★ 7320.75 <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> + <abbr title="Unfinished high — a repair magnet likely to be revisited.">Weak High</abbr> thứ Sáu GIỮ → <span class="d-LONG">LONG</span>. Cách giá −11.50 (−0.25 cây nến 30 phút: trong cả hai giới hạn khoảng cách, đúng phía cho lệnh mua). ★ hai chiều; hướng ưu tiên <span class="d-LONG">LONG</span> (phiên thứ Sáu 2/3 dấu hiệu, value dời lên; khối lượng im lặng nên không đổi hướng).</strong> Trigger: <strong>giá test 7320.75 từ trên rồi nến 30 phút đóng giữ trên 7320.75</strong> → T1 7343.00 · T2 7374.50 · T3 7390.00 · runner 7425.25. Stop 7298.00. Rủi ro ≈26.00 từ giá vào ≈7324.00 → ⚠ 0.73R ở T1, 1.94R ở T2, 2.54R ở T3, 3.89R ở runner. ⚠ <strong><abbr title="Electronic (overnight) session, 17:00–08:30 CT.">ETH</abbr> đã nhìn lên 7374.50 rồi thất bại — 7343.00 giờ là trần gần (RANK 3). Nếu nến 30 phút đóng dưới 7320.75, nhánh ngược là <span class="d-SHORT">SHORT</span> 7292.50 / 7282.25 / 7260.75, stop 7344.00. Đọc lại lúc 08:25.</strong></p>
+  <div class="notes"><p><strong>Delta so với bản tối 11-29:</strong> ⛔ <strong>★ <span class="d-LONG">LONG</span> 7320.75 ĐÚNG nhưng nhỏ: nến 30 phút 17:00 đóng 7335.00 trên trigger → T1 7335.00 · T2 7343.00 (17:30) chạm; T3 7390.75 không tới (đỉnh ETH 7374.50 lúc 02:05 = +39.50 = 1.07R lãi tối đa); stop 7298.00 không bị chạm (đáy sau khi vào 7332.00)</strong> · ⛔ <strong>ETH lên 7374.50 rồi bị bán từ London (02:00): mất 7343.00 lúc 03:00 và test lại từ dưới bị từ chối 04:30 – 05:35 (popup 7343.00 bắn 05:31) — đỉnh ETH dừng dưới EMA 20 (7392.75) và vùng trũng 7385.25</strong> · ⛔ <strong>Khối lượng im lặng: chỉ 7309.00 +0.3% (162.0K → 162.5K); mọi kệ khác phẳng</strong> · <strong>EMA 20 7390.75 → 7392.75; ATR 163.75 → 167.50 (một cây nến 30 phút = 46.90).</strong></p>
+</div>
+</section>
+
+
+<section class="desk" id="desk">
+  <div class="desk-grid">
+    <div class="card map-card" id="map-card">
+      <div class="card-head">
+        <h2>Price map</h2>
+        <div class="seg" id="zoomSeg" role="group" aria-label="Map range">
+          <button type="button" data-zoom="plan" aria-pressed="true">This plan</button>
+          <button type="button" data-zoom="levels" aria-pressed="false">All levels</button>
+          <button type="button" data-zoom="wide" aria-pressed="false">±2 daily ATR</button>
+        </div>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="k-line k-price"></i>Last price</span>
+        <span><i class="k-star">★</i>Decision level</span>
+        <span><i class="k-line"></i>Alert level</span>
+        <span><i class="k-dot k-long"></i>Long targets</span>
+        <span><i class="k-dot k-short"></i>Short targets</span>
+        <span><i class="k-zone"></i>Thin zone / risk</span>
+      </div>
+      <div class="map-wrap"><svg id="map" role="img" aria-label="Price map"></svg><div class="tip" id="tip" hidden></div></div>
+      <p class="map-note">Hover a line for its source; click an alert level to plan it. Every level is also in the <a href="#price-map">Price map</a> tables.</p>
+    </div>
+    <div class="card plan-card">
+      <div class="card-head"><h2>Trade planner</h2><span class="sub">6 alert levels</span></div>
+      <div class="lvls" id="lvls" role="listbox" aria-label="Alert levels"></div>
+      <div class="plan-ctl">
+        <div class="seg" id="dirSeg" role="group" aria-label="Direction">
+          <button type="button" data-dir="long">▲ Long</button>
+          <button type="button" data-dir="short">▼ Short</button>
+          <button type="button" data-dir="both">Both</button>
+        </div>
+        <span class="note">R measured from the level — your fill is the confirming 30-min close.</span>
+      </div>
+      <div id="planOut"></div>
+      <div class="popup" id="popupBox">
+        <div class="popup-head"><span>Alert text</span><button type="button" class="btn" id="copyBtn">Copy</button></div>
+        <pre id="popupText"></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scen" id="ranked">
+  <div class="card">
+    <div class="card-head"><h2>Ranked scenarios</h2><span class="sub">best first · ★ = today's A+ level</span></div>
+    <div class="rank-tabs" id="rankTabs" role="tablist" aria-label="Scenarios"></div>
+    <div id="rankOut"></div>
+  </div>
+</section>
+<details class="sec" id="read-first"><summary><h2>Lịch kinh tế — đọc trước</h2></summary><div class="sec-body"><p><strong>Tự lấy từ lịch công khai (CNBC, Yardeni, Rio Times, TalkMarkets — tuần 11-30 → 12-04), chỉ giữ tin có thể làm thị trường chạy mạnh.</strong> <em>Giờ CT = ET − 1. Chỉ những gì chưa xảy ra lúc 06:00 thứ Hai. Fed đang im lặng trước FOMC 12-09.</em></p>
+<div class="sub"><h3 id="read-first-phi-n-t-i">Phiên tới</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>CT</th>
+<th>Ngày</th>
+<th>Sự kiện</th>
+<th>Số liệu</th>
+<th>Kỳ vọng tác động, theo từng mã</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>08:30</td>
+<td>T2 11-30</td>
+<td><strong>Mở <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> thứ Hai — ngày cuối tháng 11</strong></td>
+<td>Ngưỡng quá đà <strong>7357.40 / 7263.60</strong> (giá đóng 7310.50 ± 46.90) · giá hiện tại <strong>7332.25 = +21.75 (+0.46 cây) — TRONG khoảng</strong></td>
+<td><strong>Mở trong khoảng: giữ thứ tự xếp hạng. Sau một tuần +5.6%, dòng cân danh mục cuối tháng có thể bán vào phiên đóng cửa</strong> <em>(suy luận, không phải số liệu)</em>.</td>
+</tr>
+<tr>
+<td>08:45</td>
+<td>T2 11-30</td>
+<td>PMI Chicago tháng 11</td>
+<td>⚠ <strong>chưa xác nhận trong nguồn đã đọc</strong></td>
+<td><strong>Tác động vừa: mạnh → lợi suất lên → ES giảm nhẹ; yếu → ES tăng nhẹ.</strong> Chỉ quan sát 08:40 – 08:50.</td>
+</tr>
+<tr>
+<td>14:45 – 15:00</td>
+<td>T2 11-30</td>
+<td>Đóng cửa cuối tháng (<abbr title="Market-on-close — the closing auction.">MOC</abbr>)</td>
+<td>—</td>
+<td><strong>Khối lượng MOC lớn; chiều chưa biết — đừng giữ lệnh mới vào 14:45 nếu không chủ ý.</strong></td>
+</tr>
+</tbody></table></div>
+</div><div class="sub"><h3 id="read-first-ph-a-tr-c-c-ng-danh-s-ch-nh-v">Phía trước (cùng danh sách, để định vị)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>CT</th>
+<th>Ngày</th>
+<th>Sự kiện</th>
+<th>Prev / Cons / Fcst</th>
+<th>Kỳ vọng tác động cho ES</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>09:00</td>
+<td>T3 12-01</td>
+<td><strong>ISM sản xuất tháng 11</strong> + <strong>JOLTS tháng 10</strong></td>
+<td>ISM 55.5 / ~55.0 · JOLTS 7.52M / 7.40 – 7.50M</td>
+<td><strong>Mạnh / giá đầu vào nóng → lo tăng lãi suất thêm → ES giảm; yếu → ES tăng.</strong> Chỉ quan sát 08:45 – 09:15.</td>
+</tr>
+<tr>
+<td>07:15</td>
+<td>T4 12-02</td>
+<td>ADP việc làm tư nhân tháng 11</td>
+<td>86K / 75 – 80K</td>
+<td>Mạnh → ES giảm nhẹ; yếu → ES tăng nhẹ.</td>
+</tr>
+<tr>
+<td>07:30 · 09:00</td>
+<td>T5 12-03</td>
+<td>Đơn trợ cấp thất nghiệp · <strong>ISM dịch vụ</strong></td>
+<td>ISM dịch vụ 54.5 / —</td>
+<td>Cùng logic với ISM sản xuất.</td>
+</tr>
+<tr>
+<td>—</td>
+<td>T5 12-03</td>
+<td><strong>Jensen Huang (Nvidia) điều trần trước Quốc hội</strong></td>
+<td><strong>chưa có giờ</strong></td>
+<td><strong>Rủi ro tin lớn cho nhóm AI — ES đi theo NQ.</strong></td>
+</tr>
+<tr>
+<td>07:30</td>
+<td>T6 12-04</td>
+<td><strong>Bảng lương phi nông nghiệp tháng 11</strong></td>
+<td>165K, 4.1% / 80 – 90K, 4.2%</td>
+<td><strong>Nóng → ES giảm; nguội vừa → ES tăng; yếu hẳn → tăng rồi có thể giảm vì lo suy thoái.</strong> Chỉ quan sát 07:15 – 07:45.</td>
+</tr>
+<tr>
+<td>13:00</td>
+<td>T4 12-09</td>
+<td>Quyết định FOMC</td>
+<td>tăng 25 điểm cơ bản — đã định giá</td>
+<td>Tuần sau — để định vị.</td>
+</tr>
+</tbody></table></div>
+</div></div></details><details class="sec" id="scorecard"><summary><h2>0. Kế hoạch hôm qua so với thực tế — BẢNG ĐIỂM</h2></summary><div class="sec-body"><p><em>Chấm bản dựng tối 11-29 (alert tạo lúc 17:08 CT), từ nến 5 phút và 30 phút 17:00 → 06:00. <abbr title="Electronic (overnight) session, 17:00–08:30 CT.">ETH</abbr> là phiên quan sát; mỗi lệnh được chấm như thể vào ở giá đóng của nến 30 phút xác nhận.</em></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Mức</th>
+<th>Hướng</th>
+<th>Kích hoạt?</th>
+<th>Kết quả</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><strong>★ 7320.75 <abbr title="Unfinished high — a repair magnet likely to be revisited.">Weak High</abbr> + <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> BỊ PHÁ (RANK 1)</strong></td>
+<td><strong><span class="d-LONG">LONG</span> (ưu tiên)</strong></td>
+<td><strong>Có — nến 17:00 đóng 7335.00 (trong giới hạn trễ 7355.25)</strong></td>
+<td><strong>T1 7335.00 (ngay ở giá vào) · T2 7343.00 (17:30) chạm; T3 7390.75 không tới (đỉnh 7374.50). Stop 7298.00 không bị chạm. +8.00 ở T2 = 0.22R; lãi tối đa 1.07R. ĐÚNG (nhỏ) — vị thế còn lại đang ở giá vào.</strong></td>
+</tr>
+<tr>
+<td>2</td>
+<td>RANK 2 7282.25 GIỮ</td>
+<td><span class="d-LONG">LONG</span></td>
+<td>Không — đáy ETH 7309.25</td>
+<td>Không chạm.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>RANK 3 7343.00 BỊ TỪ CHỐI</td>
+<td><span class="d-SHORT">SHORT</span></td>
+<td>Không như viết — nến 17:30 đóng 7348.25 TRÊN (phá, không từ chối). Nhánh &quot;phá xuống → backtest → <span class="d-SHORT">SHORT</span>&quot;: nến 03:00 đóng 7340.25 dưới, backtest 04:30 – 05:35 bị từ chối</td>
+<td><strong>Đang mở: T1 7320.75 chưa tới (đáy 7332.00), stop 7366.00 chưa bị chạm. Chưa ngã ngũ.</strong> <em>Nhánh ngược (<span class="d-LONG">LONG</span> khi đóng trên 7343.00) vào 17:30 ở 7348.25: T1 7390.75 không tới, stop 7320.00 không bị chạm — chưa ngã ngũ.</em></td>
+</tr>
+<tr>
+<td>4</td>
+<td>RANK 4 xoay 7282.25 – 7320.75</td>
+<td>hai chiều</td>
+<td>Vỡ — nến 17:00 đóng trên cạnh trên</td>
+<td>Không áp dụng.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>RANK 5 7260.75 MẤT</td>
+<td><span class="d-SHORT">SHORT</span></td>
+<td>Không</td>
+<td>Không chạm.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>RANK 6 7390.75 BỊ PHÁ</td>
+<td><span class="d-LONG">LONG</span></td>
+<td>Không — đỉnh ETH 7374.50</td>
+<td>Không chạm.</td>
+</tr>
+</tbody></table></div>
+<p><strong>Điều gì đúng với plan.</strong> <strong>Hướng ưu tiên <span class="d-LONG">LONG</span> đúng và ★ kích hoạt ngay nến đầu tiên: Weak High 7320.75 bị vượt, giá chạy qua 7335 / 7343 như thang giá đã viết. Vùng trũng 7385.25 và EMA 20 (7390.75) đúng là trần — ETH dừng 7374.50.</strong></p>
+<p><strong>Điều gì KHÔNG đúng.</strong> <strong>T1 / T2 của ★ quá gần giá vào (0.37R / 0.67R đã được cảnh báo ⚠ trong plan) — nến xác nhận đóng đúng ở T1, nên phần lãi chắc chỉ 0.22R. Không có quy tắc bị vi phạm. Ghi nhận; không đề xuất.</strong></p>
+<p>⛔ <strong>Áp dụng hôm nay:</strong> <strong>★ giữ ở 7320.75 nhưng đổi vai: từ &quot;phá → <span class="d-LONG">LONG</span>&quot; sang &quot;giữ khi test từ trên → <span class="d-LONG">LONG</span>&quot; (giá đã ở trên). Thêm đỉnh ETH 7374.50 vào thang giá và popup; bỏ popup 7222.75 (ngoài vùng ±2 cây). Sáu popup: 7390.00, 7374.50, 7343.00, ★ 7320.75, 7282.25, 7260.75.</strong></p>
+<p><strong>Tổng cộng dồn — hướng ưu tiên: 102 đúng · 60 sai · 66 không vào lệnh = 63.0%</strong> <em>(ETH tối 11-29: ES ★ ✓, NQ ★ ✓, vàng ★ ✓ — vàng chỉ T1)</em>. <strong>Độ chính xác nội dung: 666 / 759 = 87.7%</strong> <em>(7 nhánh đã ngã ngũ: ES ★ ✓; NQ ★ ✓, nhánh ngược RANK 3 ✓, RANK 6 ✗; vàng ★ ✓, RANK 3 ✓, RANK 6 ✗)</em>. <strong>Đọc theo khối lượng: 90 đúng · 36 sai · 44 im lặng</strong> <em>(chưa chấm — chờ settlement thứ Hai)</em>. <strong>Nhật ký mở cửa quá đà: 19 drove / 40 corrected / 4 tách đôi</strong> <em>(lần mở thứ Hai sẽ được ghi sau 08:30)</em>.</p>
+</div></details><details class="sec" id="long-term"><summary><h2>1. Bối cảnh dài hạn</h2></summary><div class="sec-body"><ul>
+<li><abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> chính (AVP, anchor 2022): <strong>7765.25 (1.397M, phẳng)</strong> · 7656.25 (1.135M) · 7540.00 (988.5K) · <strong>7425.25 (358.9K, phẳng)</strong> · <strong>7292.50 (579.8K, phẳng)</strong> · <strong>7132.50 (1.485M, phẳng)</strong> · 7069.00 (1.584M, phẳng) · 7005.25 (1.480M, phẳng) · 6947.25 (1.283M) · 6907.25 (1.104M)</li>
+<li><abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr> chính: <strong>7309.00 (162.5K — +0.3%)</strong> · <strong>7385.25 (163.8K, phẳng)</strong> · 7218.00 (109.7K, phẳng) · 7454.50 (197.7K) · 7107.25 (1.122M) · 7049.00 (974.4K)</li>
+<li>Giá so với HVN: <strong>39.75 TRÊN kệ 7292.50 (0.85 cây) và 93.00 DƯỚI kệ 7425.25 (1.98 cây) — giá ở giữa khoảng trống khối lượng 7292 – 7425; mức duy nhất trong khoảng là của Market Profile và đỉnh / đáy <abbr title="Electronic (overnight) session, 17:00–08:30 CT.">ETH</abbr>.</strong></li>
+<li>Thiên hướng dài hạn: <strong>GIẢM nhưng đang hồi phục — dưới EMA 20 / 50 / 100 / 200, TRÊN EMA 300 (7312.00) 20.25. MA Explorer vẫn ghi Bullish Trend</strong> (nhãn dựa trên thứ tự các EMA dài, không đổi).</li>
+<li><strong>Kiểm tra khối lượng có thật không (biên độ ETH: 7309.25 – 7374.50).</strong> <strong>Trong biên độ: không có kệ nào; vùng trũng 7309.00 nằm sát đáy (0.25 dưới) +0.3% (162.0K → 162.5K).</strong> <strong>Đối chứng — ngoài biên độ và đúng là không đổi: 7385.25, 7425.25, 7292.50, 7132.50.</strong> <strong>Ý nghĩa: khối lượng IM LẶNG — ETH 3,000 – 13,000 hợp đồng / nến 30 phút, đi trong khoảng trống không có kệ. Hướng ưu tiên lấy từ dấu hiệu xu hướng (2/3, <span class="d-LONG">LONG</span>).</strong></li>
+</ul>
+</div></details><details class="sec" id="trend-vol"><summary><h2>2. Xu hướng ngày &amp; Biến động</h2></summary><div class="sec-body"><p><em>(Mọi giá trị ở đây được đọc từ MA Explorer trên chart NGÀY lúc 06:00 — nến ngày thứ Hai (<abbr title="Electronic (overnight) session, 17:00–08:30 CT.">ETH</abbr>) đang chạy — đặt cạnh giá trị đọc lúc 17:05 tối qua.)</em></p>
+<ul>
+<li>Xu hướng: <strong>GIẢM trên khung ngày, đang hồi — đỉnh thấp dần 7746.25 → 7674.75; đáy 6898.00 là pivot đáy, đáy 11-25 6982.50 cao hơn. Nến ngày thứ Hai đang chạy: 7318.00 → 7374.50 / 7309.25 → 7332.25 (+24.00 so với settlement) — đỉnh cao hơn 7343.00 của 11-27 trong ETH, nhưng đã trả 64% biên độ ETH.</strong> MA Explorer ghi <strong>Bullish Trend</strong>, không đổi.</li>
+<li>Độ dốc MA: <strong>20 7392.75 &lt; 50 7542.75 &lt; 100 7579.00 &gt; 200 7465.50 &gt; 300 7312.00</strong>. Giá <strong>DƯỚI EMA 20 60.50</strong> (1.29 cây nến 30 phút), <strong>dưới EMA 50 210.50</strong>, dưới EMA 100 246.75, dưới EMA 200 133.25 và <strong>TRÊN EMA 300 20.25</strong>.
+<strong>Phiên trước (bản 17:05 Chủ nhật): EMA 20 7390.75 → 7392.75, +2.00</strong> — đi lên ngày thứ hai. EMA 50 7541.75 → 7542.75 (+1.00), EMA 100 7578.50 → 7579.00 (+0.50), EMA 200 7465.25 → 7465.50 (+0.25), EMA 300 7311.75 → 7312.00 (+0.25).</li>
+<li><abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr>: <strong>167.50 = 2.28% giá — BÌNH THƯỜNG; nở nhẹ (163.75 → 167.50)</strong> <em>(gồm nến thứ Hai đang chạy, biên 65.25)</em>. Một cây nến 30 phút = <strong>46.90</strong>.</li>
+<li>Phân loại môi trường: <strong>downtrend ngày đang hồi; giá đã lên trên EMA 300 và vượt đỉnh 7343.00 trong ETH, nhưng bị chặn dưới EMA 20 — vùng quyết định của khung ngày vẫn là 7343 – 7392.</strong></li>
+<li>Gap chưa lấp: <strong>Không</strong> <em>(continuous session).</em></li>
+</ul>
+</div></details><details class="sec" id="price-map"><summary><h2>3. Bản đồ giá chính</h2></summary><div class="sec-body"><div class="tw"><table>
+<thead>
+<tr>
+<th>Nguồn</th>
+<th>Mức</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> dài hạn (AVP ngày)</td>
+<td><strong>7292.50 (579.8K, 39.75 dưới giá)</strong> · 7132.50 (1.485M) · <strong>7425.25 (358.9K, 93.00 trên)</strong> · 7540.00 (988.5K)</td>
+</tr>
+<tr>
+<td>HVN trong ngày (AVP 30 phút, anchor 2022)</td>
+<td><strong>7292.50 (phẳng, dưới giá)</strong> · 7425.25 (phẳng)</td>
+</tr>
+<tr>
+<td><abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr> trong ngày (vùng mỏng — giá chạy nhanh qua)</td>
+<td><strong>7309.00 (162.5K — ngay dưới đáy <abbr title="Electronic (overnight) session, 17:00–08:30 CT.">ETH</abbr>)</strong> · <strong>7385.25 (ngay trên đỉnh ETH)</strong> · 7218.00 · 7454.50</td>
+</tr>
+<tr>
+<td>Mức ngày</td>
+<td>EMA 20 <strong>7392.75</strong> · EMA 50 <strong>7542.75</strong> · EMA 100 <strong>7579.00</strong> · EMA 200 <strong>7465.50</strong> · EMA 300 <strong>7312.00</strong> · <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> thứ Sáu 7320.75 / 7222.75 (đóng <strong>7310.50</strong>) · settlement <strong>7308.25</strong> · <strong>ETH 7374.50 / 7309.25</strong> · last 7332.25</td>
+</tr>
+<tr>
+<td>Gap</td>
+<td>Không</td>
+</tr>
+<tr>
+<td>Vùng hội tụ</td>
+<td><strong>7385.25 – 7392.75</strong>: vùng trũng + <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> 7390.00 + EMA 20. <strong>RANK 6</strong> · <strong>7374.50</strong>: đỉnh ETH (thất bại) · <strong>7335.00 / 7343.00</strong>: <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> 11-20 + đỉnh ETH thứ Sáu — trần ETH sáng nay. <strong>RANK 3</strong> · <strong>7320.75</strong>: <abbr title="Unfinished high — a repair magnet likely to be revisited.">Weak High</abbr> + VAH thứ Sáu. <strong>★ / RANK 1</strong> · <strong>7309.00 – 7312.00</strong>: đáy ETH + vùng trũng + EMA 300 + settlement · <strong>7282.25 / 7292.50</strong>: <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> + kệ. <strong>RANK 2</strong> · <strong>7260.75</strong>: <abbr title="Value Area Low — bottom of the value area.">VAL</abbr>. <strong>RANK 5</strong></td>
+</tr>
+</tbody></table></div>
+<div class="sub"><h3 id="price-map-market-profile-t6-11-27-t5-11-26-2-ng-y">Market Profile — T6 11-27, T5 11-26, 2 ngày</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Phiên</th>
+<th>VAH</th>
+<th>POC</th>
+<th>VAL</th>
+<th>Độ rộng VA</th>
+<th>Cực trị</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>T6 11-27</strong></td>
+<td><strong>7320.75</strong></td>
+<td><strong>7282.25</strong></td>
+<td><strong>7260.75</strong></td>
+<td><strong>60.00</strong></td>
+<td><strong>Weak High ⚠ 7320.75 (ETH đã đi qua, RTH chưa) · <abbr title="Unfinished low — a repair magnet likely to be revisited.">Weak Low</abbr> ⚠ 7222.75 · không có tail</strong></td>
+</tr>
+<tr>
+<td>T5 11-26 (phiên lễ)</td>
+<td>7254.50</td>
+<td>7246.00</td>
+<td>7241.50</td>
+<td>13.00</td>
+<td>— (đã bị đi qua toàn bộ)</td>
+</tr>
+<tr>
+<td>2 ngày (T5+T6)</td>
+<td>7320.75</td>
+<td>7282.25</td>
+<td>7260.75</td>
+<td>60.00</td>
+<td>study ghi 2D trùng thứ Sáu</td>
+</tr>
+</tbody></table></div>
+<p><strong>Số đọc gốc (<code>My Market Profile</code>, RTH)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Chỉ số</th>
+<th>Hôm qua (T5 11-26, phiên lễ)</th>
+<th>Hôm nay (T6 11-27)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Open / High / Low / Close</td>
+<td>7239.50 / 7256.25 / 7232.50 / 7234.50</td>
+<td>7286.25 / 7320.75 / 7222.75 / 7310.50</td>
+</tr>
+<tr>
+<td>VAH / VAL / POC</td>
+<td>7254.50 / 7241.50 / 7246.00</td>
+<td>7320.75 / 7260.75 / 7282.25</td>
+</tr>
+<tr>
+<td><strong>Close Loc</strong></td>
+<td>Below VA</td>
+<td><strong>Inside VA &gt; POC</strong></td>
+</tr>
+<tr>
+<td><strong>VA Shift</strong></td>
+<td>Higher</td>
+<td><strong>Higher</strong></td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>VA Shift:</strong> <strong>Higher, KHÔNG chồng — không đổi so với bản tối (chưa có RTH mới).</strong></li>
+<li><strong>Close Loc:</strong> <code>Inside VA &gt; POC</code> — <strong>hướng dời và giá đóng ĐỒNG THUẬN. ETH đêm qua giao dịch TRÊN value thứ Sáu toàn bộ (đáy 7309.25 vẫn trong value, nhưng 97% thời gian ở trên VAH) — chấp nhận trên value, chưa được RTH xác nhận.</strong></li>
+<li><strong>Độ rộng VA so với một cây nến 30 phút:</strong> <strong>60.00 so với 46.90 = 1.28 cây.</strong></li>
+<li><strong>Value area so với vùng khối lượng:</strong> <strong>POC 7282.25 vs kệ 7292.50 = 0.22 cây — TRÙNG (RANK 2). VAH 7320.75 vs kệ trên 7425.25 = 2.23 cây — LỆCH: phía trên chỉ có đỉnh ETH 7374.50 và vùng trũng 7385.25. VAL 7260.75 vs kệ dưới 7132.50 = 2.73 cây — LỆCH xuống.</strong></li>
+</ul>
+</div><div class="sub"><h3 id="price-map-m-c-l-ch-s-c-n-tr-n-ch-a-test">Mức lịch sử còn trần (chưa test)</h3><p><strong>Phía trên:</strong> <strong>7320.75 Weak High ⚠ (T6 — ETH đã đi qua, RTH chưa test lại)</strong> · <strong>7390.00 Single Print ⚠</strong> · <strong>7437.00 <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">Selling Tail</abbr> ✅ / Weak High ⚠</strong> · 7442.75 POC · <strong>7466.25 / 7471.25 Single Prints ⚠</strong> · 7495.25 VAH · <strong>7539.25 Selling Tail ✅</strong> · 7552.75 / 7580.25 · <strong>7644.25 ✅</strong> · 7649.00 / 7663.50 / <strong>7675.50 ✅</strong> · <strong>7746.25 Weak High ⚠</strong> · … · <strong>7897.50 / 7898.50 / 7906.25 Weak Highs ⚠ (ATH)</strong>
+<strong>Phía dưới:</strong> <strong>7222.75 Weak Low ⚠ (T6)</strong> · <strong>7214.00 <abbr title="Unfinished high with no excess — a repair magnet likely to be revisited.">Poor High</abbr> ⚠ (T4)</strong> · <strong>7167.50 VAH (T4)</strong> · <strong>7092.50 Single Print ⚠</strong> · 7038.00 POC · <strong>7001.50 VAL + <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">Buying Tail</abbr> ✅</strong> · <strong>6954.00 Buying Tail ✅</strong> · <strong>6894.25 Weak Low ⚠</strong> · <strong>6890.75 Selling Tail ✅</strong> · 6844.75 Single Print ⚠ · <strong>6489.50 <abbr title="Unfinished low with no excess — a repair magnet likely to be revisited.">Poor Low</abbr> ⚠</strong></p>
+<p><em>ETH đêm qua đã TIÊU THỤ VAH 11-20 7335.00 (study không còn ghi nhãn này). Gần nhất chưa chạm: Single Print 7390.00 (ETH dừng 15.50 dưới).</em></p>
+</div><div class="sub"><h3 id="price-map-thang-gi-l-n-t-7332-25">🔼 THANG GIÁ LÊN (từ 7332.25)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Mức</th>
+<th>Nguồn</th>
+<th>Phân loại</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>7335.00</td>
+<td>VAH 11-20 (đã tiêu thụ) — pivot ETH</td>
+<td class="k-tgt">TARGET / STOP</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>7343.00</strong></td>
+<td><strong>đỉnh ETH thứ Sáu — đã mất lúc 03:00, test lại bị từ chối — RANK 3</strong></td>
+<td class="k-tgt"><strong>TARGET / STOP</strong></td>
+</tr>
+<tr>
+<td>3</td>
+<td>7352.00 – 7356.50</td>
+<td>các đỉnh nhỏ ETH 19:30 / 04:30</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>7374.50</strong></td>
+<td><strong>đỉnh ETH sáng nay (thất bại)</strong></td>
+<td class="k-tgt"><strong>TARGET / STOP</strong></td>
+</tr>
+<tr>
+<td>5</td>
+<td>7385.25</td>
+<td>vùng trũng 163.8K</td>
+<td class="k-pass"><strong>PASS-THROUGH — giá chạy nhanh qua</strong></td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>7390.00 ⚠ / 7392.75</strong></td>
+<td><strong>single print + EMA 20 ngày — RANK 6</strong></td>
+<td class="k-tgt"><strong>TARGET / STOP</strong></td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>7425.25</strong></td>
+<td><strong>kệ 358.9K</strong></td>
+<td class="k-tgt"><strong>TARGET</strong></td>
+</tr>
+<tr>
+<td>8</td>
+<td>7437.00 ✅ / 7442.75</td>
+<td>Selling Tail / POC cũ</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>9</td>
+<td>7454.50</td>
+<td>vùng trũng 197.7K</td>
+<td class="k-pass"><strong>PASS-THROUGH — giá chạy nhanh qua</strong></td>
+</tr>
+<tr>
+<td>10</td>
+<td>7466.25 / 7471.25 ⚠</td>
+<td>single prints</td>
+<td class="k-pass"><strong>PASS-THROUGH — giá chạy nhanh qua</strong></td>
+</tr>
+<tr>
+<td>11</td>
+<td>7495.25</td>
+<td>VAH cũ</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>7539.25 ✅ / 7540.00 / 7542.75</strong></td>
+<td><strong>Selling Tail + kệ 988.5K + EMA 50</strong></td>
+<td class="k-tgt"><strong>TARGET (điểm cuối runner)</strong></td>
+</tr>
+</tbody></table></div>
+</div><div class="sub"><h3 id="price-map-thang-gi-xu-ng-t-7332-25">🔽 THANG GIÁ XUỐNG (từ 7332.25)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Mức</th>
+<th>Nguồn</th>
+<th>Phân loại</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><strong>7320.75 ⚠</strong></td>
+<td><strong>VAH + Weak High thứ Sáu — ★ / RANK 1</strong></td>
+<td class="k-tgt"><strong>TARGET / STOP</strong></td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>7308.25 – 7312.00</strong></td>
+<td><strong>settlement / giá đóng RTH 7310.50 / EMA 300 / đáy ETH 7309.25</strong></td>
+<td class="k-tgt"><strong>TARGET / STOP</strong></td>
+</tr>
+<tr>
+<td>3</td>
+<td>7309.00</td>
+<td>vùng trũng 162.5K</td>
+<td class="k-pass"><strong>PASS-THROUGH — giá chạy nhanh qua</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>7292.50 / 7282.25</strong></td>
+<td><strong>kệ 579.8K + POC thứ Sáu — RANK 2</strong></td>
+<td class="k-tgt"><strong>TARGET / STOP</strong></td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>7260.75</strong></td>
+<td><strong>VAL thứ Sáu — RANK 5</strong></td>
+<td class="k-tgt"><strong>TARGET / STOP</strong></td>
+</tr>
+<tr>
+<td>6</td>
+<td>7240.75 – 7246.00</td>
+<td>value phiên lễ thứ Năm</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>7222.75 ⚠</strong></td>
+<td><strong>Weak Low thứ Sáu</strong></td>
+<td class="k-tgt"><strong>TARGET / STOP</strong></td>
+</tr>
+<tr>
+<td>8</td>
+<td>7218.00</td>
+<td>vùng trũng 109.7K</td>
+<td class="k-pass"><strong>PASS-THROUGH — giá chạy nhanh qua</strong></td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>7214.00 ⚠</strong></td>
+<td><strong>Poor High thứ Tư</strong></td>
+<td class="k-tgt"><strong>TARGET</strong></td>
+</tr>
+<tr>
+<td>10</td>
+<td>7187.00</td>
+<td>đáy ngày 11-25/26</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>7167.50</strong></td>
+<td><strong>VAH thứ Tư</strong></td>
+<td class="k-tgt"><strong>TARGET</strong></td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>7132.50</strong></td>
+<td><strong>kệ 1.485M</strong></td>
+<td class="k-tgt"><strong>TARGET (điểm cuối runner)</strong></td>
+</tr>
+</tbody></table></div>
+</div></div></details><details class="sec" id="5-min-tape"><summary><h2>3b. Hành động giá 5 phút — GIÁ PHẢN ỨNG THẾ NÀO TẠI TỪNG MỨC</h2></summary><div class="sec-body"><p><strong>Cửa sổ: 17:00 Chủ nhật → 06:00 thứ Hai (<abbr title="Electronic (overnight) session, 17:00–08:30 CT.">ETH</abbr>), dựng từ NẾN 5 PHÚT</strong> (156 nến). <strong>Khối lượng một giờ ETH: 6.2K – 18.7K; trung bình ≈11.3K. Nặng nhất: 02:00 – 02:55 (18.7K — London mở, đỉnh 7374.50 rồi quay đầu) và 03:00 – 03:55 (18.3K — mất 7343.00).</strong> <em>(Không có <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> trong cửa sổ — so sánh khối lượng là ETH với ETH.)</em></p>
+<div class="sub"><h3 id="5-min-tape-b-ng-a-nh-t-k-ph-n-ng-t-i-m-c-gi">BẢNG A — NHẬT KÝ PHẢN ỨNG TẠI MỨC GIÁ</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Mức</th>
+<th>Tên</th>
+<th>Số lần chạm</th>
+<th>Thời điểm (CT)</th>
+<th>Giá đã làm gì</th>
+<th>Phản ứng</th>
+<th>KL lúc chạm</th>
+<th>Kết luận</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>7374.50</strong></td>
+<td><strong>đỉnh ETH</strong></td>
+<td><strong>1</strong></td>
+<td><strong>02:05</strong></td>
+<td><strong>chạm, đóng 7364.25</strong></td>
+<td><strong>−40.25 (→ 03:30 7334.25)</strong></td>
+<td><strong>1.6× (giờ London)</strong></td>
+<td><strong>HELD (kháng cự) — đỉnh đêm, dưới vùng trũng 7385.25 / EMA 20</strong></td>
+</tr>
+<tr>
+<td><strong>7343.00</strong></td>
+<td><strong>đỉnh ETH thứ Sáu</strong></td>
+<td><strong>30</strong></td>
+<td><strong>17:40 – 18:00 · 03:00 · 04:30 – 05:35</strong></td>
+<td><strong>17:30 – 17:40 phá lên; 03:00 đóng 7340.25 dưới; 04:30 – 05:35 test lại từ dưới 6 lần, đóng dưới</strong></td>
+<td><strong>+31.50 (→ 02:05) · −11.00 (05:35 → 05:55)</strong></td>
+<td>0.5 – 1.6×</td>
+<td><strong>BROKE lên (17:40) → BROKE xuống (03:00) → REJECTED từ dưới (05:00 – 05:35)</strong></td>
+</tr>
+<tr>
+<td><strong>7335.00</strong></td>
+<td><strong><abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> 11-20 / pivot</strong></td>
+<td><strong>9</strong></td>
+<td><strong>17:25 · 18:30 · 04:05 · 05:50</strong></td>
+<td><strong>17:25 phá lên; 18:30 và 04:05 test từ trên, giữ; 05:50 – 05:55 đang test lần thứ tư</strong></td>
+<td><strong>+19.00 (18:30) · +17.25 (04:05)</strong></td>
+<td>0.6 – 1.1×</td>
+<td><strong>HELD (hỗ trợ) ×2 — lần thứ tư đang diễn ra</strong></td>
+</tr>
+<tr>
+<td><strong>7320.75</strong></td>
+<td><strong>VAH + <abbr title="Unfinished high — a repair magnet likely to be revisited.">Weak High</abbr> thứ Sáu</strong></td>
+<td><strong>3</strong></td>
+<td><strong>17:00 – 17:20</strong></td>
+<td><strong>mở 7318.00 dưới, phá lên 17:20, không quay lại</strong></td>
+<td><strong>+28.75 (→ 17:35)</strong></td>
+<td>1.4×</td>
+<td><strong>BROKE (lên) — chưa test lại từ trên</strong></td>
+</tr>
+<tr>
+<td>7309.00</td>
+<td>vùng trũng</td>
+<td>0</td>
+<td>—</td>
+<td>đáy ETH 7309.25 lúc 17:05 (0.25 trên)</td>
+<td>+65.25 tới đỉnh</td>
+<td>—</td>
+<td><strong>Không chạm — đáy đêm nằm ngay trên</strong></td>
+</tr>
+</tbody></table></div>
+<p><em>Không chạm: 7390.00 / 7385.25 (trên); 7292.50, 7282.25 và mọi mức thấp hơn (dưới).</em></p>
+</div><div class="sub"><h3 id="5-min-tape-b-ng-b-di-n-bi-n-theo-tr-nh-t">BẢNG B — DIỄN BIẾN THEO TRÌNH TỰ</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Giờ (CT)</th>
+<th>Từ → Đến</th>
+<th>Biên độ</th>
+<th>Mức liên quan</th>
+<th>KL</th>
+<th>Ghi chú</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><strong>17:00 – 17:40</strong></td>
+<td><strong>7318.00 → 7309.25 → 7349.50</strong></td>
+<td><strong>+40.25</strong></td>
+<td><strong>phá 7320.75, 7335.00, 7343.00</strong></td>
+<td><strong>1.4×</strong></td>
+<td><strong>★ kích hoạt ở nến đầu tiên</strong></td>
+</tr>
+<tr>
+<td>2</td>
+<td>17:40 – 21:00</td>
+<td>7349.50 ↔ 7334.25 ↔ 7356.50</td>
+<td>±11</td>
+<td>7335.00 giữ từ trên</td>
+<td>0.8 – 1.4×</td>
+<td>châu Á — cân bằng trên 7343</td>
+</tr>
+<tr>
+<td>3</td>
+<td>21:00 – 02:05</td>
+<td>7347.00 → 7374.50</td>
+<td>+27.50</td>
+<td>trôi lên, khối lượng mỏng</td>
+<td>0.5 – 0.8×</td>
+<td>đỉnh nhịp chậm — không có người mua lớn</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>02:05 – 03:35</strong></td>
+<td><strong>7374.50 → 7334.25</strong></td>
+<td><strong>−40.25</strong></td>
+<td><strong>mất 7352, 7343.00 (03:00)</strong></td>
+<td><strong>1.6×</strong></td>
+<td><strong>London bán — trả hết nhịp tăng châu Á</strong></td>
+</tr>
+<tr>
+<td>5</td>
+<td>03:35 – 04:55</td>
+<td>7334.25 → 7352.25</td>
+<td>+18.00</td>
+<td>7335.00 giữ; test lại 7343</td>
+<td>0.5 – 1.0×</td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>05:00 – 05:55</td>
+<td>7352.25 → 7332.00</td>
+<td>−20.25</td>
+<td>7343.00 từ chối từ dưới (popup 05:31)</td>
+<td>1.1×</td>
+<td>về lại pivot 7335</td>
+</tr>
+</tbody></table></div>
+</div><div class="sub"><h3 id="5-min-tape-nh-t-k-n-i-g">Nhật ký nói gì</h3><ul>
+<li><strong>Ngày (ETH) mở lên rồi trả lại: châu Á đẩy lên chậm với khối lượng mỏng, London bán với khối lượng gấp 1.6×. Đỉnh 7374.50 dừng 10.75 dưới vùng trũng 7385.25 và 18.25 dưới EMA 20.</strong></li>
+<li><strong>Các mức đã GIỮ: 7335.00 từ trên (×2), 7374.50 (kháng cự).</strong> <strong>Giao dịch từ đó: 7335 – 7343 là vùng quyết định ngay trên giá; 7320.75 là sàn của ★.</strong></li>
+<li><strong>Các mức BỊ PHÁ hoặc REJECTED: 7343.00 — phá lên rồi phá xuống, test lại bị từ chối.</strong> <strong>Bản đồ đổi: 7343.00 từ sàn thành trần.</strong></li>
+<li><strong>Các mức PASSED THROUGH: không có mức TARGET nào bị đi qua mà không phản ứng.</strong></li>
+</ul>
+<p><strong>Phiên đóng cửa.</strong> <strong>Không có phiên đóng — ETH đang chạy. Tồn kho qua đêm: giá 7332.25 = +21.75 so với giá đóng RTH 7310.50 (+0.46 cây) — tồn kho mua nhẹ, KHÔNG quá đà. Khối lượng bán London (02:00 – 04:00) lớn hơn khối lượng mua châu Á — người bán ở vị thế chủ động hơn trong phần sau của đêm.</strong></p>
+<p><strong>Tin tức — điều gì đã đẩy giá trong ETH.</strong> ⚠ <strong>Không tìm được bài nào ghi diễn biến qua đêm 11-29 → 11-30 (tìm kiếm chỉ trả về bài cũ). Không có số liệu Mỹ trong ETH.</strong> <strong>Kết luận của tôi, đọc từ tape: nhịp lên châu Á là tiếp nối đà thứ Sáu với khối lượng mỏng; nhịp bán từ 02:00 trùng giờ châu Âu mở — chốt lời sau tuần +5.6% trước ngày cuối tháng. Đây là suy luận, không phải tin.</strong></p>
+</div></div></details><details class="sec" id="profile"><summary><h2>4. Bối cảnh Market Profile</h2></summary><div class="sec-body"><ul>
+<li>Quan hệ value area: <strong>Value thứ Sáu (7260.75 – 7320.75) nằm TRÊN value phiên lễ và thứ Tư, không chồng; <abbr title="Electronic (overnight) session, 17:00–08:30 CT.">ETH</abbr> đêm qua giao dịch gần như toàn bộ TRÊN <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> 7320.75.</strong></li>
+<li>Cân bằng hay mất cân bằng: <strong>MẤT CÂN BẰNG LÊN (ngắn hạn), đang chậm lại — ETH tạo đỉnh cao hơn nhưng trả lại 64% biên độ.</strong></li>
+<li>Nếu cân bằng — biên độ: <strong>7320.75 – 7374.50 (VAH thứ Sáu → đỉnh ETH, RANK 4); tâm ≈7347.50.</strong></li>
+<li>Ghi chú chấp nhận / từ chối: <strong>chấp nhận 7335 – 7360 (châu Á, nhiều giờ); từ chối 7374.50 (một lần chạm) và 7343.00 từ dưới (05:00 – 05:35).</strong></li>
+<li>Bất thường cấu trúc: <strong><abbr title="Unfinished high — a repair magnet likely to be revisited.">Weak High</abbr> ⚠ 7320.75 đã bị ETH đi qua nhưng <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> chưa test lại; <abbr title="Unfinished low — a repair magnet likely to be revisited.">Weak Low</abbr> ⚠ 7222.75 và <abbr title="Unfinished high with no excess — a repair magnet likely to be revisited.">Poor High</abbr> ⚠ 7214.00 ở xa. <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">Single Print</abbr> 7390.00 vẫn chưa chạm.</strong></li>
+<li><strong>Opening read:</strong> ⚠ <strong>n/a — PRE-SESSION.</strong> <strong>Quy tắc cho 08:30, so với giá đóng RTH thứ Sáu 7310.50 ± một cây nến 30 phút (46.90): mở trên 7357.40 = quá đà phía mua → nhịp sửa xuống thường đến trước, hạ hạng ★ xuống dưới RANK 2 / RANK 4; mở dưới 7263.60 = quá đà phía bán → nhịp sửa lên thường đến trước, hạ hạng RANK 5. Giá hiện tại 7332.25 ở TRONG khoảng (+0.46 cây): giữ thứ tự xếp hạng. Đọc lại 08:25.</strong></li>
+</ul>
+</div></details><details class="sec" id="auction"><summary><h2>4.5 Ý đồ &amp; Kết quả của phiên đấu giá</h2></summary><div class="sec-body"><ul>
+<li><p><strong>Đã thử:</strong> <strong>(<abbr title="Electronic (overnight) session, 17:00–08:30 CT.">ETH</abbr>) tiếp nối value cao hơn của thứ Sáu và phá lên EMA 20 / <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> 7390.00.</strong></p>
+</li>
+<li><p><strong>Kết quả:</strong> <strong>THẤT BẠI một phần</strong> — bằng chứng: đỉnh 7374.50 không tới vùng 7385 – 7392; London bán về lại 7332, mất 7343.00 và test lại bị từ chối. Nhưng giá vẫn ở trên <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> 7320.75 — chưa vào lại value thứ Sáu.</p>
+</li>
+<li><p><strong>Việc còn dở dang</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Mức</th>
+<th>Là gì</th>
+<th>Khoảng cách (theo ATR ngày)</th>
+<th>Trạng thái</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>7320.75</strong></td>
+<td><strong><abbr title="Unfinished high — a repair magnet likely to be revisited.">Weak High</abbr> ⚠ (<abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> thứ Sáu)</strong></td>
+<td>11.50 dưới giá = <strong>0.07 <abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr> ngày</strong></td>
+<td>⚠ <strong>ETH đã đi qua; RTH chưa — nam châm gần nhất (★)</strong></td>
+</tr>
+<tr>
+<td><strong>7390.00</strong></td>
+<td><strong>Single Print ⚠</strong></td>
+<td>57.75 trên = <strong>0.34</strong></td>
+<td>⚠ ngoài cửa sổ 0.3 — ETH dừng 15.50 dưới</td>
+</tr>
+<tr>
+<td>7222.75</td>
+<td><abbr title="Unfinished low — a repair magnet likely to be revisited.">Weak Low</abbr> ⚠ (RTH thứ Sáu)</td>
+<td>109.50 dưới = 0.65</td>
+<td>⚠ ngoài tầm</td>
+</tr>
+<tr>
+<td>7214.00</td>
+<td><abbr title="Unfinished high with no excess — a repair magnet likely to be revisited.">Poor High</abbr> ⚠ (T4)</td>
+<td>118.25 dưới = 0.71</td>
+<td>⚠ ngoài tầm</td>
+</tr>
+<tr>
+<td>7437.00</td>
+<td><abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">Selling Tail</abbr> ✅ (cũ)</td>
+<td>104.75 trên = 0.63</td>
+<td>✅ xong</td>
+</tr>
+</tbody></table></div>
+<p><strong>Nam châm chưa xong gần nhất nằm DƯỚI giá ngay sát (7320.75, 0.07 ATR) — đó là chỗ ★ được test; single print 7390.00 là nam châm phía trên.</strong></p>
+</li>
+</ul>
+<p>⛔ <strong>Kiểm tra 3 dấu hiệu xu hướng (RTH thứ Sáu — chưa có RTH mới) — (1) value dời hẳn sang vùng mới không chồng ✅ · (2) giá đóng cùng phía với hướng dời ✅ · (3) điểm xuất phát của nhịp tăng để lại tail ❌ (Weak Low 7222.75). 2 / 3, không đổi; ★ hai chiều.</strong> <strong>Khối lượng IM LẶNG qua đêm (chỉ 7309.00 +0.3%) — hướng ưu tiên lấy từ dấu hiệu xu hướng: <span class="d-LONG">LONG</span>.</strong> <em>(Bản tối 11-29: 2 / 3, <span class="d-LONG">LONG</span>.)</em></p>
+</div></details><details class="sec" id="structure"><summary><h2>5. Tóm tắt cấu trúc thị trường</h2></summary><div class="sec-body"><div class="tw"><table>
+<thead>
+<tr>
+<th>Điểm xoay</th>
+<th>Mức</th>
+<th>Ngày</th>
+<th>Loại</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Swing high</strong></td>
+<td><strong>7897.50</strong></td>
+<td><strong>10-06</strong></td>
+<td><strong>HH (vùng ATH)</strong></td>
+</tr>
+<tr>
+<td><strong>Swing high</strong></td>
+<td><strong>7819.50</strong></td>
+<td><strong>10-28</strong></td>
+<td><strong>LH</strong></td>
+</tr>
+<tr>
+<td><strong>Swing high</strong></td>
+<td><strong>7746.25</strong></td>
+<td><strong>11-04</strong></td>
+<td><strong>LH so với 7819.50</strong></td>
+</tr>
+<tr>
+<td><strong>Swing low</strong></td>
+<td><strong>7322.25</strong></td>
+<td><strong>11-06</strong></td>
+<td><strong>LL</strong></td>
+</tr>
+<tr>
+<td><strong>Swing high</strong></td>
+<td><strong>7674.75</strong></td>
+<td><strong>11-12</strong></td>
+<td><strong>LH so với 7746.25 — pivot đã xác nhận</strong></td>
+</tr>
+<tr>
+<td><strong>Swing low</strong></td>
+<td><strong>6898.00</strong></td>
+<td><strong>11-20</strong></td>
+<td><strong>LL — pivot đáy đã xác nhận</strong></td>
+</tr>
+<tr>
+<td><strong>High</strong></td>
+<td><strong>7313.25</strong></td>
+<td><strong>11-23</strong></td>
+<td><strong>đỉnh nhịp hồi ngày tin — LH</strong></td>
+</tr>
+<tr>
+<td><strong>Low</strong></td>
+<td><strong>6982.50</strong></td>
+<td><strong>11-25</strong></td>
+<td><strong>HL tiềm năng (cao hơn 6898.00 84.50)</strong></td>
+</tr>
+<tr>
+<td><strong>High</strong></td>
+<td><strong>7343.00</strong></td>
+<td><strong>11-27</strong></td>
+<td><strong>vượt 7313.25 trong <abbr title="Electronic (overnight) session, 17:00–08:30 CT.">ETH</abbr>; nến ngày đóng 7308.25</strong></td>
+</tr>
+<tr>
+<td><strong>High</strong></td>
+<td><strong>7374.50</strong></td>
+<td><strong>11-30 (ETH)</strong></td>
+<td><strong>đỉnh cao hơn trong ETH — nến ngày chưa đóng</strong></td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Chuỗi:</strong> <strong>vẫn DOWNTREND theo pivot (LH 7674.75, LL 6898.00) — có đáy cao hơn tiềm năng (6982.50) và hai đỉnh ETH cao dần (7343.00 → 7374.50). Không đổi so với bản tối, ngoài đỉnh ETH mới.</strong></li>
+<li><strong>Phá cấu trúc:</strong> <strong>chưa — cần nến ngày đóng trên 7313.25 (đỉnh 11-23). Nến ngày thứ Hai đang ở 7332.25 — nếu đóng ở đây là lần phá đầu (chưa xác nhận).</strong></li>
+<li><strong>Phá cụm EMA:</strong> <strong>một phần — trên EMA 300, dưới EMA 20 / 50 / 100 / 200.</strong></li>
+<li><strong>Hành vi biên độ:</strong> <strong>ETH 65.25 = 0.39× <abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr>; <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> thứ Sáu 98.00 = 0.59× ATR — biên độ bình thường.</strong></li>
+<li><strong>Vị trí cấu trúc hiện tại:</strong> 10.75 dưới 7343.00, 42.25 dưới đỉnh ETH 7374.50, 60.50 dưới EMA 20; 11.50 trên ★ 7320.75, 23.00 trên đáy ETH 7309.25, 39.75 trên kệ 7292.50.</li>
+<li><strong>Xu hướng ngày đã xác nhận chưa:</strong> <strong>Downtrend ngày 3/3 — giá dưới EMA 20 và 50 ✅, EMA 50 7542.75 gần phẳng (+1.00) nhưng vẫn trên EMA 20 nhiều ✅, đáy gần nhất 6898.00 vẫn là đáy thấp hơn ✅.</strong> <strong>Không đổi.</strong> So sánh: <strong>ES 3/3, NQ 3/3, GC 3/3.</strong></li>
+<li><strong>Khung ngày và khung phiên mâu thuẫn:</strong> <strong>có — khung ngày giảm 3/3, phiên thứ Sáu và ETH châu Á mua. Giải quyết: <span class="d-LONG">LONG</span> chỉ khi 7320.75 giữ; chốt dần ở 7343 và 7374.50; khung ngày chỉ đổi khi nến đóng trên EMA 20 7392.75.</strong></li>
+<li><strong>Thiên hướng cấu trúc:</strong> <strong><span class="d-LONG">LONG</span> trong phiên trên 7320.75 (7343.00 → 7374.50 → 7390.00); bán ở 7343.00 nếu tiếp tục bị từ chối; dưới 7320.75 là về lại value thứ Sáu (7292.50 / 7282.25).</strong></li>
+</ul>
+</div></details><details class="sec" id="full-scenarios"><summary><h2>6. Kịch bản phía trước (RTH thứ Hai 11-30) — XẾP HẠNG</h2></summary><div class="sec-body"><p><strong>TRẠNG THÁI CHI PHỐI: downtrend ngày 3/3 đang hồi; <abbr title="Electronic (overnight) session, 17:00–08:30 CT.">ETH</abbr> đêm qua lên đỉnh cao hơn (7374.50) rồi bị London bán về pivot 7335. Giá trên value thứ Sáu, ngay trên ★. Lệnh ưu tiên là MUA khi 7320.75 giữ (★, RANK 1); mua sâu hơn ở <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> / kệ 7282 – 7292 nếu lần mở xả xuống (RANK 2); bán ở 7343.00 khi tiếp tục bị từ chối (RANK 3, ngược hướng); xoay 7320.75 – 7374.50 (RANK 4); mất <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> 7260.75 (RANK 5); phá EMA 20 7392.75 (RANK 6).</strong> ⚠ <strong>Không vào lệnh 08:40 – 08:50 (PMI Chicago, chưa xác nhận).</strong></p>
+<p><strong>Biên độ <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> trước 98.00 = 0.59× <abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr> ngày — một phiên BÌNH THƯỜNG (thứ tự target giữ nguyên; T1 nên nằm trong 35.18 điểm = 0.75 cây nến 30 phút).</strong> <em>Mỗi RANK ghi khoảng cách T1 tính bằng số cây nến 30 phút (46.90). T1 nào xa hơn 0.75 cây đều được gắn cờ.</em></p>
+<article class="rank star" data-rank="1"><h3 id="full-scenarios-rank-1-s2-7320-75-vah-weak-high-th-s-u-gi-long-test-l-i-t-tr-n-sau-khi-eth-ph-l-n-class-x-c-c-tr-c-u-tr-c">RANK 1 — [S2] 7320.75 VAH + Weak High thứ Sáu GIỮ → <span class="d-LONG">LONG</span>, test lại từ trên sau khi ETH phá lên (Class X — cực trị cấu trúc) ★</h3><p><em>Vì sao xếp ở đây: mức quyết định gần nhất (−0.25 cây), đúng phía cho hướng ưu tiên. ETH đã phá lên nhưng RTH chưa test lại <abbr title="Unfinished high — a repair magnet likely to be revisited.">Weak High</abbr> từ trên — lần test đầu tiên trong RTH là điểm vào có cấu trúc nhất. Dưới nó là cụm 7308 – 7312 (settlement, EMA 300, đáy ETH) làm đệm trước stop.</em></p>
+<ul>
+<li>Trigger: giá test <strong>7320.75</strong> từ trên, rồi <strong>nến 30 phút đóng giữ trên 7320.75</strong></li>
+<li>Entry: tại nến đóng đó, ≈7324.00. ⚠ <strong>Nếu nến xác nhận đóng trên 7355.00 thì đã trễ — chờ test lại.</strong></li>
+<li>Target: <strong>T1 7343.00</strong> <em>(22.25 từ trigger = 0.47 cây ✅; trần ETH sáng nay; ⚠ <strong>0.73R</strong>)</em> · <strong>T2 7374.50</strong> <em>(đỉnh ETH; <strong>1.94R</strong>)</em> · <strong>T3 7390.00</strong> <em>(<abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> + EMA 20; vùng trũng 7385.25 đẩy nhanh; <strong>2.54R</strong>)</em> · runner <strong>7425.25</strong> <em>(kệ 358.9K; <strong>3.89R</strong>)</em></li>
+<li>Stop Loss: <strong>tactical 7298.00</strong> (dưới cụm 7308 – 7312 và vùng 7300, trên kệ 7292.50) · invalidation 7282.25 (POC) = <strong>41.75 rủi ro</strong></li>
+<li>R:R: rủi ro 26.00 → ⚠ <strong>0.73R ở T1</strong> · <strong>1.94R ở T2</strong> · <strong>2.54R ở T3</strong> · <strong>3.89R ở runner</strong></li>
+<li>⚠ <strong>Điểm chốt đầu tiên đáng lấy là 7374.50; chốt một phần ở 7343.00 vì đó là trần ETH.</strong></li>
+<li><strong>Nếu nó KHÔNG GIỮ ngược lại</strong> → <span class="d-SHORT">SHORT</span> khi nến 30 phút đóng dưới 7320.75: T1 7292.50 · T2 7282.25 · T3 7260.75 · tactical SL 7344.00 <em>(phía short của popup ★ 7320.75)</em></li>
+</ul>
+</article><article class="rank" data-rank="2"><h3 id="full-scenarios-rank-2-s6-7282-25-poc-th-s-u-k-7292-50-gi-long-mua-s-u-sau-m-t-l-n-m-x-xu-ng-class-a-value-area">RANK 2 — [S6] 7282.25 POC thứ Sáu + kệ 7292.50 GIỮ → <span class="d-LONG">LONG</span>, mua sâu sau một lần mở xả xuống (Class A — value area)</h3><p><em>Vì sao xếp ở đây: RANK 1 dựa trên cực trị cấu trúc, RANK 2 dựa trên value area — khác loại. Đây là chỗ ★ sai (invalidation), nên cần plan riêng. POC trùng kệ 579.8K (0.22 cây). Cách giá −1.06 cây — chỉ tới nếu lần mở xả xuống, như thứ Sáu.</em></p>
+<ul>
+<li>Trigger: giá giao dịch về <strong>7282.25 – 7292.50</strong>, rồi <strong>nến 30 phút đóng lại trên 7282.25</strong></li>
+<li>Entry: tại nến đóng đó, ≈7287.00. ⚠ <strong>Nếu nến xác nhận đóng trên 7317.00 thì đã trễ.</strong></li>
+<li>Target: <strong>T1 7310.50</strong> <em>(28.25 từ trigger = 0.60 cây ✅; giá đóng RTH / EMA 300; ⚠ <strong>0.81R</strong>)</em> · <strong>T2 7320.75</strong> <em>(<abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr>; <strong>1.16R</strong>)</em> · <strong>T3 7343.00</strong> <em>(<strong>1.93R</strong>)</em> · runner <strong>7374.50</strong> <em>(đỉnh ETH; <strong>3.02R</strong>)</em></li>
+<li>Stop Loss: <strong>tactical 7258.00</strong> (dưới VAL 7260.75) · invalidation 7222.75 (<abbr title="Unfinished low — a repair magnet likely to be revisited.">Weak Low</abbr>) = <strong>64.25 rủi ro</strong></li>
+<li>R:R: rủi ro 29.00 → ⚠ <strong>0.81R ở T1</strong> · <strong>1.16R ở T2</strong> · <strong>1.93R ở T3</strong> · <strong>3.02R ở runner</strong></li>
+<li>⚠ <strong>Điểm chốt đầu tiên đáng lấy là 7320.75.</strong></li>
+<li><strong>Nếu nó KHÔNG GIỮ ngược lại</strong> → <span class="d-SHORT">SHORT</span> khi nến 30 phút đóng dưới 7282.25: T1 7260.75 · T2 7222.75 · T3 7214.00 · tactical SL 7305.00 <em>(phía short của popup 7282.25)</em></li>
+</ul>
+</article><article class="rank" data-rank="3"><h3 id="full-scenarios-rank-3-s4-7343-00-nh-eth-th-s-u-b-t-ch-i-short-b-n-tr-n-m-i-class-x-c-c-tr-c-u-tr-c">RANK 3 — [S4] 7343.00 đỉnh ETH thứ Sáu BỊ TỪ CHỐI → <span class="d-SHORT">SHORT</span>, bán ở trần mới (Class X — cực trị cấu trúc)</h3><p><em>Vì sao xếp ở đây: ngược hướng ưu tiên, nhưng là trần đã được chứng minh sáng nay: mất lúc 03:00 và test lại từ dưới bị từ chối 6 lần (05:00 – 05:35). Khung ngày vẫn giảm 3/3. Cách giá +0.23 cây.</em></p>
+<ul>
+<li>Trigger: giá chạm <strong>7343.00</strong>, rồi <strong>nến 30 phút đóng lại dưới 7343.00</strong></li>
+<li>Entry: tại nến đóng đó, ≈7338.00. ⚠ <strong>Nếu nến xác nhận đóng dưới 7310.00 thì đã trễ.</strong></li>
+<li>Target: <strong>T1 7320.75</strong> <em>(22.25 từ trigger = 0.47 cây ✅; VAH; ⚠ <strong>0.62R</strong>)</em> · <strong>T2 7292.50</strong> <em>(kệ; vùng trũng 7309.00 đẩy nhanh; <strong>1.63R</strong>)</em> · <strong>T3 7282.25</strong> <em>(POC; <strong>1.99R</strong>)</em> · runner <strong>7260.75</strong> <em>(VAL; <strong>2.76R</strong>)</em></li>
+<li>Stop Loss: <strong>tactical 7366.00</strong> (trên các đỉnh ETH 7352 – 7356) · invalidation 7374.50 (đỉnh ETH) = <strong>36.50 rủi ro</strong></li>
+<li>R:R: rủi ro 28.00 → ⚠ <strong>0.62R ở T1</strong> · <strong>1.63R ở T2</strong> · <strong>1.99R ở T3</strong> · <strong>2.76R ở runner</strong></li>
+<li>⚠ <strong>Điểm chốt đầu tiên đáng lấy là 7292.50 — nhưng 7320.75 (★) là nơi người mua đứng; chốt một phần ở đó.</strong></li>
+<li><strong>Nếu nó BỊ PHÁ ngược lại</strong> → <span class="d-LONG">LONG</span> khi nến 30 phút đóng trên 7343.00 rồi test lại giữ: T1 7374.50 · T2 7390.00 · T3 7425.25 · tactical SL 7320.00 <em>(phía long của popup 7343.00)</em></li>
+</ul>
+</article><article class="rank" data-rank="4"><h3 id="full-scenarios-rank-4-s5-xoay-trong-7320-75-7374-50-vah-th-s-u-nh-eth">RANK 4 — [S5] xoay trong 7320.75 – 7374.50 (VAH thứ Sáu → đỉnh ETH)</h3><p><em>Biên 53.75 = 1.15 cây nến, tâm 7347.50. ⚠ <strong>KHÔNG KHUYẾN NGHỊ nếu ★, RANK 2 hoặc RANK 3 kích hoạt.</strong> Lý do để xem: thứ Hai đầu tuần không có số liệu lớn; giá có thể cân bằng trong vùng ETH đã chấp nhận trước ISM thứ Ba.</em></p>
+<ul>
+<li>Trigger: phiên ở trong <strong>7320.75 – 7374.50</strong> không có nến 30 phút đóng ngoài cạnh nào</li>
+<li>Entry: đánh ngược ở từng cạnh: long 7324.00, short 7371.00</li>
+<li>Target: <strong>7347.50 (tâm) trước, rồi cạnh đối diện</strong></li>
+<li>Stop Loss: <strong>tactical 7308.00 cho long (dưới đáy ETH), 7387.00 cho short (trên vùng trũng 7385.25)</strong></li>
+<li>R:R: về tâm: long 23.50 / 16.00 = <strong>1.47R</strong>, short 23.50 / 16.00 = <strong>1.47R</strong> · tới cạnh đối diện: long 47.00 / 16.00 = <strong>2.94R</strong>, short 47.00 / 16.00 = <strong>2.94R</strong> — <strong>cạnh dưới trùng ★; giữa biên có 7343.00 (RANK 3) chắn — chốt một phần ở đó</strong></li>
+</ul>
+</article><article class="rank" data-rank="5"><h3 id="full-scenarios-rank-5-s3-7260-75-val-th-s-u-m-t-short-nh-nh-mua-th-t-b-i-class-a-value-area">RANK 5 — [S3] 7260.75 VAL thứ Sáu MẤT → <span class="d-SHORT">SHORT</span>, nhánh mua thất bại (Class A — value area)</h3><p><em>Vì sao xếp ở đây: ngược hướng ưu tiên và xa (−1.53 cây). Mất VAL nghĩa là toàn bộ value thứ Sáu bị bỏ; dưới đó là vùng trũng 7218.00 tới Weak Low 7222.75 và <abbr title="Unfinished high with no excess — a repair magnet likely to be revisited.">Poor High</abbr> 7214.00.</em></p>
+<ul>
+<li>Trigger: <strong>nến 30 phút đóng dưới 7260.75</strong></li>
+<li>Entry: tại nến đóng đó, ≈7256.00. ⚠ <strong>Nếu nến xác nhận đóng dưới 7226.50 thì đã trễ.</strong></li>
+<li>Target: <strong>T1 7222.75</strong> <em>(38.00 từ trigger = 0.81 cây ⚠ — quá giới hạn 0.75; giữa đó không có mức mạnh hơn — T1 giữ nguyên; <strong>1.19R</strong>)</em> · <strong>T2 7214.00</strong> <em>(<strong>1.50R</strong>)</em> · <strong>T3 7187.00</strong> <em>(<strong>2.46R</strong>)</em> · runner <strong>7167.50</strong> <em>(VAH thứ Tư; <strong>3.16R</strong>)</em></li>
+<li>Stop Loss: <strong>tactical 7284.00</strong> (trên POC) · invalidation 7292.50 (kệ) = <strong>36.50 rủi ro</strong></li>
+<li>R:R: rủi ro 28.00 → <strong>1.19R ở T1</strong> · <strong>1.50R ở T2</strong> · <strong>2.46R ở T3</strong> · <strong>3.16R ở runner</strong></li>
+<li><strong>Nếu nó GIỮ ngược lại</strong> → <span class="d-LONG">LONG</span> khi giá chạm 7260.75 rồi nến 30 phút đóng lại trên: T1 7282.25 · T2 7292.50 · T3 7320.75 · tactical SL 7238.00 <em>(phía long của popup 7260.75)</em></li>
+</ul>
+</article><article class="rank" data-rank="6"><h3 id="full-scenarios-rank-6-s1-7390-00-7392-75-single-print-ema-20-b-ph-long-khung-ng-y-i-l-n-u-class-x-c-c-tr-c-u-tr-c">RANK 6 — [S1] 7390.00 – 7392.75 Single Print + EMA 20 BỊ PHÁ → <span class="d-LONG">LONG</span>, khung ngày đổi lần đầu (Class X — cực trị cấu trúc)</h3><p><em>Vì sao xếp ở đây: mức quyết định rộng phía trên; ETH đã thử và dừng 15.50 dưới. Một nến đóng trên EMA 20 là lần đầu giá lấy lại EMA nhanh từ đầu tháng 11. Cách giá +1.29 cây — cần ★ chạy trước và vượt 7374.50.</em></p>
+<ul>
+<li>Trigger: <strong>nến 30 phút đóng trên 7392.75</strong></li>
+<li>Entry: tại nến đóng đó, ≈7397.00. ⚠ <strong>Nếu nến xác nhận đóng trên 7425.25 thì đã trễ — chờ test lại 7392.75.</strong></li>
+<li>Target: <strong>T1 7425.25</strong> <em>(32.50 từ trigger = 0.69 cây ✅; kệ 358.9K; <strong>1.01R</strong>)</em> · <strong>T2 7442.75</strong> <em>(POC cũ; <strong>1.63R</strong>)</em> · <strong>T3 7495.25</strong> <em>(VAH cũ; vùng trũng 7454.50 và single print 7466 – 7471 đẩy nhanh; <strong>3.51R</strong>)</em> · runner <strong>7540.00</strong> <em>(kệ 988.5K; <strong>5.11R</strong>)</em></li>
+<li>Stop Loss: <strong>tactical 7369.00</strong> (dưới vùng trũng 7385.25 và đỉnh ETH) · invalidation 7343.00 = <strong>54.00 rủi ro</strong></li>
+<li>R:R: rủi ro 28.00 → <strong>1.01R ở T1</strong> · <strong>1.63R ở T2</strong> · <strong>3.51R ở T3</strong> · <strong>5.11R ở runner</strong></li>
+<li><strong>Nếu nó BỊ TỪ CHỐI ngược lại</strong> → <span class="d-SHORT">SHORT</span> khi giá chạm 7390.00 rồi nến 30 phút đóng lại dưới: T1 7374.50 · T2 7343.00 · T3 7320.75 · tactical SL 7413.00 <em>(phía short của popup 7390.00)</em></li>
+</ul>
+<p><strong>Loại bằng chứng: R1 X · R2 A · R3 X · R4 — · R5 A · R6 X — RANK 1 và RANK 2 khác loại ✅</strong> (RANK 1 dựa trên cực trị cấu trúc, RANK 2 dựa trên value area).</p>
+</article></div></details><details class="sec" id="takeaway"><summary><h2>7. Kết luận</h2></summary><div class="sec-body"><ul>
+<li><strong>Thiên hướng hiện tại:</strong> <strong><span class="d-LONG">LONG</span> trong phiên — yếu đi so với bản tối. ★ tối qua đúng nhưng chỉ chạy tới T2; <abbr title="Electronic (overnight) session, 17:00–08:30 CT.">ETH</abbr> lên đỉnh cao hơn rồi bị London trả lại. Giá vẫn trên value thứ Sáu và trên ★ — <span class="d-LONG">LONG</span> chỉ có hiệu lực khi 7320.75 giữ.</strong></li>
+<li><strong>Kết luận phiên đấu giá:</strong> <strong>ETH đã thử tiếp nối nhịp tăng thứ Sáu lên EMA 20 và không tới; người bán London giành lại 7343.00. <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> phải chứng minh lại <abbr title="Unfinished high — a repair magnet likely to be revisited.">Weak High</abbr> 7320.75 từ trên.</strong></li>
+<li><strong>Mức đáng theo dõi nhất:</strong> <strong>7320.75</strong> (★ / RANK 1, cách 0.25 cây) · <strong>7343.00</strong> (RANK 3) · <strong>7282.25 / 7292.50</strong> (RANK 2) · <strong>7374.50</strong> (đỉnh ETH).</li>
+<li><strong>Rủi ro chính:</strong> ⚠ <strong>Ngày cuối tháng sau một tuần +5.6% — dòng bán cân danh mục vào <abbr title="Market-on-close — the closing auction.">MOC</abbr> 14:45 – 15:00. PMI Chicago 08:45 chưa xác nhận. ES và NQ cùng một ý tưởng nhưng NQ đang nghiêng <span class="d-SHORT">SHORT</span> theo khối lượng — chọn một mã, hoặc chia nửa khối lượng.</strong></li>
+<li><strong>Setup xác suất cao nhất:</strong> <strong>test 7320.75 từ trên và nến 30 phút đóng giữ → T1 7343.00 · T2 7374.50 · T3 7390.00 · runner 7425.25; tactical stop 7298.00; 0.73R ở T1, 1.94R ở T2, 2.54R ở T3.</strong> <strong>Biên độ RTH trước 0.59 <abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr> ngày — phiên bình thường; T1 cách trigger 0.47 cây. Nếu nến 30 phút đóng dưới 7320.75 — bỏ <span class="d-LONG">LONG</span>, nhánh <span class="d-SHORT">SHORT</span> về 7292.50 / 7282.25.</strong></li>
+</ul>
+</div></details><details class="sec" id="alerts"><summary><h2>Cảnh báo — ES1! (6 cảnh báo mức giá lặp lại) — 6 THÊM, 6 BỎ</h2></summary><div class="sec-body"><p>⛔ <strong>Xoá sáu popup của bản tối 11-29 (7390.00, 7343.00, ★ 7320.75, 7282.25, 7260.75, 7222.75) và tạo sáu popup mới: 7390.00 (<abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> + EMA 20), 7374.50 (đỉnh <abbr title="Electronic (overnight) session, 17:00–08:30 CT.">ETH</abbr>), 7343.00 (trần ETH), ★ 7320.75 (<abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> + <abbr title="Unfinished high — a repair magnet likely to be revisited.">Weak High</abbr>), 7282.25 (<abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr>), 7260.75 (<abbr title="Value Area Low — bottom of the value area.">VAL</abbr>).</strong> Cả sáu đều <code>cross</code> / <code>on_bar_close</code> / resolution 1, lặp lại, chart đã xác nhận ở ES1!.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>★</th>
+<th>Mức</th>
+<th>Tên</th>
+<th><span class="d-LONG">LONG</span> (giữ từ trên / backtest sau khi phá lên)</th>
+<th><span class="d-SHORT">SHORT</span> (từ chối từ dưới / backtest sau khi phá xuống)</th>
+<th>ID</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td><strong>7390.00</strong></td>
+<td><strong>Single Print + EMA 20 — RANK 6</strong></td>
+<td><strong>T1 7425.25 T2 7442.75 T3 7495.25 SL 7369.00</strong></td>
+<td>T1 7374.50 T2 7343.00 T3 7320.75 SL 7413.00</td>
+<td>6179568631</td>
+</tr>
+<tr>
+<td></td>
+<td>7374.50</td>
+<td>Đỉnh ETH</td>
+<td>T1 7390.00 T2 7425.25 T3 7442.75 SL 7351.00</td>
+<td>T1 7343.00 T2 7320.75 T3 7292.50 SL 7398.00</td>
+<td>6179568639</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>7343.00</strong></td>
+<td><strong>Trần ETH — RANK 3</strong></td>
+<td>T1 7374.50 T2 7390.00 T3 7425.25 SL 7320.00</td>
+<td><strong>T1 7320.75 T2 7292.50 T3 7282.25 SL 7366.00</strong></td>
+<td>6179568650</td>
+</tr>
+<tr>
+<td><strong>★</strong></td>
+<td><strong>7320.75</strong></td>
+<td><strong>VAH + Weak High — RANK 1</strong></td>
+<td><strong>T1 7343.00 T2 7374.50 T3 7390.00 SL 7298.00</strong></td>
+<td>T1 7292.50 T2 7282.25 T3 7260.75 SL 7344.00</td>
+<td>6179568660</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>7282.25</strong></td>
+<td><strong>POC thứ Sáu — RANK 2</strong></td>
+<td><strong>T1 7310.50 T2 7320.75 T3 7343.00 SL 7258.00</strong></td>
+<td>T1 7260.75 T2 7222.75 T3 7214.00 SL 7305.00</td>
+<td>6179568668</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>7260.75</strong></td>
+<td><strong>VAL thứ Sáu — RANK 5</strong></td>
+<td>T1 7282.25 T2 7292.50 T3 7320.75 SL 7238.00</td>
+<td><strong>T1 7222.75 T2 7214.00 T3 7187.00 SL 7284.00</strong></td>
+<td>6179568675</td>
+</tr>
+</tbody></table></div>
+<p><strong>Độ phủ value area:</strong> ba trên sáu là mức value area (VAH 7320.75 trong popup ★, POC 7282.25 — RANK 2 có popup riêng, VAL 7260.75).</p>
+<p><strong>Kiểm tra khoảng cách mức</strong> <em>(tối thiểu 11.00 = 0.15% giá; tối đa 70.35 = 1.5 cây nến 30 phút trong vùng ±93.80 quanh giá, tức 7238.45 – 7426.05)</em>: 7390.00 cách mép trên vùng 36.05 ✅ · 7390.00→7374.50 = <strong>15.50 ✅</strong> · 7374.50→7343.00 = <strong>31.50 ✅</strong> · 7343.00→7320.75 = <strong>22.25 ✅</strong> · 7320.75→7282.25 = <strong>38.50 ✅</strong> · 7282.25→7260.75 = <strong>21.50 ✅</strong> · 7260.75 cách mép dưới vùng 22.30 ✅.
+✅ <strong>Mọi khoảng cách đều nằm trong cả hai giới hạn và cả hai mép vùng đều được phủ.</strong> <em>(Kệ 7292.50 cách POC 7282.25 chỉ 10.25 — dưới mức tối thiểu, nên gộp vào popup POC; 7222.75 nằm ngoài vùng ±2 cây nên bỏ.)</em></p>
+</div></details>
+<footer>Built from ES1-structured-2026-11-30-update.md · 2026-11-30 12:20 UTC</footer>
+</div>
+<script type="application/json" id="report-data">{"key":"ES","ticker":"ES1!","decimals":2,"last":7332.25,"star":7320.75,"favoured":"LONG","atr30":46.9,"atrD":167.5,"ladder":[{"side":"up","p":[7335],"src":"VAH 11-20 (đã tiêu thụ) — pivot ETH","cls":"target","dec":false},{"side":"up","p":[7343],"src":"đỉnh ETH thứ Sáu — đã mất lúc 03:00, test lại bị từ chối — RANK 3","cls":"target","dec":true},{"side":"up","p":[7352,7356.5],"src":"các đỉnh nhỏ ETH 19:30 / 04:30","cls":"target","dec":false},{"side":"up","p":[7374.5],"src":"đỉnh ETH sáng nay (thất bại)","cls":"target","dec":true},{"side":"up","p":[7385.25],"src":"vùng trũng 163.8K","cls":"pass","dec":false},{"side":"up","p":[7390,7392.75],"src":"single print + EMA 20 ngày — RANK 6","cls":"target","dec":true},{"side":"up","p":[7425.25],"src":"kệ 358.9K","cls":"target","dec":true},{"side":"up","p":[7437,7442.75],"src":"Selling Tail / POC cũ","cls":"target","dec":false},{"side":"up","p":[7454.5],"src":"vùng trũng 197.7K","cls":"pass","dec":false},{"side":"up","p":[7466.25,7471.25],"src":"single prints","cls":"pass","dec":false},{"side":"up","p":[7495.25],"src":"VAH cũ","cls":"target","dec":false},{"side":"up","p":[7539.25,7540,7542.75],"src":"Selling Tail + kệ 988.5K + EMA 50","cls":"target","dec":true},{"side":"down","p":[7320.75],"src":"VAH + Weak High thứ Sáu — ★ / RANK 1","cls":"target","dec":true},{"side":"down","p":[7308.25,7312],"src":"settlement / giá đóng RTH 7310.50 / EMA 300 / đáy ETH 7309.25","cls":"target","dec":true},{"side":"down","p":[7309],"src":"vùng trũng 162.5K","cls":"pass","dec":false},{"side":"down","p":[7292.5,7282.25],"src":"kệ 579.8K + POC thứ Sáu — RANK 2","cls":"target","dec":true},{"side":"down","p":[7260.75],"src":"VAL thứ Sáu — RANK 5","cls":"target","dec":true},{"side":"down","p":[7240.75,7246],"src":"value phiên lễ thứ Năm","cls":"target","dec":false},{"side":"down","p":[7222.75],"src":"Weak Low thứ Sáu","cls":"target","dec":true},{"side":"down","p":[7218],"src":"vùng trũng 109.7K","cls":"pass","dec":false},{"side":"down","p":[7214],"src":"Poor High thứ Tư","cls":"target","dec":true},{"side":"down","p":[7187],"src":"đáy ngày 11-25/26","cls":"target","dec":false},{"side":"down","p":[7167.5],"src":"VAH thứ Tư","cls":"target","dec":true},{"side":"down","p":[7132.5],"src":"kệ 1.485M","cls":"target","dec":true}],"alerts":[{"star":false,"level":7390,"name":"Single Print + EMA 20 — RANK 6","long":{"t":[7425.25,7442.75,7495.25],"sl":7369},"short":{"t":[7374.5,7343,7320.75],"sl":7413}},{"star":false,"level":7374.5,"name":"Đỉnh ETH","long":{"t":[7390,7425.25,7442.75],"sl":7351},"short":{"t":[7343,7320.75,7292.5],"sl":7398}},{"star":false,"level":7343,"name":"Trần ETH — RANK 3","long":{"t":[7374.5,7390,7425.25],"sl":7320},"short":{"t":[7320.75,7292.5,7282.25],"sl":7366}},{"star":true,"level":7320.75,"name":"VAH + Weak High — RANK 1","long":{"t":[7343,7374.5,7390],"sl":7298},"short":{"t":[7292.5,7282.25,7260.75],"sl":7344}},{"star":false,"level":7282.25,"name":"POC thứ Sáu — RANK 2","long":{"t":[7310.5,7320.75,7343],"sl":7258},"short":{"t":[7260.75,7222.75,7214],"sl":7305}},{"star":false,"level":7260.75,"name":"VAL thứ Sáu — RANK 5","long":{"t":[7282.25,7292.5,7320.75],"sl":7238},"short":{"t":[7222.75,7214,7187],"sl":7284}}],"scenarios":[{"rank":1,"slot":"S2","name":"7320.75 VAH + Weak High thứ Sáu GIỮ → LONG, test lại từ trên sau khi ETH phá lên (Class X — cực trị cấu trúc)","star":true,"trigger":"","why":"Vì sao xếp ở đây: mức quyết định gần nhất (−0.25 cây), đúng phía cho hướng ưu tiên. ETH đã phá lên nhưng RTH chưa test lại Weak High từ trên — lần test đầu tiên trong RTH là điểm vào có cấu trúc nhất. Dưới nó là cụm 7308 – 7312 (settlement, EMA 300, đáy ETH) làm đệm trước stop.","favoured":"LONG","branches":[{"label":"giá test 7320.75 từ trên, rồi nến 30 phút đóng giữ trên 7320.75","dir":"LONG","entry":7324,"targets":[{"k":"T1","p":7343},{"k":"T2","p":7374.5},{"k":"T3","p":7390}],"runner":7425.25,"stop":7298,"rr":0.73},{"label":"Nếu nó KHÔNG GIỮ ngược lại","dir":"SHORT","entry":7320.75,"targets":[{"k":"T1","p":7292.5},{"k":"T2","p":7282.25},{"k":"T3","p":7260.75}],"runner":null,"stop":7344,"rr":null}]},{"rank":2,"slot":"S6","name":"7282.25 POC thứ Sáu + kệ 7292.50 GIỮ → LONG, mua sâu sau một lần mở xả xuống (Class A — value area)","star":false,"trigger":"","why":"Vì sao xếp ở đây: RANK 1 dựa trên cực trị cấu trúc, RANK 2 dựa trên value area — khác loại. Đây là chỗ ★ sai (invalidation), nên cần plan riêng. POC trùng kệ 579.8K (0.22 cây). Cách giá −1.06 cây — chỉ tới nếu lần mở xả xuống, như thứ Sáu.","favoured":null,"branches":[{"label":"giá giao dịch về 7282.25 – 7292.50, rồi nến 30 phút đóng lại trên 7282.25","dir":"LONG","entry":7287,"targets":[{"k":"T1","p":7310.5},{"k":"T2","p":7320.75},{"k":"T3","p":7343}],"runner":7374.5,"stop":7258,"rr":0.81},{"label":"Nếu nó KHÔNG GIỮ ngược lại","dir":"SHORT","entry":7282.25,"targets":[{"k":"T1","p":7260.75},{"k":"T2","p":7222.75},{"k":"T3","p":7214}],"runner":null,"stop":7305,"rr":null}]},{"rank":3,"slot":"S4","name":"7343.00 đỉnh ETH thứ Sáu BỊ TỪ CHỐI → SHORT, bán ở trần mới (Class X — cực trị cấu trúc)","star":false,"trigger":"","why":"Vì sao xếp ở đây: ngược hướng ưu tiên, nhưng là trần đã được chứng minh sáng nay: mất lúc 03:00 và test lại từ dưới bị từ chối 6 lần (05:00 – 05:35). Khung ngày vẫn giảm 3/3. Cách giá +0.23 cây.","favoured":null,"branches":[{"label":"giá chạm 7343.00, rồi nến 30 phút đóng lại dưới 7343.00","dir":"SHORT","entry":7338,"targets":[{"k":"T1","p":7320.75},{"k":"T2","p":7292.5},{"k":"T3","p":7282.25}],"runner":7260.75,"stop":7366,"rr":0.62}]},{"rank":4,"slot":"S5","name":"xoay trong 7320.75 – 7374.50 (VAH thứ Sáu → đỉnh ETH)","star":false,"trigger":"","why":"Biên 53.75 = 1.15 cây nến, tâm 7347.50. ⚠ KHÔNG KHUYẾN NGHỊ nếu ★, RANK 2 hoặc RANK 3 kích hoạt. Lý do để xem: thứ Hai đầu tuần không có số liệu lớn; giá có thể cân bằng trong vùng ETH đã chấp nhận trước ISM thứ Ba.","favoured":null,"branches":[]},{"rank":5,"slot":"S3","name":"7260.75 VAL thứ Sáu MẤT → SHORT, nhánh mua thất bại (Class A — value area)","star":false,"trigger":"","why":"Vì sao xếp ở đây: ngược hướng ưu tiên và xa (−1.53 cây). Mất VAL nghĩa là toàn bộ value thứ Sáu bị bỏ; dưới đó là vùng trũng 7218.00 tới Weak Low 7222.75 và Poor High 7214.00.","favoured":null,"branches":[{"label":"nến 30 phút đóng dưới 7260.75","dir":"SHORT","entry":7256,"targets":[{"k":"T1","p":7222.75},{"k":"T2","p":7214},{"k":"T3","p":7187}],"runner":7167.5,"stop":7284,"rr":1.19}]},{"rank":6,"slot":"S1","name":"7390.00 – 7392.75 Single Print + EMA 20 BỊ PHÁ → LONG, khung ngày đổi lần đầu (Class X — cực trị cấu trúc)","star":false,"trigger":"","why":"Vì sao xếp ở đây: mức quyết định rộng phía trên; ETH đã thử và dừng 15.50 dưới. Một nến đóng trên EMA 20 là lần đầu giá lấy lại EMA nhanh từ đầu tháng 11. Cách giá +1.29 cây — cần ★ chạy trước và vượt 7374.50.","favoured":null,"branches":[{"label":"nến 30 phút đóng trên 7392.75","dir":"LONG","entry":7397,"targets":[{"k":"T1","p":7425.25},{"k":"T2","p":7442.75},{"k":"T3","p":7495.25}],"runner":7540,"stop":7369,"rr":1.01}]}]}</script>
+<script src="../assets/report.js?v=b22695ca"></script>
+</body>
+</html>
