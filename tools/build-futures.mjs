@@ -965,6 +965,16 @@ function parseReport(text){
                 // can match is the label itself; a two-sided star writes "hai chiều" and the
                 // JS i flag case-folds the Vietnamese capitals.
                 /một chiều\s*[—–-]+\s*\**\s*(LONG|SHORT)\b/i.exec(primary) ||
+                // 12-01 drops the dash here too: "★ MỘT CHIỀU LONG — cả 3 dấu
+                // hiệu xu hướng đều đạt…". The side has to follow "một chiều"
+                // immediately, which keeps every other primary phrasing out of this
+                // branch: the dashed "một chiều — SHORT" is caught just above, and the
+                // side-first forms ("LONG một chiều", "★ là LONG một chiều") leave only
+                // punctuation after it. The one text naming a STALE side,
+                // "★ một chiều SHORT → hai chiều", sits in a §3 body check, never in
+                // the Primary setup block, so it cannot reach here. "hai chiều" does
+                // not contain "một chiều" and cannot match at all.
+                /một chiều\s*\**\s*(LONG|SHORT)\b/i.exec(primary) ||
                 // 11-19 calls the same thing "directional" rather than one-sided: "★ có
                 // hướng — LONG (đủ 3/3 dấu hiệu xu hướng...)". The dash is required and "xu
                 // hướng" in the same sentence is never followed by one, so only the label matches.
