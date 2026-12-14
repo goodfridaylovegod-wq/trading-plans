@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NQ price map — 2026-12-14</title>
+<script>if (window.self !== window.top) document.documentElement.classList.add("framed");</script>
+<link rel="stylesheet" href="../assets/report.css?v=ebf186d6">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="crumbs">
+    <a href="../../index.html#futures/2026-12-14/NQ">Trading Plans</a><span>/</span><span>Futures · Mon, Dec 14, 2026</span>
+    <nav class="sib" aria-label="Products"><a href="ES.html">ES</a><a href="NQ.html" aria-current="page">NQ</a><a href="GC.html">GC</a></nav>
+  </div>
+  <h1>NQ1!<span class="desc">E-mini Nasdaq-100 · CME</span></h1>
+  <p class="snap">26375.75 at 05:30 CT Mon 2026-12-14, Dec-14 overnight session · Overnight H/L 26560.00 / 26247.25 · Dec-11 RTH H/L 26520.75 / 25961.00, close 26317.50 · Plan for the Dec-14 RTH</p>
+  <div class="kpis"><div class="kpi"><span>Last</span><b>26375.75</b><small>30m ATR 118</small></div><div class="kpi star"><span>★ Level</span><b>26521.00</b><small>+145.25 from last · 1.23× 30m ATR</small></div><div class="kpi"><span>Favoured branch</span><b class="d-SHORT">▼ SHORT</b></div><div class="kpi"><span>Bias</span><b class="txt" title="BEARISH — below HVN 26685 and every falling EMA; the overnight breakout above the Dec-11 high failed, though Dec-11 value moved higher.">BEARISH</b></div></div>
+</header>
+<nav class="toc" aria-label="Sections"><a href="#primary">Setup</a><a href="#desk">Map & planner</a><a href="#ranked">Scenarios</a><a href="#takeaway">Takeaway</a><a href="#long-term">Long-term</a><a href="#trend-vol">Trend &amp; vol</a><a href="#price-map">Price map</a><a href="#profile">Profile</a><a href="#structure">Structure</a><a href="#full-scenarios">Full scenarios</a><a href="#alerts">Alerts</a></nav>
+<section class="primary" id="primary">
+  <div class="lbl">★ Primary setup</div>
+  <p>★ <code>26521.00</code> — <span class="d-SHORT">SHORT</span>-favoured: short a rejection of the Dec-11 <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> + <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> at 26521.00, stop 26600.00 (above the overnight high), targets 26420.50 → 26258.00 → 26115.50.</p>
+  <div class="notes"><h3>Changes since 2026-12-11</h3>
+<ul>
+<li>Dec-11 RTH: the ★ short at 26050.50 triggered on the opening bar but stopped out (26140.00) when the session rallied. RANK 4 (long above 26198.75) reached T1 26270.50 and T2 26443.00; T3 26655.50 was not reached.</li>
+<li>Dec-11 left a buying tail at 25965.00, single prints at 26176.00 / 26258.00 and a selling tail at 26521.00. RTH close 26317.50, inside the new value area (26236.00–26521.00, POC 26420.50), below the POC.</li>
+<li>Value moved Overlap Higher against Dec-10. The Dec-10 spike base 26050.50 and POC 26083.00 are no longer naked.</li>
+<li>Overnight (Dec-14): opened 26472.00, pushed to 26560.00 (above the Dec-11 high) and was rejected down to 26247.25, holding the 26258.00 single print / Dec-11 VAL zone.</li>
+<li>The ★ decision level moves up from 26050.50 to the Dec-11 VAH / selling tail at 26521.00.</li>
+</ul>
+</div>
+</section>
+
+
+<section class="desk" id="desk">
+  <div class="desk-grid">
+    <div class="card map-card" id="map-card">
+      <div class="card-head">
+        <h2>Price map</h2>
+        <div class="seg" id="zoomSeg" role="group" aria-label="Map range">
+          <button type="button" data-zoom="plan" aria-pressed="true">This plan</button>
+          <button type="button" data-zoom="levels" aria-pressed="false">All levels</button>
+          <button type="button" data-zoom="wide" aria-pressed="false">±2 daily ATR</button>
+        </div>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="k-line k-price"></i>Last price</span>
+        <span><i class="k-star">★</i>Decision level</span>
+        <span><i class="k-line"></i>Alert level</span>
+        <span><i class="k-dot k-long"></i>Long targets</span>
+        <span><i class="k-dot k-short"></i>Short targets</span>
+        <span><i class="k-zone"></i>Thin zone / risk</span>
+      </div>
+      <div class="map-wrap"><svg id="map" role="img" aria-label="Price map"></svg><div class="tip" id="tip" hidden></div></div>
+      <p class="map-note">Hover a line for its source; click an alert level to plan it. Every level is also in the <a href="#price-map">Price map</a> tables.</p>
+    </div>
+    <div class="card plan-card">
+      <div class="card-head"><h2>Trade planner</h2><span class="sub">4 alert levels</span></div>
+      <div class="lvls" id="lvls" role="listbox" aria-label="Alert levels"></div>
+      <div class="plan-ctl">
+        <div class="seg" id="dirSeg" role="group" aria-label="Direction">
+          <button type="button" data-dir="long">▲ Long</button>
+          <button type="button" data-dir="short">▼ Short</button>
+          <button type="button" data-dir="both">Both</button>
+        </div>
+        <span class="note">R measured from the level — your fill is the confirming 30-min close.</span>
+      </div>
+      <div id="planOut"></div>
+      <div class="popup" id="popupBox">
+        <div class="popup-head"><span>Alert text</span><button type="button" class="btn" id="copyBtn">Copy</button></div>
+        <pre id="popupText"></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scen" id="ranked">
+  <div class="card">
+    <div class="card-head"><h2>Ranked scenarios</h2><span class="sub">best first · ★ = today's A+ level</span></div>
+    <div class="rank-tabs" id="rankTabs" role="tablist" aria-label="Scenarios"></div>
+    <div id="rankOut"></div>
+  </div>
+</section>
+<details class="sec" id="takeaway" open><summary><h2>7. Final Takeaway</h2></summary><div class="sec-body"><ul>
+<li><strong>Current bias:</strong> BEARISH — below <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> 26685 and every falling EMA; the overnight breakout above the Dec-11 high failed, though Dec-11 value moved higher.</li>
+<li>Best levels to monitor: 26420.50 and 26521.00–26560.00 above; 26236.00, 25965.00 and 25846.50 below.</li>
+<li>Primary risk: Acceptance above 26560.00, which would extend the Dec-11 recovery toward 26655–26689.</li>
+<li>Highest-probability setup: RANK 1, a short on rejection at 26521.00.</li>
+</ul>
+</div></details><details class="sec" id="long-term"><summary><h2>1. Long-Term Context</h2></summary><div class="sec-body"><ul>
+<li>Major HVNs (daily AVP, anchor Mar-2020): 28378.75 · 26685.25 · 25845.50 · 24778.00 · 22956.50. LVNs: 28108.25 · 25347.50 · 24080.75.</li>
+<li>Price vs HVNs: between <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> 25845.50 (support, defended on Dec-11) and HVN 26685.25 (resistance, lost after Dec-9).</li>
+<li>Long-term bias: Bearish. Price is below HVN 26685 and every falling EMA.</li>
+</ul>
+</div></details><details class="sec" id="trend-vol"><summary><h2>2. Daily Trend &amp; Volatility</h2></summary><div class="sec-body"><ul>
+<li>Trend: Down (MA Explorer &quot;Bearish Trend&quot;).</li>
+<li>MA slope: EMA20 27010.50 · EMA50 27949.00 · EMA100 28543.50 · EMA200 28328.75 · EMA300 27696.75 (as of the Dec-11 close). Price is below every EMA; the stack is inverted and falling.</li>
+<li><abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr>: 866.50 (3.3% of price) — elevated.</li>
+<li>30-min ATR ≈ 118</li>
+<li>Environment classification: Downtrend, balancing. Dec-11 swept 25638.25 overnight and recovered to close up 307 points, inside its value area.</li>
+<li>Unfilled gaps: None (the Dec-14 opening gap above the 26348.50 Friday close was filled overnight).</li>
+</ul>
+</div></details><details class="sec" id="price-map"><summary><h2>3. Key Price Map</h2><span class="hint">full ladders, profile tables, naked levels</span></summary><div class="sec-body"><div class="sub"><h3 id="price-map-upside-ladder-from-26375-75">🔼 UPSIDE LADDER (from 26375.75)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Source</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>26420.50</td>
+<td>Dec-11 <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>26443.00</td>
+<td>30-min <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr></td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td><strong>26520.75 – 26560.00</strong></td>
+<td>Dec-11 high + <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> / <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> + overnight high</td>
+<td>★ DECISION</td>
+</tr>
+<tr>
+<td>26655.50 – 26688.75</td>
+<td>Dec-10 VAH + daily / 30-min <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>26934.50</td>
+<td>30-min LVN</td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td>27010.50</td>
+<td>EMA20</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>27031.50 – 27034.50</td>
+<td>Dec-10 selling tail + 30-min HVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>27093.75</td>
+<td>Naked VAH</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>27298.50 – 27307.75</td>
+<td>30-min HVN + selling tail</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+</tbody></table></div>
+</div><div class="sub"><h3 id="price-map-downside-ladder-from-26375-75">🔽 DOWNSIDE LADDER (from 26375.75)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Source</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>26317.50</td>
+<td>Dec-11 <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> close</td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td>26236.00 – 26258.00</td>
+<td>Dec-11 <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> + <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> + overnight low 26247.25</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>26176.00</td>
+<td>Single print</td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td>26115.50</td>
+<td>30-min HVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>26033.50</td>
+<td>30-min LVN</td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td>25961.00 – 25965.00</td>
+<td>Dec-11 RTH low + <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">buying tail</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>25842.50 – 25846.50</td>
+<td>Daily HVN + 30-min HVN + naked VAH</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>25715.00</td>
+<td>30-min LVN</td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td>25638.25</td>
+<td>Dec-11 overnight low</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>25347.50 – 25351.00</td>
+<td>Daily + 30-min LVN</td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td>25109.00</td>
+<td>Naked POC</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>25060.50 – 25078.00</td>
+<td>Buying tail + VAL + 30-min HVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>24777.50 – 24778.00</td>
+<td>Daily HVN + naked POC</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+</tbody></table></div>
+</div></div></details><details class="sec" id="profile"><summary><h2>4. Market Profile Context</h2></summary><div class="sec-body"><ul>
+<li>Value Area Relationship: Dec-11 VA 26236.00–26521.00, <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> 26420.50, vs Dec-10 VA 26050.50–26655.50. Overlap Higher. Dec-11 closed inside its value area, below the POC.</li>
+<li>Balance or Imbalance: Balanced. Dec-11 rotated up from a <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">buying tail</abbr> and stalled at a <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr>; the overnight session stayed inside 26247.25–26560.00.</li>
+<li>Acceptance / Rejection notes: The overnight break above the Dec-11 high (to 26560.00) was rejected; the overnight dip held the 26258.00 <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> just above the Dec-11 <abbr title="Value Area Low — bottom of the value area.">VAL</abbr>.</li>
+<li>Structural anomalies: Single prints at 26176.00 / 26258.00 below; naked <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> 27093.75 above; naked POCs 25109.00 and 24777.50 deep below.</li>
+</ul>
+</div></details><details class="sec" id="structure"><summary><h2>5. Market Structure Summary</h2></summary><div class="sec-body"><ul>
+<li>HH/HL or LH/LL: Daily lower high (26520.75 under 27058.00) and lower low (25638.25), with a strong recovery close.</li>
+<li>Range behavior: Inside 26247.25–26560.00 overnight, within the Dec-11 range 25638.25–26520.75.</li>
+<li>Current structural position: Inside the Dec-11 value area, below the <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr>, between the 26236 <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> and the 26521 <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr>.</li>
+<li>Structural bias: Bearish on the daily, balanced short-term.</li>
+</ul>
+</div></details><details class="sec" id="full-scenarios"><summary><h2>6. Forward Scenarios — Ranked</h2><span class="hint">all six in full</span></summary><div class="sec-body"><article class="rank star" data-rank="1"><h3 id="full-scenarios-rank-1-26521-00-dec-11-vah-selling-tail-rejects-short">★ RANK 1 — 26521.00 · Dec-11 VAH + selling tail rejects → <span class="d-SHORT">SHORT</span></h3><p>The Dec-11 <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> and the failed overnight breakout (26560.00) cap the bounce under the falling trend.</p>
+<ul>
+<li>Trigger: a 30-min <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> bar tests 26521.00–26560.00 and closes back below 26521.00.</li>
+<li>Entry: short ≈ 26521.00</li>
+<li>Target: T1 26420.50 · T2 26258.00 · T3 26115.50</li>
+<li>Stop Loss: tactical 26600.00 (79.00 risk from the 26521.00 entry), above the overnight high</li>
+<li>R:R: T1 1.3 · T2 3.3 · T3 5.1</li>
+</ul>
+<p>Favoured: <span class="d-SHORT">SHORT</span></p>
+</article><article class="rank" data-rank="2"><h3 id="full-scenarios-rank-2-26236-00-dec-11-val-overnight-low-breaks-short">RANK 2 — 26236.00 · Dec-11 VAL + overnight low breaks → <span class="d-SHORT">SHORT</span></h3><p>Acceptance below the Dec-11 value area and the overnight low repairs the single prints downward.</p>
+<ul>
+<li>Trigger: a 30-min RTH close below 26236.00.</li>
+<li>Entry: short ≈ 26236.00</li>
+<li>Target: T1 26115.50 · T2 25965.00 · T3 25846.50</li>
+<li>Stop Loss: tactical 26330.00 (94.00 risk from the 26236.00 entry)</li>
+<li>R:R: T1 1.3 · T2 2.9 · T3 4.1</li>
+</ul>
+<p>Favoured: <span class="d-SHORT">SHORT</span></p>
+</article><article class="rank" data-rank="3"><h3 id="full-scenarios-rank-3-25965-00-dec-11-buying-tail-holds-long">RANK 3 — 25965.00 · Dec-11 buying tail holds → <span class="d-LONG">LONG</span></h3><p>A rotation long off the Dec-11 RTH low and <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">buying tail</abbr>.</p>
+<ul>
+<li>Trigger: price tags 25961.00–25965.00 and a 30-min bar closes back above 25965.00.</li>
+<li>Entry: long ≈ 25965.00</li>
+<li>Target: T1 26115.50 · T2 26236.00 · T3 26420.50</li>
+<li>Stop Loss: tactical 25890.00 (75.00 risk from the 25965.00 entry)</li>
+<li>R:R: T1 2.0 · T2 3.6 · T3 6.1</li>
+</ul>
+<p>Favoured: <span class="d-LONG">LONG</span></p>
+</article><article class="rank" data-rank="4"><h3 id="full-scenarios-rank-4-26560-00-overnight-high-breaks-long">RANK 4 — 26560.00 · overnight high breaks → <span class="d-LONG">LONG</span></h3><p>Acceptance above the overnight high and the selling tail opens the Dec-10 <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> and the 26685 <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr>.</p>
+<ul>
+<li>Trigger: two 30-min RTH closes above 26560.00.</li>
+<li>Entry: long ≈ 26560.00</li>
+<li>Target: T1 26655.50 · T2 26934.50 · T3 27031.50</li>
+<li>Stop Loss: tactical 26460.00 (100.00 risk from the 26560.00 entry)</li>
+<li>R:R: T1 1.0 · T2 3.7 · T3 4.7</li>
+</ul>
+<p>Favoured: <span class="d-LONG">LONG</span></p>
+</article></div></details><details class="sec" id="alerts"><summary><h2>Alerts — NQ1! (4 levels)</h2><span class="hint">repeating level alerts</span></summary><div class="sec-body"><div class="tw"><table>
+<thead>
+<tr>
+<th>★</th>
+<th>Level</th>
+<th>Name</th>
+<th><span class="d-LONG">LONG</span></th>
+<th><span class="d-SHORT">SHORT</span></th>
+<th>ID</th>
+</tr>
+</thead>
+<tbody><tr class="star">
+<td>★</td>
+<td>26521.00</td>
+<td>Dec-11 <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> + <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr></td>
+<td>—</td>
+<td>T1 26420.50 T2 26258.00 T3 26115.50 SL 26600.00</td>
+<td>NQ-R1</td>
+</tr>
+<tr>
+<td></td>
+<td>26236.00</td>
+<td>Dec-11 <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> + overnight low</td>
+<td>—</td>
+<td>T1 26115.50 T2 25965.00 T3 25846.50 SL 26330.00</td>
+<td>NQ-R2</td>
+</tr>
+<tr>
+<td></td>
+<td>25965.00</td>
+<td>Dec-11 <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">buying tail</abbr></td>
+<td>T1 26115.50 T2 26236.00 T3 26420.50 SL 25890.00</td>
+<td>—</td>
+<td>NQ-R3</td>
+</tr>
+<tr>
+<td></td>
+<td>26560.00</td>
+<td>Overnight high</td>
+<td>T1 26655.50 T2 26934.50 T3 27031.50 SL 26460.00</td>
+<td>—</td>
+<td>NQ-R4</td>
+</tr>
+</tbody></table></div>
+</div></details>
+<footer>Built from NQ1-structured-2026-12-14.md · 2026-12-14 14:23 UTC</footer>
+</div>
+<script type="application/json" id="report-data">{"key":"NQ","ticker":"NQ1!","decimals":2,"last":26375.75,"star":26521,"favoured":"SHORT","atr30":118,"atrD":866.5,"ladder":[{"side":"up","p":[26420.5],"src":"Dec-11 POC","cls":"target","dec":false},{"side":"up","p":[26443],"src":"30-min LVN","cls":"pass","dec":false},{"side":"up","p":[26520.75,26560],"src":"Dec-11 high + VAH / selling tail + overnight high","cls":"target","dec":true},{"side":"up","p":[26655.5,26688.75],"src":"Dec-10 VAH + daily / 30-min HVN","cls":"target","dec":false},{"side":"up","p":[26934.5],"src":"30-min LVN","cls":"pass","dec":false},{"side":"up","p":[27010.5],"src":"EMA20","cls":"target","dec":false},{"side":"up","p":[27031.5,27034.5],"src":"Dec-10 selling tail + 30-min HVN","cls":"target","dec":false},{"side":"up","p":[27093.75],"src":"Naked VAH","cls":"target","dec":false},{"side":"up","p":[27298.5,27307.75],"src":"30-min HVN + selling tail","cls":"target","dec":false},{"side":"down","p":[26317.5],"src":"Dec-11 RTH close","cls":"pass","dec":false},{"side":"down","p":[26236,26258],"src":"Dec-11 VAL + single print + overnight low 26247.25","cls":"target","dec":false},{"side":"down","p":[26176],"src":"Single print","cls":"pass","dec":false},{"side":"down","p":[26115.5],"src":"30-min HVN","cls":"target","dec":false},{"side":"down","p":[26033.5],"src":"30-min LVN","cls":"pass","dec":false},{"side":"down","p":[25961,25965],"src":"Dec-11 RTH low + buying tail","cls":"target","dec":false},{"side":"down","p":[25842.5,25846.5],"src":"Daily HVN + 30-min HVN + naked VAH","cls":"target","dec":false},{"side":"down","p":[25715],"src":"30-min LVN","cls":"pass","dec":false},{"side":"down","p":[25638.25],"src":"Dec-11 overnight low","cls":"target","dec":false},{"side":"down","p":[25347.5,25351],"src":"Daily + 30-min LVN","cls":"pass","dec":false},{"side":"down","p":[25109],"src":"Naked POC","cls":"target","dec":false},{"side":"down","p":[25060.5,25078],"src":"Buying tail + VAL + 30-min HVN","cls":"target","dec":false},{"side":"down","p":[24777.5,24778],"src":"Daily HVN + naked POC","cls":"target","dec":false}],"alerts":[{"star":true,"level":26521,"name":"Dec-11 VAH + selling tail","long":null,"short":{"t":[26420.5,26258,26115.5],"sl":26600}},{"star":false,"level":26236,"name":"Dec-11 VAL + overnight low","long":null,"short":{"t":[26115.5,25965,25846.5],"sl":26330}},{"star":false,"level":25965,"name":"Dec-11 buying tail","long":{"t":[26115.5,26236,26420.5],"sl":25890},"short":null},{"star":false,"level":26560,"name":"Overnight high","long":{"t":[26655.5,26934.5,27031.5],"sl":26460},"short":null}],"scenarios":[{"rank":1,"slot":"","name":"26521.00 · Dec-11 VAH + selling tail rejects → SHORT","star":true,"trigger":"","why":"The Dec-11 selling tail and the failed overnight breakout (26560.00) cap the bounce under the falling trend.","favoured":"SHORT","branches":[{"label":"a 30-min RTH bar tests 26521.00–26560.00 and closes back below 26521.00.","dir":"SHORT","entry":26521,"targets":[{"k":"T1","p":26420.5},{"k":"T2","p":26258},{"k":"T3","p":26115.5}],"runner":null,"stop":26600,"rr":1.3}]},{"rank":2,"slot":"","name":"26236.00 · Dec-11 VAL + overnight low breaks → SHORT","star":false,"trigger":"","why":"Acceptance below the Dec-11 value area and the overnight low repairs the single prints downward.","favoured":"SHORT","branches":[{"label":"a 30-min RTH close below 26236.00.","dir":"SHORT","entry":26236,"targets":[{"k":"T1","p":26115.5},{"k":"T2","p":25965},{"k":"T3","p":25846.5}],"runner":null,"stop":26330,"rr":1.3}]},{"rank":3,"slot":"","name":"25965.00 · Dec-11 buying tail holds → LONG","star":false,"trigger":"","why":"A rotation long off the Dec-11 RTH low and buying tail.","favoured":"LONG","branches":[{"label":"price tags 25961.00–25965.00 and a 30-min bar closes back above 25965.00.","dir":"LONG","entry":25965,"targets":[{"k":"T1","p":26115.5},{"k":"T2","p":26236},{"k":"T3","p":26420.5}],"runner":null,"stop":25890,"rr":2}]},{"rank":4,"slot":"","name":"26560.00 · overnight high breaks → LONG","star":false,"trigger":"","why":"Acceptance above the overnight high and the selling tail opens the Dec-10 VAH and the 26685 HVN.","favoured":"LONG","branches":[{"label":"two 30-min RTH closes above 26560.00.","dir":"LONG","entry":26560,"targets":[{"k":"T1","p":26655.5},{"k":"T2","p":26934.5},{"k":"T3","p":27031.5}],"runner":null,"stop":26460,"rr":1}]}]}</script>
+<script src="../assets/report.js?v=ebf186d6"></script>
+</body>
+</html>
