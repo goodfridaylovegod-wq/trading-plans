@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NQ price map — 2026-12-17</title>
+<script>if (window.self !== window.top) document.documentElement.classList.add("framed");</script>
+<link rel="stylesheet" href="../assets/report.css?v=ebf186d6">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="crumbs">
+    <a href="../../index.html#futures/2026-12-17/NQ">Trading Plans</a><span>/</span><span>Futures · Thu, Dec 17, 2026</span>
+    <nav class="sib" aria-label="Products"><a href="ES.html">ES</a><a href="NQ.html" aria-current="page">NQ</a><a href="GC.html">GC</a></nav>
+  </div>
+  <h1>NQZ2026<span class="desc">E-mini Nasdaq-100, Dec-26 contract · CME</span></h1>
+  <p class="snap">26679.75 at 08:00 CT Thu 2026-12-17, before the RTH open · <strong>Contract: NQZ2026 (December), not NQ1! (now March)</strong> · Dec-16 RTH H/L 26374.25 / 25796.00, close 26245.00 · Overnight H/L 26785.50 / 26227.50 · Plan for the Dec-17 RTH (last full session of the December contract)</p>
+  <div class="kpis"><div class="kpi"><span>Last</span><b>26679.75</b><small>30m ATR 112.5</small></div><div class="kpi star"><span>★ Level</span><b>26605.75</b><small>−74.00 from last · 0.66× 30m ATR</small></div><div class="kpi"><span>Favoured branch</span><b class="d-LONG">▲ LONG</b></div><div class="kpi"><span>Bias</span><b class="txt" title="BULLISH short-term inside a BEARISH daily trend — the overnight rally cleared every afternoon target and tested the daily EMA20; price is still below EMA50 and higher.">BULLISH short-term</b></div></div>
+</header>
+<nav class="toc" aria-label="Sections"><a href="#primary">Setup</a><a href="#desk">Map & planner</a><a href="#ranked">Scenarios</a><a href="#takeaway">Takeaway</a><a href="#long-term">Long-term</a><a href="#trend-vol">Trend &amp; vol</a><a href="#price-map">Price map</a><a href="#profile">Profile</a><a href="#structure">Structure</a><a href="#full-scenarios">Full scenarios</a><a href="#alerts">Alerts</a></nav>
+<section class="primary" id="primary">
+  <div class="lbl">★ Primary setup</div>
+  <p>★ <code>26605.75</code> — <span class="d-LONG">LONG</span>-favoured: buy a pullback that holds the 30-min <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> 26605.75, stop 26530.00 (below the overnight 01:00–03:00 CT balance low 26528.75), targets 26717.50 → 26785.50 → 27031.50.</p>
+  <div class="notes"><h3>Changes since 2026-12-16 (afternoon plan, NQZ2026)</h3>
+<ul>
+<li>Same contract (NQZ2026); the afternoon levels carry over.</li>
+<li>Overnight: the low 26227.50 (19:00 CT) held 4.5 points above the ★ single print 26223.00, then price rallied 558 points to 26785.50 (06:00 CT).</li>
+<li>Taken out overnight: the selling tail 26369–26375, the 2D VAH 26516.50, the 30-min HVN 26605.75, the daily HVN 26685.25, the 2D selling tail 26717.50 and the daily EMA20 26749.25 — every afternoon-plan target (outside RTH).</li>
+<li>Price has slipped back to 26679.75, just under the daily HVN 26685.25, after holding 26629–26785 since 03:00 CT.</li>
+<li>The ★ decision level moves up from 26223.00 to 26605.75; the favoured side stays <span class="d-LONG">LONG</span>.</li>
+<li>Dropped from the ladder: 26302.00 (Dec-15 overnight high, now far below).</li>
+</ul>
+</div>
+</section>
+
+
+<section class="desk" id="desk">
+  <div class="desk-grid">
+    <div class="card map-card" id="map-card">
+      <div class="card-head">
+        <h2>Price map</h2>
+        <div class="seg" id="zoomSeg" role="group" aria-label="Map range">
+          <button type="button" data-zoom="plan" aria-pressed="true">This plan</button>
+          <button type="button" data-zoom="levels" aria-pressed="false">All levels</button>
+          <button type="button" data-zoom="wide" aria-pressed="false">±2 daily ATR</button>
+        </div>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="k-line k-price"></i>Last price</span>
+        <span><i class="k-star">★</i>Decision level</span>
+        <span><i class="k-line"></i>Alert level</span>
+        <span><i class="k-dot k-long"></i>Long targets</span>
+        <span><i class="k-dot k-short"></i>Short targets</span>
+        <span><i class="k-zone"></i>Thin zone / risk</span>
+      </div>
+      <div class="map-wrap"><svg id="map" role="img" aria-label="Price map"></svg><div class="tip" id="tip" hidden></div></div>
+      <p class="map-note">Hover a line for its source; click an alert level to plan it. Every level is also in the <a href="#price-map">Price map</a> tables.</p>
+    </div>
+    <div class="card plan-card">
+      <div class="card-head"><h2>Trade planner</h2><span class="sub">4 alert levels</span></div>
+      <div class="lvls" id="lvls" role="listbox" aria-label="Alert levels"></div>
+      <div class="plan-ctl">
+        <div class="seg" id="dirSeg" role="group" aria-label="Direction">
+          <button type="button" data-dir="long">▲ Long</button>
+          <button type="button" data-dir="short">▼ Short</button>
+          <button type="button" data-dir="both">Both</button>
+        </div>
+        <span class="note">R measured from the level — your fill is the confirming 30-min close.</span>
+      </div>
+      <div id="planOut"></div>
+      <div class="popup" id="popupBox">
+        <div class="popup-head"><span>Alert text</span><button type="button" class="btn" id="copyBtn">Copy</button></div>
+        <pre id="popupText"></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scen" id="ranked">
+  <div class="card">
+    <div class="card-head"><h2>Ranked scenarios</h2><span class="sub">best first · ★ = today's A+ level</span></div>
+    <div class="rank-tabs" id="rankTabs" role="tablist" aria-label="Scenarios"></div>
+    <div id="rankOut"></div>
+  </div>
+</section>
+<details class="sec" id="takeaway" open><summary><h2>7. Final Takeaway</h2></summary><div class="sec-body"><ul>
+<li><strong>Current bias:</strong> BULLISH short-term inside a BEARISH daily trend — the overnight rally cleared every afternoon target and tested the daily EMA20; price is still below EMA50 and higher.</li>
+<li>Best levels to monitor: 26605.75 and 26516.50 below; 26749.25–26785.50 above.</li>
+<li>Primary risk: The EMA20 rejection at 26785.50 holds and a close below 26516.50 unwinds the overnight rally. Last full session of the December contract.</li>
+<li>Highest-probability setup: RANK 1, a long on a hold of 26605.75.</li>
+</ul>
+</div></details><details class="sec" id="long-term"><summary><h2>1. Long-Term Context</h2></summary><div class="sec-body"><ul>
+<li>Major HVNs (daily AVP on the unadjusted continuous chart, anchor Mar-2020; carried): 29844.75 · 28378.75 · 26685.25 · 25845.50 · 24778.00 · 22956.50. LVNs: 28108.25 · 25347.50 · 24080.75.</li>
+<li>NQZ2026&#39;s own daily AVP (contract history) HVNs: 30778.25 · 29731.50 · 28356.50 · 27070.25; LVNs 30281.50 · 28977.50 · 28143.75.</li>
+<li>Price vs HVNs: at the daily <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> 26685.25 (traded above overnight, now just under it); next HVN above 27070.25.</li>
+<li>Long-term bias: Bearish. Price is at the daily EMA20 and below the falling EMA50 and every longer EMA.</li>
+</ul>
+</div></details><details class="sec" id="trend-vol"><summary><h2>2. Daily Trend &amp; Volatility</h2></summary><div class="sec-body"><ul>
+<li>Trend: Down (MA Explorer &quot;Bearish Trend&quot; on NQZ2026).</li>
+<li>MA slope: EMA20 26749.25 · EMA50 27728.00 · EMA100 28388.25 · EMA200 28220.00 · EMA300 27564.25 (carried). Overnight high 26785.50 poked above EMA20; price is back below it.</li>
+<li><abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr>: 840.25 (3.2% of price) — elevated.</li>
+<li>30-min ATR ≈ 112.5</li>
+<li>Environment classification: Downtrend bounce: reversal day followed by an overnight test of the daily EMA20.</li>
+<li>Unfilled gaps: None (Globex is continuous); the <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> open will be ~430 points above the Dec-16 close.</li>
+</ul>
+</div></details><details class="sec" id="price-map"><summary><h2>3. Key Price Map</h2><span class="hint">full ladders, profile tables, naked levels</span></summary><div class="sec-body"><div class="sub"><h3 id="price-map-upside-ladder-from-26679-75">🔼 UPSIDE LADDER (from 26679.75)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Source</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>26685.25</td>
+<td>Daily <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr></td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td>26717.50</td>
+<td>2D <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> + 2D session high 26717.00</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>26749.25</td>
+<td>Daily EMA20</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>26785.50</td>
+<td>Overnight high</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>27031.50</td>
+<td>Selling tail</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>27070.25</td>
+<td>NQZ2026 daily HVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+</tbody></table></div>
+</div><div class="sub"><h3 id="price-map-downside-ladder-from-26679-75">🔽 DOWNSIDE LADDER (from 26679.75)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Source</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>26629.00</td>
+<td>Overnight 07:30 CT low</td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td><strong>26605.75</strong></td>
+<td>30-min HVN + overnight 03:00 CT high</td>
+<td>★ DECISION</td>
+</tr>
+<tr>
+<td>26528.75</td>
+<td>Overnight balance low (01:00–03:00 CT)</td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td>26516.50</td>
+<td>2D <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> (Dec-14)</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>26369.00 – 26375.00</td>
+<td>Dec-16 <abbr title="Where the prior session's closing spike began. Open above = support; below = rejected.">spike base</abbr> + selling tail / <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> high 26374.25</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>26287.75</td>
+<td>30-min HVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>26223.00 – 26227.50</td>
+<td>Dec-16 <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> + overnight low</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>26162.00</td>
+<td>Dec-16 VAH</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>26082.50</td>
+<td>30-min HVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>26023.50</td>
+<td>Dec-16 <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+</tbody></table></div>
+</div></div></details><details class="sec" id="profile"><summary><h2>4. Market Profile Context</h2></summary><div class="sec-body"><ul>
+<li>Value Area Relationship: Dec-16 VA 25822.00–26162.00, <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> 26023.50, vs Dec-15 VA 25929.50–26101.50. Overlap Higher; Dec-16 closed above its value area.</li>
+<li>Overnight: one-sided rally 26227.50 → 26605.75 by 03:00 CT, then a balance 26629–26785.50.</li>
+<li>Balance or Imbalance: Imbalanced up; <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> opens far above prior value.</li>
+<li>Acceptance / Rejection notes: Overnight low held the <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr>; overnight high stalled just above the daily EMA20.</li>
+<li>Structural anomalies: The Dec-16 <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> 26375.00 was repaired overnight.</li>
+</ul>
+</div></details><details class="sec" id="structure"><summary><h2>5. Market Structure Summary</h2></summary><div class="sec-body"><ul>
+<li>HH/HL or LH/LL: Higher high (26785.50 over 26374.25) and higher low (26227.50 over 25550.00).</li>
+<li>Range behavior: Overnight range 26227.50–26785.50 (558.00, about 0.65 daily <abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr>) already used.</li>
+<li>Current structural position: Above all prior value, at the daily <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> 26685.25, under the overnight high.</li>
+<li>Structural bias: Short-term bullish inside a bearish daily trend.</li>
+</ul>
+</div></details><details class="sec" id="full-scenarios"><summary><h2>6. Forward Scenarios — Ranked</h2><span class="hint">all six in full</span></summary><div class="sec-body"><article class="rank star" data-rank="1"><h3 id="full-scenarios-rank-1-26605-75-30-min-hvn-holds-long">★ RANK 1 — 26605.75 · 30-min HVN holds → <span class="d-LONG">LONG</span></h3><p>The node the overnight rally broke through is the first support under the overnight balance. A hold keeps the gap accepted and points back to the high.</p>
+<ul>
+<li>Trigger: price tags 26605.75 and a 30-min <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> bar closes back above it.</li>
+<li>Entry: long ≈ 26605.75</li>
+<li>Target: T1 26717.50 · T2 26785.50 · T3 27031.50</li>
+<li>Stop Loss: tactical 26530.00 (75.75 risk from the 26605.75 entry), below the overnight balance low 26528.75</li>
+<li>R:R: T1 1.5 · T2 2.4 · T3 5.6</li>
+</ul>
+<p>Favoured: <span class="d-LONG">LONG</span></p>
+</article><article class="rank" data-rank="2"><h3 id="full-scenarios-rank-2-26749-25-daily-ema20-rejects-short">RANK 2 — 26749.25 · daily EMA20 rejects → <span class="d-SHORT">SHORT</span></h3><p>The overnight high pushed above the falling EMA20 and was sold. A failed RTH retest rotates back to the <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> and the 2D <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr>.</p>
+<ul>
+<li>Trigger: a 30-min RTH bar tests 26749.25–26785.50 and closes back below 26749.25.</li>
+<li>Entry: short ≈ 26749.25</li>
+<li>Target: T1 26685.25 · T2 26605.75 · T3 26516.50</li>
+<li>Stop Loss: tactical 26830.00 (80.75 risk from the 26749.25 entry), above the overnight high</li>
+<li>R:R: T1 0.8 · T2 1.8 · T3 2.9</li>
+</ul>
+<p>Favoured: <span class="d-SHORT">SHORT</span></p>
+</article><article class="rank" data-rank="3"><h3 id="full-scenarios-rank-3-26785-50-overnight-high-breaks-long">RANK 3 — 26785.50 · overnight high breaks → <span class="d-LONG">LONG</span></h3><p>Two 30-min closes above the overnight high put price above the EMA20 with the <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> 27031.50 next.</p>
+<ul>
+<li>Trigger: two 30-min RTH closes above 26785.50.</li>
+<li>Entry: long ≈ 26785.50</li>
+<li>Target: T1 27031.50 · T2 27070.25</li>
+<li>Stop Loss: tactical 26710.00 (75.50 risk from the 26785.50 entry)</li>
+<li>R:R: T1 3.3 · T2 3.8</li>
+</ul>
+<p>Favoured: <span class="d-LONG">LONG</span></p>
+</article><article class="rank" data-rank="4"><h3 id="full-scenarios-rank-4-26516-50-back-below-2d-vah-short">RANK 4 — 26516.50 · back below 2D VAH → <span class="d-SHORT">SHORT</span></h3><p>A 30-min close below the 2D VAH means the overnight break failed; the Dec-16 high and <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> come back.</p>
+<ul>
+<li>Trigger: a 30-min RTH close below 26516.50.</li>
+<li>Entry: short ≈ 26516.50</li>
+<li>Target: T1 26369.00 · T2 26223.00 · T3 26162.00</li>
+<li>Stop Loss: tactical 26590.00 (73.50 risk from the 26516.50 entry)</li>
+<li>R:R: T1 2.0 · T2 4.0 · T3 4.8</li>
+</ul>
+<p>Favoured: <span class="d-SHORT">SHORT</span></p>
+</article></div></details><details class="sec" id="alerts"><summary><h2>Alerts — NQZ2026 (4 levels)</h2><span class="hint">repeating level alerts</span></summary><div class="sec-body"><div class="tw"><table>
+<thead>
+<tr>
+<th>★</th>
+<th>Level</th>
+<th>Name</th>
+<th><span class="d-LONG">LONG</span></th>
+<th><span class="d-SHORT">SHORT</span></th>
+<th>ID</th>
+</tr>
+</thead>
+<tbody><tr class="star">
+<td>★</td>
+<td>26605.75</td>
+<td>30-min <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr></td>
+<td>T1 26717.50 T2 26785.50 T3 27031.50 SL 26530.00</td>
+<td>—</td>
+<td>NQ-R1</td>
+</tr>
+<tr>
+<td></td>
+<td>26749.25</td>
+<td>EMA20 rejects</td>
+<td>—</td>
+<td>T1 26685.25 T2 26605.75 T3 26516.50 SL 26830.00</td>
+<td>NQ-R2</td>
+</tr>
+<tr>
+<td></td>
+<td>26785.50</td>
+<td>Overnight high breaks</td>
+<td>T1 27031.50 T2 27070.25 SL 26710.00</td>
+<td>—</td>
+<td>NQ-R3</td>
+</tr>
+<tr>
+<td></td>
+<td>26516.50</td>
+<td>Back below 2D <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr></td>
+<td>—</td>
+<td>T1 26369.00 T2 26223.00 T3 26162.00 SL 26590.00</td>
+<td>NQ-R4</td>
+</tr>
+</tbody></table></div>
+</div></details>
+<footer>Built from NQ1-structured-2026-12-17.md · 2026-12-17 14:28 UTC</footer>
+</div>
+<script type="application/json" id="report-data">{"key":"NQ","ticker":"NQZ2026","decimals":2,"last":26679.75,"star":26605.75,"favoured":"LONG","atr30":112.5,"atrD":840.25,"ladder":[{"side":"up","p":[26685.25],"src":"Daily HVN","cls":"pass","dec":false},{"side":"up","p":[26717.5],"src":"2D selling tail + 2D session high 26717.00","cls":"target","dec":false},{"side":"up","p":[26749.25],"src":"Daily EMA20","cls":"target","dec":false},{"side":"up","p":[26785.5],"src":"Overnight high","cls":"target","dec":false},{"side":"up","p":[27031.5],"src":"Selling tail","cls":"target","dec":false},{"side":"up","p":[27070.25],"src":"NQZ2026 daily HVN","cls":"target","dec":false},{"side":"down","p":[26629],"src":"Overnight 07:30 CT low","cls":"pass","dec":false},{"side":"down","p":[26605.75],"src":"30-min HVN + overnight 03:00 CT high","cls":"target","dec":true},{"side":"down","p":[26528.75],"src":"Overnight balance low (01:00–03:00 CT)","cls":"pass","dec":false},{"side":"down","p":[26516.5],"src":"2D VAH (Dec-14)","cls":"target","dec":false},{"side":"down","p":[26369,26375],"src":"Dec-16 spike base + selling tail / RTH high 26374.25","cls":"target","dec":false},{"side":"down","p":[26287.75],"src":"30-min HVN","cls":"target","dec":false},{"side":"down","p":[26223,26227.5],"src":"Dec-16 single print + overnight low","cls":"target","dec":false},{"side":"down","p":[26162],"src":"Dec-16 VAH","cls":"target","dec":false},{"side":"down","p":[26082.5],"src":"30-min HVN","cls":"target","dec":false},{"side":"down","p":[26023.5],"src":"Dec-16 POC","cls":"target","dec":false}],"alerts":[{"star":true,"level":26605.75,"name":"30-min HVN","long":{"t":[26717.5,26785.5,27031.5],"sl":26530},"short":null},{"star":false,"level":26749.25,"name":"EMA20 rejects","long":null,"short":{"t":[26685.25,26605.75,26516.5],"sl":26830}},{"star":false,"level":26785.5,"name":"Overnight high breaks","long":{"t":[27031.5,27070.25],"sl":26710},"short":null},{"star":false,"level":26516.5,"name":"Back below 2D VAH","long":null,"short":{"t":[26369,26223,26162],"sl":26590}}],"scenarios":[{"rank":1,"slot":"","name":"26605.75 · 30-min HVN holds → LONG","star":true,"trigger":"","why":"The node the overnight rally broke through is the first support under the overnight balance. A hold keeps the gap accepted and points back to the high.","favoured":"LONG","branches":[{"label":"price tags 26605.75 and a 30-min RTH bar closes back above it.","dir":"LONG","entry":26605.75,"targets":[{"k":"T1","p":26717.5},{"k":"T2","p":26785.5},{"k":"T3","p":27031.5}],"runner":null,"stop":26530,"rr":1.5}]},{"rank":2,"slot":"","name":"26749.25 · daily EMA20 rejects → SHORT","star":false,"trigger":"","why":"The overnight high pushed above the falling EMA20 and was sold. A failed RTH retest rotates back to the HVN and the 2D VAH.","favoured":"SHORT","branches":[{"label":"a 30-min RTH bar tests 26749.25–26785.50 and closes back below 26749.25.","dir":"SHORT","entry":26749.25,"targets":[{"k":"T1","p":26685.25},{"k":"T2","p":26605.75},{"k":"T3","p":26516.5}],"runner":null,"stop":26830,"rr":0.8}]},{"rank":3,"slot":"","name":"26785.50 · overnight high breaks → LONG","star":false,"trigger":"","why":"Two 30-min closes above the overnight high put price above the EMA20 with the selling tail 27031.50 next.","favoured":"LONG","branches":[{"label":"two 30-min RTH closes above 26785.50.","dir":"LONG","entry":26785.5,"targets":[{"k":"T1","p":27031.5},{"k":"T2","p":27070.25}],"runner":null,"stop":26710,"rr":3.3}]},{"rank":4,"slot":"","name":"26516.50 · back below 2D VAH → SHORT","star":false,"trigger":"","why":"A 30-min close below the 2D VAH means the overnight break failed; the Dec-16 high and single print come back.","favoured":"SHORT","branches":[{"label":"a 30-min RTH close below 26516.50.","dir":"SHORT","entry":26516.5,"targets":[{"k":"T1","p":26369},{"k":"T2","p":26223},{"k":"T3","p":26162}],"runner":null,"stop":26590,"rr":2}]}]}</script>
+<script src="../assets/report.js?v=ebf186d6"></script>
+</body>
+</html>
