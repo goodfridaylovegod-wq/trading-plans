@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ES price map — 2026-12-20</title>
+<script>if (window.self !== window.top) document.documentElement.classList.add("framed");</script>
+<link rel="stylesheet" href="../assets/report.css?v=ebf186d6">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="crumbs">
+    <a href="../../index.html#futures/2026-12-20/ES">Trading Plans</a><span>/</span><span>Futures · Sun, Dec 20, 2026</span>
+    <nav class="sib" aria-label="Products"><a href="ES.html" aria-current="page">ES</a><a href="NQ.html">NQ</a><a href="GC.html">GC</a></nav>
+  </div>
+  <h1>ES<span class="desc"></span></h1>
+  <p class="snap">7372.00 at 16:00 CT Fri 2026-12-18, weekly close · <strong>Contract: March (ES1! = ESH2027, back-adjusted)</strong> · Week of Dec-14 O/H/L/C 7161.50 / 7383.75 / 6922.25 / 7372.00 · Prior week H/L 7393.50 / 7053.00 · <strong>WEEK-AHEAD plan for Mon Dec-21 – Thu Dec-24</strong> (holiday week: Thu Dec-24 early close, Fri Dec-25 closed; check CME hours)</p>
+  <div class="kpis"><div class="kpi"><span>Last</span><b>7372.00</b><small>30m ATR 16.5</small></div><div class="kpi star"><span>★ Level</span><b>7306.25</b><small>−65.75 from last · 3.98× 30m ATR</small></div><div class="kpi"><span>Favoured branch</span><b class="d-LONG">▲ LONG</b></div><div class="kpi"><span>Bias</span><b class="txt" title="BULLISH for the week inside a BEARISH daily trend — a weekly failed breakdown closed at its high; the daily EMA50 / weekly 50-EMA band 7426–7451 is still above.">BULLISH</b></div></div>
+</header>
+<nav class="toc" aria-label="Sections"><a href="#primary">Setup</a><a href="#desk">Map & planner</a><a href="#ranked">Scenarios</a><a href="#takeaway">Takeaway</a><a href="#long-term">Long-term</a><a href="#trend-vol">Trend &amp; vol</a><a href="#price-map">Price map</a><a href="#profile">Profile</a><a href="#structure">Structure</a><a href="#full-scenarios">Full scenarios</a><a href="#alerts">Alerts</a></nav>
+<section class="primary" id="primary">
+  <div class="lbl">★ Primary setup</div>
+  <p>★ <code>7306.25</code> — <span class="d-LONG">LONG</span>-favoured: buy a weekly pullback that holds the Dec-18 <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> / <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> / <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr> at 7299.50–7306.25 (above the daily EMA20 7282.00), stop 7265.00 (below the <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">buying tail</abbr> 7267.25), targets 7393.50 → 7426.25 → 7500.75.</p>
+  <div class="notes"><h1>Symbol: ES1! = ESH2027 (E-mini S&amp;P 500, Mar-27 contract · CME)</h1>
+<h3>Changes since 2026-12-18 (afternoon plan, March)</h3>
+<ul>
+<li>This is a swing plan for the whole week; the daily 6:00 AM and 2:15 PM plans keep the intraday levels (Monday&#39;s ★ is 7360.75).</li>
+<li>Weekly bar: a bullish reversal week. It swept the Nov-16 week low 6960.50 (low 6922.25 on Tue), then rallied 461.50 points and closed at the high, just under the prior week&#39;s high 7393.50.</li>
+<li>Weekly Moving Average Explorer: &quot;Bullish Trend&quot;; 20-EMA 7521.00 · 50-EMA 7426.25 · 100-EMA 7099.75 · 200-EMA 6526.00 · 300-EMA 6067.25; weekly ATR 270.75. Price is under the weekly 20- and 50-EMA, above the 100-EMA.</li>
+<li>Daily still &quot;Bearish Trend&quot; (EMA20 7282.00 · EMA50 7451.25 · EMA200 7493.00); daily ATR 159.50.</li>
+</ul>
+</div>
+</section>
+
+
+<section class="desk" id="desk">
+  <div class="desk-grid">
+    <div class="card map-card" id="map-card">
+      <div class="card-head">
+        <h2>Price map</h2>
+        <div class="seg" id="zoomSeg" role="group" aria-label="Map range">
+          <button type="button" data-zoom="plan" aria-pressed="true">This plan</button>
+          <button type="button" data-zoom="levels" aria-pressed="false">All levels</button>
+          <button type="button" data-zoom="wide" aria-pressed="false">±2 daily ATR</button>
+        </div>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="k-line k-price"></i>Last price</span>
+        <span><i class="k-star">★</i>Decision level</span>
+        <span><i class="k-line"></i>Alert level</span>
+        <span><i class="k-dot k-long"></i>Long targets</span>
+        <span><i class="k-dot k-short"></i>Short targets</span>
+        <span><i class="k-zone"></i>Thin zone / risk</span>
+      </div>
+      <div class="map-wrap"><svg id="map" role="img" aria-label="Price map"></svg><div class="tip" id="tip" hidden></div></div>
+      <p class="map-note">Hover a line for its source; click an alert level to plan it. Every level is also in the <a href="#price-map">Price map</a> tables.</p>
+    </div>
+    <div class="card plan-card">
+      <div class="card-head"><h2>Trade planner</h2><span class="sub">4 alert levels</span></div>
+      <div class="lvls" id="lvls" role="listbox" aria-label="Alert levels"></div>
+      <div class="plan-ctl">
+        <div class="seg" id="dirSeg" role="group" aria-label="Direction">
+          <button type="button" data-dir="long">▲ Long</button>
+          <button type="button" data-dir="short">▼ Short</button>
+          <button type="button" data-dir="both">Both</button>
+        </div>
+        <span class="note">R measured from the level — your fill is the confirming 30-min close.</span>
+      </div>
+      <div id="planOut"></div>
+      <div class="popup" id="popupBox">
+        <div class="popup-head"><span>Alert text</span><button type="button" class="btn" id="copyBtn">Copy</button></div>
+        <pre id="popupText"></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scen" id="ranked">
+  <div class="card">
+    <div class="card-head"><h2>Ranked scenarios</h2><span class="sub">best first · ★ = today's A+ level</span></div>
+    <div class="rank-tabs" id="rankTabs" role="tablist" aria-label="Scenarios"></div>
+    <div id="rankOut"></div>
+  </div>
+</section>
+<details class="sec" id="takeaway" open><summary><h2>7. Final Takeaway</h2></summary><div class="sec-body"><ul>
+<li><strong>Current bias:</strong> BULLISH for the week inside a BEARISH daily trend — a weekly failed breakdown closed at its high; the daily EMA50 / weekly 50-EMA band 7426–7451 is still above.</li>
+<li>Best levels to monitor: 7383.75–7393.50 and 7426.25–7451.25 above; 7299.50–7306.25 and 7282.00 below.</li>
+<li>Primary risk: Thin holiday trading (Thu early close, Fri closed) can stretch moves and fake breaks; year-end flows.</li>
+<li>Highest-probability setup: RANK 1, a long on a pullback that holds 7306.25.</li>
+</ul>
+</div></details><details class="sec" id="long-term"><summary><h2>1. Long-Term Context</h2></summary><div class="sec-body"><ul>
+<li>Major HVNs (daily AVP, anchor Mar-2020, carried): 7826.50 · 7720.50 · 7675.75 · 7603.00 · 7468.75 · 7330.00 · 7174.75 · 7090.00 · 6998.25 · 6824.25. LVNs: 7697.00 · 7617.00 · 7523.00 · 7447.75 · 7386.50 · 7299.50 · 7104.25 · 7036.00.</li>
+<li>Price vs HVNs: above the thin 7330.00 <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr>, under the 7386.50 <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr>; next HVN above 7468.75.</li>
+<li>Long-term bias: Neutral to bullish on the weekly (uptrend label, weekly 100-EMA held), bearish on the daily until the EMA50 / weekly 50-EMA 7426–7451 is reclaimed.</li>
+</ul>
+</div></details><details class="sec" id="trend-vol"><summary><h2>2. Daily Trend &amp; Volatility</h2></summary><div class="sec-body"><ul>
+<li>Trend: Weekly up (&quot;Bullish Trend&quot;); daily down (&quot;Bearish Trend&quot;) with a two-day bounce.</li>
+<li>MA slope: Weekly 20-EMA 7521.00 · 50-EMA 7426.25 · 100-EMA 7099.75. Daily EMA20 7282.00 · EMA50 7451.25 · EMA100 7547.00 · EMA200 7493.00 · EMA300 7364.25.</li>
+<li><abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr> condition: weekly ATR 270.75 (3.7%), daily ATR 159.50 (2.2%) — normal; expect lower volume in the holiday week.</li>
+<li>30-min ATR ≈ 16.50</li>
+<li>Environment classification: Weekly reversal up inside a daily downtrend; holiday-thin week.</li>
+<li>Unfilled gaps: None near price on March (Globex is continuous).</li>
+</ul>
+</div></details><details class="sec" id="price-map"><summary><h2>3. Key Price Map</h2><span class="hint">full ladders, profile tables, naked levels</span></summary><div class="sec-body"><div class="sub"><h3 id="price-map-upside-ladder-from-7372-00">🔼 UPSIDE LADDER (from 7372.00)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Source</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>7383.75 – 7393.50</td>
+<td>Week high + Dec-18 <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> 7384.25 + LVNs 7386.50 / 7393.25 + prior week high 7393.50</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7407.75</td>
+<td>Naked <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7426.25</td>
+<td>Weekly 50-EMA</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7446.75 – 7451.25</td>
+<td>Naked selling tail + <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr> 7447.75 + naked <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> 7450.50 + daily EMA50</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7468.75 – 7475.00</td>
+<td>Daily <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> + naked <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> 7470.00 + 30-min HVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7489.50 – 7500.75</td>
+<td>Naked VAH + daily EMA200 7493.00 + Nov-30 week high / naked <abbr title="Unfinished high — a repair magnet likely to be revisited.">weak high</abbr> 7500.75</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7521.00 – 7523.00</td>
+<td>Weekly 20-EMA + daily LVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7603.00</td>
+<td>Daily HVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+</tbody></table></div>
+</div><div class="sub"><h3 id="price-map-downside-ladder-from-7372-00">🔽 DOWNSIDE LADDER (from 7372.00)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Source</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>7355.00 – 7364.25</td>
+<td>30-min HVN + Dec-18 POC 7360.75 + daily EMA300</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7330.00 – 7348.25</td>
+<td>Daily HVN + Dec-18 single prints 7342.25 / 7348.25</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td><strong>7299.50 – 7306.25</strong></td>
+<td>Dec-18 VAL + <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> 7300.25 + daily / 30-min LVN</td>
+<td>★ DECISION</td>
+</tr>
+<tr>
+<td>7282.00</td>
+<td>Daily EMA20</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7267.25 – 7270.00</td>
+<td>Dec-18 <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">buying tail</abbr> + Dec-17 <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> high</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7241.50</td>
+<td>Dec-17 POC (naked)</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7215.00 – 7218.50</td>
+<td>Dec-17 single print + 30-min LVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7174.75</td>
+<td>Daily HVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7099.75</td>
+<td>Weekly 100-EMA</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>6922.25 – 6960.50</td>
+<td>Week low + Nov-16 week low</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+</tbody></table></div>
+</div></div></details><details class="sec" id="profile"><summary><h2>4. Market Profile Context</h2></summary><div class="sec-body"><ul>
+<li>Value Area Relationship: Dec-18 VA 7306.25–7384.25 (<abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> 7360.75) higher than Dec-17 VA 7192.00–7271.00, no overlap; two higher value days to end the week.</li>
+<li>Balance or Imbalance: Imbalanced up into the weekly close; Friday afternoon balanced 7348.50–7383.75.</li>
+<li>Acceptance / Rejection notes: Accepted above the daily EMA20 and EMA300; the 7383.75–7393.50 area (week high, <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr>, prior week high) is untested resistance.</li>
+<li>Structural anomalies: Single prints 7342.25 / 7348.25 / 7300.25 and <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">buying tail</abbr> 7267.25 below; naked Dec-17 POC 7241.50; Tuesday&#39;s 6922.25 low swept the Nov-16 low.</li>
+</ul>
+</div></details><details class="sec" id="structure"><summary><h2>5. Market Structure Summary</h2></summary><div class="sec-body"><ul>
+<li>HH/HL or LH/LL: Weekly: lower low (6922.25 under 6960.50), then a close at the high — a failed breakdown. Daily: higher highs and higher lows for two days.</li>
+<li>Range behavior: The Nov-30 week range 7340.75–7500.75 is the box above; price is back inside it.</li>
+<li>Current structural position: At the weekly high, under the 7393.50 prior week high and the 7426–7451 EMA band.</li>
+<li>Structural bias: Bullish for the week while above 7282.00; the 7426–7451 band is the first real test.</li>
+</ul>
+</div></details><details class="sec" id="full-scenarios"><summary><h2>6. Forward Scenarios — Ranked</h2><span class="hint">all six in full</span></summary><div class="sec-body"><article class="rank star" data-rank="1"><h3 id="full-scenarios-rank-1-7306-25-weekly-pullback-holds-val-single-print-long">★ RANK 1 — 7306.25 · weekly pullback holds VAL / single print → <span class="d-LONG">LONG</span></h3><p>The reversal week closed at its high. A first pullback that holds Friday&#39;s <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> and <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr>, above the daily EMA20, keeps the failed breakdown intact.</p>
+<ul>
+<li>Trigger: price tags 7299.50–7306.25 and a 30-min bar closes back above 7306.25 (any day Mon–Wed).</li>
+<li>Entry: long ≈ 7306.25</li>
+<li>Target: T1 7393.50 · T2 7426.25 · T3 7500.75</li>
+<li>Stop Loss: swing 7265.00 (41.25 risk from the 7306.25 entry), below the <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">buying tail</abbr> 7267.25</li>
+<li>R:R: T1 2.1 · T2 2.9 · T3 4.7</li>
+</ul>
+<p>Favoured: <span class="d-LONG">LONG</span></p>
+</article><article class="rank" data-rank="2"><h3 id="full-scenarios-rank-2-7446-75-daily-ema50-weekly-50-ema-band-rejects-short">RANK 2 — 7446.75 · daily EMA50 / weekly 50-EMA band rejects → <span class="d-SHORT">SHORT</span></h3><p>The daily trend is still down. A first test of the 7426–7451 band (weekly 50-EMA, daily EMA50, <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr>, naked <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr>) that fails rotates back into Friday&#39;s value.</p>
+<ul>
+<li>Trigger: a 30-min bar trades into 7426.25–7451.25 and the day closes back below 7426.25.</li>
+<li>Entry: short ≈ 7446.75</li>
+<li>Target: T1 7393.50 · T2 7360.75 · T3 7306.25</li>
+<li>Stop Loss: swing 7478.00 (31.25 risk from the 7446.75 entry), above the <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> / naked <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> 7468.75–7475.00</li>
+<li>R:R: T1 1.7 · T2 2.8 · T3 4.5</li>
+</ul>
+<p>Favoured: <span class="d-SHORT">SHORT</span></p>
+</article><article class="rank" data-rank="3"><h3 id="full-scenarios-rank-3-7451-25-daily-close-above-the-ema50-long">RANK 3 — 7451.25 · daily close above the EMA50 → <span class="d-LONG">LONG</span></h3><p>A daily close above 7451.25 reclaims the daily EMA50 and the weekly 50-EMA and opens the Nov-30 week high and the weekly 20-EMA.</p>
+<ul>
+<li>Trigger: a daily close above 7451.25.</li>
+<li>Entry: long ≈ 7451.25</li>
+<li>Target: T1 7500.75 · T2 7521.00 · T3 7603.00</li>
+<li>Stop Loss: swing 7420.00 (31.25 risk from the 7451.25 entry)</li>
+<li>R:R: T1 1.6 · T2 2.2 · T3 4.9</li>
+</ul>
+<p>Favoured: <span class="d-LONG">LONG</span></p>
+</article><article class="rank" data-rank="4"><h3 id="full-scenarios-rank-4-7282-00-daily-close-below-the-ema20-short">RANK 4 — 7282.00 · daily close below the EMA20 → <span class="d-SHORT">SHORT</span></h3><p>A daily close below the daily EMA20 fails the bounce and puts the naked Dec-17 POC and the 7174.75 HVN back in play.</p>
+<ul>
+<li>Trigger: a daily close below 7282.00.</li>
+<li>Entry: short ≈ 7282.00</li>
+<li>Target: T1 7241.50 · T2 7218.00 · T3 7174.75</li>
+<li>Stop Loss: swing 7310.00 (28.00 risk from the 7282.00 entry)</li>
+<li>R:R: T1 1.5 · T2 2.3 · T3 3.8</li>
+</ul>
+<p>Favoured: <span class="d-SHORT">SHORT</span></p>
+</article></div></details><details class="sec" id="alerts"><summary><h2>Alerts — ES1! / MES1! (4 levels)</h2><span class="hint">repeating level alerts</span></summary><div class="sec-body"><div class="tw"><table>
+<thead>
+<tr>
+<th>★</th>
+<th>Level</th>
+<th>Name</th>
+<th><span class="d-LONG">LONG</span></th>
+<th><span class="d-SHORT">SHORT</span></th>
+<th>ID</th>
+</tr>
+</thead>
+<tbody><tr class="star">
+<td>★</td>
+<td>7306.25</td>
+<td>Weekly pullback holds <abbr title="Value Area Low — bottom of the value area.">VAL</abbr></td>
+<td>T1 7393.50 T2 7426.25 T3 7500.75 SL 7265.00</td>
+<td>—</td>
+<td>ES-W1</td>
+</tr>
+<tr>
+<td></td>
+<td>7446.75</td>
+<td>EMA50 band rejects</td>
+<td>—</td>
+<td>T1 7393.50 T2 7360.75 T3 7306.25 SL 7478.00</td>
+<td>ES-W2</td>
+</tr>
+<tr>
+<td></td>
+<td>7451.25</td>
+<td>Daily close above EMA50</td>
+<td>T1 7500.75 T2 7521.00 T3 7603.00 SL 7420.00</td>
+<td>—</td>
+<td>ES-W3</td>
+</tr>
+<tr>
+<td></td>
+<td>7282.00</td>
+<td>Daily close below EMA20</td>
+<td>—</td>
+<td>T1 7241.50 T2 7218.00 T3 7174.75 SL 7310.00</td>
+<td>ES-W4</td>
+</tr>
+</tbody></table></div>
+</div></details>
+<footer>Built from ES1-structured-2026-12-20.md · 2026-12-18 23:13 UTC</footer>
+</div>
+<script type="application/json" id="report-data">{"key":"ES","ticker":"ES","decimals":2,"last":7372,"star":7306.25,"favoured":"LONG","atr30":16.5,"atrD":270.75,"ladder":[{"side":"up","p":[7383.75,7393.5],"src":"Week high + Dec-18 selling tail 7384.25 + LVNs 7386.50 / 7393.25 + prior week high 7393.50","cls":"target","dec":false},{"side":"up","p":[7407.75],"src":"Naked VAH","cls":"target","dec":false},{"side":"up","p":[7426.25],"src":"Weekly 50-EMA","cls":"target","dec":false},{"side":"up","p":[7446.75,7451.25],"src":"Naked selling tail + LVN 7447.75 + naked VAL 7450.50 + daily EMA50","cls":"target","dec":false},{"side":"up","p":[7468.75,7475],"src":"Daily HVN + naked POC 7470.00 + 30-min HVN","cls":"target","dec":false},{"side":"up","p":[7489.5,7500.75],"src":"Naked VAH + daily EMA200 7493.00 + Nov-30 week high / naked weak high 7500.75","cls":"target","dec":false},{"side":"up","p":[7521,7523],"src":"Weekly 20-EMA + daily LVN","cls":"target","dec":false},{"side":"up","p":[7603],"src":"Daily HVN","cls":"target","dec":false},{"side":"down","p":[7355,7364.25],"src":"30-min HVN + Dec-18 POC 7360.75 + daily EMA300","cls":"target","dec":false},{"side":"down","p":[7330,7348.25],"src":"Daily HVN + Dec-18 single prints 7342.25 / 7348.25","cls":"target","dec":false},{"side":"down","p":[7299.5,7306.25],"src":"Dec-18 VAL + single print 7300.25 + daily / 30-min LVN","cls":"target","dec":true},{"side":"down","p":[7282],"src":"Daily EMA20","cls":"target","dec":false},{"side":"down","p":[7267.25,7270],"src":"Dec-18 buying tail + Dec-17 RTH high","cls":"target","dec":false},{"side":"down","p":[7241.5],"src":"Dec-17 POC (naked)","cls":"target","dec":false},{"side":"down","p":[7215,7218.5],"src":"Dec-17 single print + 30-min LVN","cls":"target","dec":false},{"side":"down","p":[7174.75],"src":"Daily HVN","cls":"target","dec":false},{"side":"down","p":[7099.75],"src":"Weekly 100-EMA","cls":"target","dec":false},{"side":"down","p":[6922.25,6960.5],"src":"Week low + Nov-16 week low","cls":"target","dec":false}],"alerts":[{"star":true,"level":7306.25,"name":"Weekly pullback holds VAL","long":{"t":[7393.5,7426.25,7500.75],"sl":7265},"short":null},{"star":false,"level":7446.75,"name":"EMA50 band rejects","long":null,"short":{"t":[7393.5,7360.75,7306.25],"sl":7478}},{"star":false,"level":7451.25,"name":"Daily close above EMA50","long":{"t":[7500.75,7521,7603],"sl":7420},"short":null},{"star":false,"level":7282,"name":"Daily close below EMA20","long":null,"short":{"t":[7241.5,7218,7174.75],"sl":7310}}],"scenarios":[{"rank":1,"slot":"","name":"7306.25 · weekly pullback holds VAL / single print → LONG","star":true,"trigger":"","why":"The reversal week closed at its high. A first pullback that holds Friday's VAL and single print, above the daily EMA20, keeps the failed breakdown intact.","favoured":"LONG","branches":[{"label":"price tags 7299.50–7306.25 and a 30-min bar closes back above 7306.25 (any day Mon–Wed).","dir":"LONG","entry":7306.25,"targets":[{"k":"T1","p":7393.5},{"k":"T2","p":7426.25},{"k":"T3","p":7500.75}],"runner":null,"stop":7265,"rr":2.1}]},{"rank":2,"slot":"","name":"7446.75 · daily EMA50 / weekly 50-EMA band rejects → SHORT","star":false,"trigger":"","why":"The daily trend is still down. A first test of the 7426–7451 band (weekly 50-EMA, daily EMA50, LVN, naked selling tail) that fails rotates back into Friday's value.","favoured":"SHORT","branches":[{"label":"a 30-min bar trades into 7426.25–7451.25 and the day closes back below 7426.25.","dir":"SHORT","entry":7446.75,"targets":[{"k":"T1","p":7393.5},{"k":"T2","p":7360.75},{"k":"T3","p":7306.25}],"runner":null,"stop":7478,"rr":1.7}]},{"rank":3,"slot":"","name":"7451.25 · daily close above the EMA50 → LONG","star":false,"trigger":"","why":"A daily close above 7451.25 reclaims the daily EMA50 and the weekly 50-EMA and opens the Nov-30 week high and the weekly 20-EMA.","favoured":"LONG","branches":[{"label":"a daily close above 7451.25.","dir":"LONG","entry":7451.25,"targets":[{"k":"T1","p":7500.75},{"k":"T2","p":7521},{"k":"T3","p":7603}],"runner":null,"stop":7420,"rr":1.6}]},{"rank":4,"slot":"","name":"7282.00 · daily close below the EMA20 → SHORT","star":false,"trigger":"","why":"A daily close below the daily EMA20 fails the bounce and puts the naked Dec-17 POC and the 7174.75 HVN back in play.","favoured":"SHORT","branches":[{"label":"a daily close below 7282.00.","dir":"SHORT","entry":7282,"targets":[{"k":"T1","p":7241.5},{"k":"T2","p":7218},{"k":"T3","p":7174.75}],"runner":null,"stop":7310,"rr":1.5}]}]}</script>
+<script src="../assets/report.js?v=ebf186d6"></script>
+</body>
+</html>

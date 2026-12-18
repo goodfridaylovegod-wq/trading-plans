@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GC price map — 2026-12-20</title>
+<script>if (window.self !== window.top) document.documentElement.classList.add("framed");</script>
+<link rel="stylesheet" href="../assets/report.css?v=ebf186d6">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="crumbs">
+    <a href="../../index.html#futures/2026-12-20/GC">Trading Plans</a><span>/</span><span>Futures · Sun, Dec 20, 2026</span>
+    <nav class="sib" aria-label="Products"><a href="ES.html">ES</a><a href="NQ.html">NQ</a><a href="GC.html" aria-current="page">GC</a></nav>
+  </div>
+  <h1>GC1!<span class="desc">Gold futures · COMEX</span></h1>
+  <p class="snap">3677.9 at 16:00 CT Fri 2026-12-18, weekly close · GC1! = Feb-27 GCG2027 (same contract as the daily reports) · Week of Dec-14 O/H/L/C 3756.3 / 3770.5 / 3632.7 / 3677.9 · Prior week H/L 3881.2 / 3662.3 · <strong>WEEK-AHEAD plan for Mon Dec-21 – Thu Dec-24</strong> (holiday week: Thu Dec-24 early close, Fri Dec-25 closed; check CME hours)</p>
+  <div class="kpis"><div class="kpi"><span>Last</span><b>3677.9</b><small>30m ATR 9.1</small></div><div class="kpi star"><span>★ Level</span><b>3747.5</b><small>+69.6 from last · 7.65× 30m ATR</small></div><div class="kpi"><span>Favoured branch</span><b class="d-SHORT">▼ SHORT</b></div><div class="kpi"><span>Bias</span><b class="txt" title="BEARISH — lower weekly highs under falling daily EMAs; price sits on the weekly 200-EMA shelf 3631–3636.">BEARISH</b></div></div>
+</header>
+<nav class="toc" aria-label="Sections"><a href="#primary">Setup</a><a href="#desk">Map & planner</a><a href="#ranked">Scenarios</a><a href="#takeaway">Takeaway</a><a href="#long-term">Long-term</a><a href="#trend-vol">Trend &amp; vol</a><a href="#price-map">Price map</a><a href="#profile">Profile</a><a href="#structure">Structure</a><a href="#full-scenarios">Full scenarios</a><a href="#alerts">Alerts</a></nav>
+<section class="primary" id="primary">
+  <div class="lbl">★ Primary setup</div>
+  <p>★ <code>3747.5</code> — <span class="d-SHORT">SHORT</span>-favoured: sell a weekly rally that fails at the daily EMA20 / Dec-11 <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> / selling tails at 3747.5–3752.7, stop 3772.0 (above the week high 3770.5), targets 3694.7 → 3668.0 → 3641.7.</p>
+  <div class="notes"><h3>Changes since 2026-12-18 (afternoon plan)</h3>
+<ul>
+<li>This is a swing plan for the whole week; the daily 6:00 AM and 2:15 PM plans keep the intraday levels (Monday&#39;s ★ is a short at 3679.8).</li>
+<li>Weekly bar: a lower high (3770.5 under 3881.2) and a lower low (3632.7 under 3662.3), the second lower weekly high in a row. The low stopped on the weekly 200-EMA 3631.1 and the daily HVN 3634.4.</li>
+<li>Weekly Moving Average Explorer: &quot;Bullish Trend&quot; (long-term); 20-EMA 4038.9 · 50-EMA 4216.6 · 100-EMA 4051.5 · 200-EMA 3631.1 · 300-EMA 3346.2; weekly ATR 229.9. Price is under the weekly 20-, 50- and 100-EMA, sitting on the 200-EMA.</li>
+<li>Daily &quot;Bearish Trend&quot; (EMA20 3747.5 · EMA50 3891.6); daily ATR 108.2.</li>
+</ul>
+</div>
+</section>
+
+
+<section class="desk" id="desk">
+  <div class="desk-grid">
+    <div class="card map-card" id="map-card">
+      <div class="card-head">
+        <h2>Price map</h2>
+        <div class="seg" id="zoomSeg" role="group" aria-label="Map range">
+          <button type="button" data-zoom="plan" aria-pressed="true">This plan</button>
+          <button type="button" data-zoom="levels" aria-pressed="false">All levels</button>
+          <button type="button" data-zoom="wide" aria-pressed="false">±2 daily ATR</button>
+        </div>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="k-line k-price"></i>Last price</span>
+        <span><i class="k-star">★</i>Decision level</span>
+        <span><i class="k-line"></i>Alert level</span>
+        <span><i class="k-dot k-long"></i>Long targets</span>
+        <span><i class="k-dot k-short"></i>Short targets</span>
+        <span><i class="k-zone"></i>Thin zone / risk</span>
+      </div>
+      <div class="map-wrap"><svg id="map" role="img" aria-label="Price map"></svg><div class="tip" id="tip" hidden></div></div>
+      <p class="map-note">Hover a line for its source; click an alert level to plan it. Every level is also in the <a href="#price-map">Price map</a> tables.</p>
+    </div>
+    <div class="card plan-card">
+      <div class="card-head"><h2>Trade planner</h2><span class="sub">4 alert levels</span></div>
+      <div class="lvls" id="lvls" role="listbox" aria-label="Alert levels"></div>
+      <div class="plan-ctl">
+        <div class="seg" id="dirSeg" role="group" aria-label="Direction">
+          <button type="button" data-dir="long">▲ Long</button>
+          <button type="button" data-dir="short">▼ Short</button>
+          <button type="button" data-dir="both">Both</button>
+        </div>
+        <span class="note">R measured from the level — your fill is the confirming 30-min close.</span>
+      </div>
+      <div id="planOut"></div>
+      <div class="popup" id="popupBox">
+        <div class="popup-head"><span>Alert text</span><button type="button" class="btn" id="copyBtn">Copy</button></div>
+        <pre id="popupText"></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scen" id="ranked">
+  <div class="card">
+    <div class="card-head"><h2>Ranked scenarios</h2><span class="sub">best first · ★ = today's A+ level</span></div>
+    <div class="rank-tabs" id="rankTabs" role="tablist" aria-label="Scenarios"></div>
+    <div id="rankOut"></div>
+  </div>
+</section>
+<details class="sec" id="takeaway" open><summary><h2>7. Final Takeaway</h2></summary><div class="sec-body"><ul>
+<li><strong>Current bias:</strong> BEARISH — lower weekly highs under falling daily EMAs; price sits on the weekly 200-EMA shelf 3631–3636.</li>
+<li>Best levels to monitor: 3747.5–3752.7 above; 3631.1–3636.3 below.</li>
+<li>Primary risk: A hold of the weekly 200-EMA can turn into a sharp short-covering bounce in thin holiday trading.</li>
+<li>Highest-probability setup: RANK 1, a short on a failed rally at 3747.5; RANK 2 for a bounce off the shelf.</li>
+</ul>
+</div></details><details class="sec" id="long-term"><summary><h2>1. Long-Term Context</h2></summary><div class="sec-body"><ul>
+<li>Major HVNs (daily AVP, anchor Mar-2020, carried): 4430.9 · 4223.4 · 3911.0 · 3634.4 · 2811.6 · 2461.1. LVNs: 3872.9 · 3522.3.</li>
+<li>Price vs HVNs: just above the 3634.4 <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr>, which lines up with the weekly 200-EMA 3631.1; the 3522.3 <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr> is the thin area below it.</li>
+<li>Long-term bias: Bearish on the daily, at major long-term support on the weekly.</li>
+</ul>
+</div></details><details class="sec" id="trend-vol"><summary><h2>2. Daily Trend &amp; Volatility</h2></summary><div class="sec-body"><ul>
+<li>Trend: Daily down (&quot;Bearish Trend&quot;); weekly long-term up but losing the 20/50/100-EMAs.</li>
+<li>MA slope: Weekly 20-EMA 4038.9 · 50-EMA 4216.6 · 100-EMA 4051.5 · 200-EMA 3631.1. Daily EMA20 3747.5 · EMA50 3891.6 · EMA100 4067.4 · EMA200 4217.3 · EMA300 4207.5 (inverted).</li>
+<li><abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr> condition: weekly ATR 229.9 (6.3%, expanded), daily ATR 108.2 (2.9%) — normal to elevated; expect lower volume in the holiday week.</li>
+<li>30-min ATR ≈ 9.1</li>
+<li>Environment classification: Daily downtrend sitting on weekly 200-EMA support; holiday-thin week.</li>
+<li>Unfilled gaps: None.</li>
+</ul>
+</div></details><details class="sec" id="price-map"><summary><h2>3. Key Price Map</h2><span class="hint">full ladders, profile tables, naked levels</span></summary><div class="sec-body"><div class="sub"><h3 id="price-map-upside-ladder-from-3677-9">🔼 UPSIDE LADDER (from 3677.9)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Source</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3679.5 – 3681.0</td>
+<td>Dec-17 <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> low + Dec-18 <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> 3679.8 + <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3694.7</td>
+<td>Dec-17 <abbr title="Value Area Low — bottom of the value area.">VAL</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3712.3 – 3726.9</td>
+<td>Dec-17 single prints + Dec-17 <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3731.8 – 3739.1</td>
+<td>Dec-18 day high + Dec-17 RTH high / VAH / selling tail</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td><strong>3747.5 – 3752.7</strong></td>
+<td>Daily EMA20 + selling tail 3748.4 + Dec-11 VAH 3749.5</td>
+<td>★ DECISION</td>
+</tr>
+<tr>
+<td>3765.0 – 3770.5</td>
+<td>30-min <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr> + week high</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3779.9</td>
+<td>30-min <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3821.8</td>
+<td>Nov-30 week high</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3881.2</td>
+<td>Dec-7 week high</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+</tbody></table></div>
+</div><div class="sub"><h3 id="price-map-downside-ladder-from-3677-9">🔽 DOWNSIDE LADDER (from 3677.9)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Source</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3668.0</td>
+<td>Dec-18 POC</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3657.4</td>
+<td>Dec-18 VAL</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3641.7 – 3646.2</td>
+<td>Dec-16 POC + Dec-18 RTH low / <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">buying tail</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3631.1 – 3636.3</td>
+<td>Weekly 200-EMA + week low 3632.7 + daily HVN 3634.4 + 30-min HVN 3633.1</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3618.8 – 3621.6</td>
+<td>Naked VAH + VAL / buying tail</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3592.0 – 3605.2</td>
+<td>Naked VAH 3605.2 + POC 3599.0 + Nov-30 week low 3594.8 + <abbr title="Unfinished low with no excess — a repair magnet likely to be revisited.">poor low</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3555.1</td>
+<td>30-min HVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3522.3</td>
+<td>Daily LVN</td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td>3454.0</td>
+<td>Nov-23 week low</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+</tbody></table></div>
+</div></div></details><details class="sec" id="profile"><summary><h2>4. Market Profile Context</h2></summary><div class="sec-body"><ul>
+<li>Value Area Relationship: Dec-18 VA 3657.4–3679.8 (<abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> 3668.0), lower than Dec-17; close inside value under the POC.</li>
+<li>Balance or Imbalance: Balanced on Friday above the Dec-16 POC after a lower week.</li>
+<li>Acceptance / Rejection notes: Rejected above 3731.8 on Thursday night; buyers defended 3644.2 above the weekly 200-EMA shelf.</li>
+<li>Structural anomalies: <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">Buying tail</abbr> 3646.2; selling tails 3681.0 and 3748.4; naked <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> 3605.2 / POC 3599.0 below the shelf.</li>
+</ul>
+</div></details><details class="sec" id="structure"><summary><h2>5. Market Structure Summary</h2></summary><div class="sec-body"><ul>
+<li>HH/HL or LH/LL: Weekly lower highs (3881.2 → 3770.5) and a lower low (3632.7); daily lower highs.</li>
+<li>Range behavior: Week range 3632.7–3770.5; Friday balanced in the lower third.</li>
+<li>Current structural position: Above the 3631–3636 weekly 200-EMA / <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> shelf, under the daily EMA20 3747.5.</li>
+<li>Structural bias: Bearish while under 3747.5; the shelf below is the line between a pullback and a deeper leg.</li>
+</ul>
+</div></details><details class="sec" id="full-scenarios"><summary><h2>6. Forward Scenarios — Ranked</h2><span class="hint">all six in full</span></summary><div class="sec-body"><article class="rank star" data-rank="1"><h3 id="full-scenarios-rank-1-3747-5-daily-ema20-rally-fails-short">★ RANK 1 — 3747.5 · daily EMA20 rally fails → <span class="d-SHORT">SHORT</span></h3><p>The daily trend is down with lower weekly highs. A rally into the daily EMA20 and the selling tails that fails is the trend-side trade.</p>
+<ul>
+<li>Trigger: a 30-min bar trades into 3747.5–3752.7 and closes back below 3747.5.</li>
+<li>Entry: short ≈ 3747.5</li>
+<li>Target: T1 3694.7 · T2 3668.0 · T3 3641.7</li>
+<li>Stop Loss: swing 3772.0 (24.5 risk from the 3747.5 entry), above the week high 3770.5</li>
+<li>R:R: T1 2.2 · T2 3.2 · T3 4.3</li>
+</ul>
+<p>Favoured: <span class="d-SHORT">SHORT</span></p>
+</article><article class="rank" data-rank="2"><h3 id="full-scenarios-rank-2-3634-4-weekly-200-ema-hvn-shelf-holds-long">RANK 2 — 3634.4 · weekly 200-EMA / HVN shelf holds → <span class="d-LONG">LONG</span></h3><p>The weekly 200-EMA, the daily <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> and this week&#39;s low line up at 3631–3636. A first test that holds is a counter-trend bounce back into Friday&#39;s value.</p>
+<ul>
+<li>Trigger: price tags 3631.1–3636.3 and a 30-min bar closes back above 3636.3.</li>
+<li>Entry: long ≈ 3634.4</li>
+<li>Target: T1 3668.0 · T2 3694.7 · T3 3731.8</li>
+<li>Stop Loss: swing 3615.0 (19.4 risk from the 3634.4 entry), below the naked <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> / <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> 3618.8–3621.6</li>
+<li>R:R: T1 1.7 · T2 3.1 · T3 5.0</li>
+</ul>
+<p>Favoured: <span class="d-LONG">LONG</span></p>
+</article><article class="rank" data-rank="3"><h3 id="full-scenarios-rank-3-3631-1-daily-close-below-the-weekly-200-ema-short">RANK 3 — 3631.1 · daily close below the weekly 200-EMA → <span class="d-SHORT">SHORT</span></h3><p>A daily close below the shelf opens the naked levels and the Nov-30 week low, then the thin 3522.3 <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr>.</p>
+<ul>
+<li>Trigger: a daily close below 3631.1.</li>
+<li>Entry: short ≈ 3631.1</li>
+<li>Target: T1 3605.2 · T2 3594.8 · T3 3555.1</li>
+<li>Stop Loss: swing 3650.0 (18.9 risk from the 3631.1 entry)</li>
+<li>R:R: T1 1.4 · T2 1.9 · T3 4.0</li>
+</ul>
+<p>Favoured: <span class="d-SHORT">SHORT</span></p>
+</article><article class="rank" data-rank="4"><h3 id="full-scenarios-rank-4-3770-5-week-high-breaks-long">RANK 4 — 3770.5 · week high breaks → <span class="d-LONG">LONG</span></h3><p>A daily close above the week high clears the daily EMA20 and the selling tails and turns the week into a higher low at the 200-EMA.</p>
+<ul>
+<li>Trigger: a daily close above 3770.5.</li>
+<li>Entry: long ≈ 3770.5</li>
+<li>Target: T1 3779.9 · T2 3821.8 · T3 3881.2</li>
+<li>Stop Loss: swing 3745.0 (25.5 risk from the 3770.5 entry)</li>
+<li>R:R: T1 0.4 · T2 2.0 · T3 4.3</li>
+</ul>
+<p>Favoured: <span class="d-LONG">LONG</span></p>
+</article></div></details><details class="sec" id="alerts"><summary><h2>Alerts — GC1! (4 levels)</h2><span class="hint">repeating level alerts</span></summary><div class="sec-body"><div class="tw"><table>
+<thead>
+<tr>
+<th>★</th>
+<th>Level</th>
+<th>Name</th>
+<th><span class="d-LONG">LONG</span></th>
+<th><span class="d-SHORT">SHORT</span></th>
+<th>ID</th>
+</tr>
+</thead>
+<tbody><tr class="star">
+<td>★</td>
+<td>3747.5</td>
+<td>Daily EMA20 rally fails</td>
+<td>—</td>
+<td>T1 3694.7 T2 3668.0 T3 3641.7 SL 3772.0</td>
+<td>GC-W1</td>
+</tr>
+<tr>
+<td></td>
+<td>3634.4</td>
+<td>Weekly 200-EMA shelf holds</td>
+<td>T1 3668.0 T2 3694.7 T3 3731.8 SL 3615.0</td>
+<td>—</td>
+<td>GC-W2</td>
+</tr>
+<tr>
+<td></td>
+<td>3631.1</td>
+<td>Daily close below 200-EMA</td>
+<td>—</td>
+<td>T1 3605.2 T2 3594.8 T3 3555.1 SL 3650.0</td>
+<td>GC-W3</td>
+</tr>
+<tr>
+<td></td>
+<td>3770.5</td>
+<td>Week high breaks</td>
+<td>T1 3779.9 T2 3821.8 T3 3881.2 SL 3745.0</td>
+<td>—</td>
+<td>GC-W4</td>
+</tr>
+</tbody></table></div>
+</div></details>
+<footer>Built from GC1-structured-2026-12-20.md · 2026-12-18 23:13 UTC</footer>
+</div>
+<script type="application/json" id="report-data">{"key":"GC","ticker":"GC1!","decimals":1,"last":3677.9,"star":3747.5,"favoured":"SHORT","atr30":9.1,"atrD":229.9,"ladder":[{"side":"up","p":[3679.5,3681],"src":"Dec-17 RTH low + Dec-18 VAH 3679.8 + selling tail","cls":"target","dec":false},{"side":"up","p":[3694.7],"src":"Dec-17 VAL","cls":"target","dec":false},{"side":"up","p":[3712.3,3726.9],"src":"Dec-17 single prints + Dec-17 POC","cls":"target","dec":false},{"side":"up","p":[3731.8,3739.1],"src":"Dec-18 day high + Dec-17 RTH high / VAH / selling tail","cls":"target","dec":false},{"side":"up","p":[3747.5,3752.7],"src":"Daily EMA20 + selling tail 3748.4 + Dec-11 VAH 3749.5","cls":"target","dec":true},{"side":"up","p":[3765,3770.5],"src":"30-min LVN + week high","cls":"target","dec":false},{"side":"up","p":[3779.9],"src":"30-min HVN","cls":"target","dec":false},{"side":"up","p":[3821.8],"src":"Nov-30 week high","cls":"target","dec":false},{"side":"up","p":[3881.2],"src":"Dec-7 week high","cls":"target","dec":false},{"side":"down","p":[3668],"src":"Dec-18 POC","cls":"target","dec":false},{"side":"down","p":[3657.4],"src":"Dec-18 VAL","cls":"target","dec":false},{"side":"down","p":[3641.7,3646.2],"src":"Dec-16 POC + Dec-18 RTH low / buying tail","cls":"target","dec":false},{"side":"down","p":[3631.1,3636.3],"src":"Weekly 200-EMA + week low 3632.7 + daily HVN 3634.4 + 30-min HVN 3633.1","cls":"target","dec":false},{"side":"down","p":[3618.8,3621.6],"src":"Naked VAH + VAL / buying tail","cls":"target","dec":false},{"side":"down","p":[3592,3605.2],"src":"Naked VAH 3605.2 + POC 3599.0 + Nov-30 week low 3594.8 + poor low","cls":"target","dec":false},{"side":"down","p":[3555.1],"src":"30-min HVN","cls":"target","dec":false},{"side":"down","p":[3522.3],"src":"Daily LVN","cls":"pass","dec":false},{"side":"down","p":[3454],"src":"Nov-23 week low","cls":"target","dec":false}],"alerts":[{"star":true,"level":3747.5,"name":"Daily EMA20 rally fails","long":null,"short":{"t":[3694.7,3668,3641.7],"sl":3772}},{"star":false,"level":3634.4,"name":"Weekly 200-EMA shelf holds","long":{"t":[3668,3694.7,3731.8],"sl":3615},"short":null},{"star":false,"level":3631.1,"name":"Daily close below 200-EMA","long":null,"short":{"t":[3605.2,3594.8,3555.1],"sl":3650}},{"star":false,"level":3770.5,"name":"Week high breaks","long":{"t":[3779.9,3821.8,3881.2],"sl":3745},"short":null}],"scenarios":[{"rank":1,"slot":"","name":"3747.5 · daily EMA20 rally fails → SHORT","star":true,"trigger":"","why":"The daily trend is down with lower weekly highs. A rally into the daily EMA20 and the selling tails that fails is the trend-side trade.","favoured":"SHORT","branches":[{"label":"a 30-min bar trades into 3747.5–3752.7 and closes back below 3747.5.","dir":"SHORT","entry":3747.5,"targets":[{"k":"T1","p":3694.7},{"k":"T2","p":3668},{"k":"T3","p":3641.7}],"runner":null,"stop":3772,"rr":2.2}]},{"rank":2,"slot":"","name":"3634.4 · weekly 200-EMA / HVN shelf holds → LONG","star":false,"trigger":"","why":"The weekly 200-EMA, the daily HVN and this week's low line up at 3631–3636. A first test that holds is a counter-trend bounce back into Friday's value.","favoured":"LONG","branches":[{"label":"price tags 3631.1–3636.3 and a 30-min bar closes back above 3636.3.","dir":"LONG","entry":3634.4,"targets":[{"k":"T1","p":3668},{"k":"T2","p":3694.7},{"k":"T3","p":3731.8}],"runner":null,"stop":3615,"rr":1.7}]},{"rank":3,"slot":"","name":"3631.1 · daily close below the weekly 200-EMA → SHORT","star":false,"trigger":"","why":"A daily close below the shelf opens the naked levels and the Nov-30 week low, then the thin 3522.3 LVN.","favoured":"SHORT","branches":[{"label":"a daily close below 3631.1.","dir":"SHORT","entry":3631.1,"targets":[{"k":"T1","p":3605.2},{"k":"T2","p":3594.8},{"k":"T3","p":3555.1}],"runner":null,"stop":3650,"rr":1.4}]},{"rank":4,"slot":"","name":"3770.5 · week high breaks → LONG","star":false,"trigger":"","why":"A daily close above the week high clears the daily EMA20 and the selling tails and turns the week into a higher low at the 200-EMA.","favoured":"LONG","branches":[{"label":"a daily close above 3770.5.","dir":"LONG","entry":3770.5,"targets":[{"k":"T1","p":3779.9},{"k":"T2","p":3821.8},{"k":"T3","p":3881.2}],"runner":null,"stop":3745,"rr":0.4}]}]}</script>
+<script src="../assets/report.js?v=ebf186d6"></script>
+</body>
+</html>
