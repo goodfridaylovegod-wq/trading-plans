@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ES price map — 2026-12-21</title>
+<script>if (window.self !== window.top) document.documentElement.classList.add("framed");</script>
+<link rel="stylesheet" href="../assets/report.css?v=ebf186d6">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="crumbs">
+    <a href="../../index.html#futures/2026-12-21/ES">Trading Plans</a><span>/</span><span>Futures · Mon, Dec 21, 2026</span>
+    <nav class="sib" aria-label="Products"><a href="ES.html" aria-current="page">ES</a><a href="NQ.html">NQ</a><a href="GC.html">GC</a></nav>
+  </div>
+  <h1>ES<span class="desc"></span></h1>
+  <p class="snap">7408.00 at 08:00 CT Mon 2026-12-21, before the RTH open · <strong>Contract: March (ES1! = ESH2027; quote checked: ES1! 7409.50, ESH2027 7408.00, same daily bar O/H/L 7380.00 / 7418.00 / 7354.50)</strong> · Overnight (Sun 17:00 CT – 08:00 CT) H/L 7418.00 / 7354.50 · Dec-18 RTH close 7374.75 · Plan for the Mon Dec-21 RTH</p>
+  <div class="kpis"><div class="kpi"><span>Last</span><b>7408.00</b><small>30m ATR 9.25</small></div><div class="kpi star"><span>★ Level</span><b>7393.25</b><small>−14.75 from last · 1.59× 30m ATR</small></div><div class="kpi"><span>Favoured branch</span><b class="d-LONG">▲ LONG</b></div><div class="kpi"><span>Bias</span><b class="txt" title="BULLISH short-term inside a BEARISH daily trend — Globex held the Dec-18 POC and accepted above Friday's value; the daily EMA50 (7449.50) and EMA200 (7492.00) are still above.">BULLISH short-term</b></div></div>
+</header>
+<nav class="toc" aria-label="Sections"><a href="#primary">Setup</a><a href="#desk">Map & planner</a><a href="#ranked">Scenarios</a><a href="#takeaway">Takeaway</a><a href="#long-term">Long-term</a><a href="#trend-vol">Trend &amp; vol</a><a href="#price-map">Price map</a><a href="#profile">Profile</a><a href="#structure">Structure</a><a href="#full-scenarios">Full scenarios</a><a href="#alerts">Alerts</a></nav>
+<section class="primary" id="primary">
+  <div class="lbl">★ Primary setup</div>
+  <p>★ <code>7393.25</code> — <span class="d-LONG">LONG</span>-favoured: buy a pullback that holds the Dec-18 <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> / <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> and the LVNs at 7384.25–7393.25 (old resistance turned support), stop 7372.00 (below the 7373.00 overnight pullback low), targets 7418.00 → 7446.75 → 7470.00.</p>
+  <div class="notes"><h1>Symbol: ES1! = ESH2027 (E-mini S&amp;P 500, Mar-27 contract · CME)</h1>
+<h3>Changes since 2026-12-18 (afternoon plan, March)</h3>
+<ul>
+<li>Same contract (March, ESH2027). The 2026-12-20 week-ahead swing plan (★ 7306.25 long) stays as it is; this is today&#39;s intraday plan.</li>
+<li>Overnight: dipped to 7354.50 at 19:30 CT (the ★ zone, 30-min HVN 7355.00), then rallied through the Dec-18 VAH 7384.25 and the LVNs 7386.50 / 7393.25 and built above them; high 7418.00 at 07:00 CT. Price opens above Dec-18 value.</li>
+<li>Overnight results: RANK 1 (long 7360.75) triggered on the 19:30 CT close 7361.50 and reached T1 7384.25 and T2 7407.75; T3 7447.75 not yet. RANK 2 (short 7383.75) triggered on the 18:00 CT bar (high 7385.25, close 7381.00), reached T1 7360.75 and was stopped at 7400.00 on the 22:30 CT bar. RANK 3 (long above 7393.25) triggered on the 01:00 CT close 7397.25 (second close above) and reached T1 7407.75. RANK 4 (short below 7342.25) did not trigger.</li>
+<li>Taken out overnight: Dec-18 VAH / selling tail 7384.25, LVNs 7386.50 / 7393.25 and the naked VAH 7407.75 (Globex only; RTH has not traded there yet).</li>
+<li>The favoured side stays <span class="d-LONG">LONG</span>; the ★ moves up from 7360.75 to 7393.25. New levels: overnight high 7418.00, overnight low 7354.50, overnight pullback low 7373.00.</li>
+<li>Daily EMAs re-read (live bar): EMA20 7294.00 (was 7282.00), EMA50 7449.50 (was 7451.25), EMA200 7492.00, EMA300 7364.75; daily ATR 152.75 (was 159.50). 30-min ATR ≈ 9.25 (was 16.50), quieter holiday-week tape.</li>
+</ul>
+</div>
+</section>
+
+
+<section class="desk" id="desk">
+  <div class="desk-grid">
+    <div class="card map-card" id="map-card">
+      <div class="card-head">
+        <h2>Price map</h2>
+        <div class="seg" id="zoomSeg" role="group" aria-label="Map range">
+          <button type="button" data-zoom="plan" aria-pressed="true">This plan</button>
+          <button type="button" data-zoom="levels" aria-pressed="false">All levels</button>
+          <button type="button" data-zoom="wide" aria-pressed="false">±2 daily ATR</button>
+        </div>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="k-line k-price"></i>Last price</span>
+        <span><i class="k-star">★</i>Decision level</span>
+        <span><i class="k-line"></i>Alert level</span>
+        <span><i class="k-dot k-long"></i>Long targets</span>
+        <span><i class="k-dot k-short"></i>Short targets</span>
+        <span><i class="k-zone"></i>Thin zone / risk</span>
+      </div>
+      <div class="map-wrap"><svg id="map" role="img" aria-label="Price map"></svg><div class="tip" id="tip" hidden></div></div>
+      <p class="map-note">Hover a line for its source; click an alert level to plan it. Every level is also in the <a href="#price-map">Price map</a> tables.</p>
+    </div>
+    <div class="card plan-card">
+      <div class="card-head"><h2>Trade planner</h2><span class="sub">4 alert levels</span></div>
+      <div class="lvls" id="lvls" role="listbox" aria-label="Alert levels"></div>
+      <div class="plan-ctl">
+        <div class="seg" id="dirSeg" role="group" aria-label="Direction">
+          <button type="button" data-dir="long">▲ Long</button>
+          <button type="button" data-dir="short">▼ Short</button>
+          <button type="button" data-dir="both">Both</button>
+        </div>
+        <span class="note">R measured from the level — your fill is the confirming 30-min close.</span>
+      </div>
+      <div id="planOut"></div>
+      <div class="popup" id="popupBox">
+        <div class="popup-head"><span>Alert text</span><button type="button" class="btn" id="copyBtn">Copy</button></div>
+        <pre id="popupText"></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scen" id="ranked">
+  <div class="card">
+    <div class="card-head"><h2>Ranked scenarios</h2><span class="sub">best first · ★ = today's A+ level</span></div>
+    <div class="rank-tabs" id="rankTabs" role="tablist" aria-label="Scenarios"></div>
+    <div id="rankOut"></div>
+  </div>
+</section>
+<details class="sec" id="takeaway" open><summary><h2>7. Final Takeaway</h2></summary><div class="sec-body"><ul>
+<li><strong>Current bias:</strong> BULLISH short-term inside a BEARISH daily trend — Globex held the Dec-18 <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> and accepted above Friday&#39;s value; the daily EMA50 (7449.50) and EMA200 (7492.00) are still above.</li>
+<li>Best levels to monitor: 7384.25–7393.25 and 7354.50–7364.75 below; 7418.00 and 7446.75–7450.50 above.</li>
+<li>Primary risk: A thin holiday-week open that slips back below 7384.25 turns the overnight move into a failed auction above value.</li>
+<li>Highest-probability setup: RANK 1, a long on a hold of 7393.25.</li>
+</ul>
+</div></details><details class="sec" id="long-term"><summary><h2>1. Long-Term Context</h2></summary><div class="sec-body"><ul>
+<li>Major HVNs (daily AVP on ES1!, back-adjusted, anchor Mar-2020, carried): 7826.50 · 7720.50 · 7675.75 · 7603.00 · 7468.75 · 7330.00 · 7174.75 · 7090.00 · 6998.25 · 6824.25. LVNs: 7697.00 · 7617.00 · 7523.00 · 7447.75 · 7386.50 · 7299.50 · 7104.25 · 7036.00.</li>
+<li>Price vs HVNs: above the 7386.50 <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr>, in the thin area under the 7447.75 LVN; the next <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> above is 7468.75.</li>
+<li>Long-term bias: Bearish, improving. Price is above the daily EMA20 and EMA300, still under the EMA50 (7449.50), EMA200 (7492.00) and EMA100 (7544.25).</li>
+</ul>
+</div></details><details class="sec" id="trend-vol"><summary><h2>2. Daily Trend &amp; Volatility</h2></summary><div class="sec-body"><ul>
+<li>Trend: Down (MA Explorer &quot;Bearish Trend&quot; on ES1!), with a three-session bounce.</li>
+<li>MA slope: EMA20 7294.00 · EMA50 7449.50 · EMA100 7544.25 · EMA200 7492.00 · EMA300 7364.75. Price is above EMA20 and EMA300, below EMA50, EMA200 and EMA100.</li>
+<li><abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr>: 152.75 (2.1% of price) — normal.</li>
+<li>30-min ATR ≈ 9.25</li>
+<li>Environment classification: Downtrend bounce, extending overnight above Friday&#39;s value in a quiet holiday-week Globex.</li>
+<li>Unfilled gaps: None on Globex. <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> opens about 33 points above the Dec-18 RTH close 7374.75 if price holds here.</li>
+</ul>
+</div></details><details class="sec" id="price-map"><summary><h2>3. Key Price Map</h2><span class="hint">full ladders, profile tables, naked levels</span></summary><div class="sec-body"><div class="sub"><h3 id="price-map-upside-ladder-from-7408-00">🔼 UPSIDE LADDER (from 7408.00)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Source</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>7418.00</td>
+<td>Overnight high</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7446.75 – 7450.50</td>
+<td>Naked <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> + daily / 30-min <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr> 7447.75 + daily EMA50 7449.50 + naked <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> 7450.50</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7468.75 – 7475.00</td>
+<td>Daily <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> + naked <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> 7470.00 + 30-min HVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7489.50 – 7495.50</td>
+<td>Naked <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> + daily EMA200 7492.00 + selling tail</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7500.75</td>
+<td>Naked <abbr title="Unfinished high — a repair magnet likely to be revisited.">weak high</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7523.00</td>
+<td>Daily LVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+</tbody></table></div>
+</div><div class="sub"><h3 id="price-map-downside-ladder-from-7408-00">🔽 DOWNSIDE LADDER (from 7408.00)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Source</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>7407.75</td>
+<td>Naked VAH (<abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr>; traded overnight)</td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td><strong>7384.25 – 7393.25</strong></td>
+<td>Dec-18 VAH / selling tail 7384.25 + daily LVN 7386.50 + 30-min LVN 7393.25</td>
+<td>★ DECISION</td>
+</tr>
+<tr>
+<td>7373.00</td>
+<td>Overnight pullback low (23:00 CT)</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7354.50 – 7364.75</td>
+<td>Overnight low + 30-min HVN 7355.00 + Dec-18 POC 7360.75 + daily EMA300</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7342.25 – 7348.25</td>
+<td>Dec-18 single prints</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7330.00</td>
+<td>Daily HVN (thin)</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7306.25</td>
+<td>Dec-18 VAL (week-ahead ★)</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7294.00 – 7300.25</td>
+<td>Daily EMA20 + 30-min LVN 7298.75 + daily LVN 7299.50 + <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> 7300.25</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>7267.25</td>
+<td>Dec-18 <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">buying tail</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+</tbody></table></div>
+</div></div></details><details class="sec" id="profile"><summary><h2>4. Market Profile Context</h2></summary><div class="sec-body"><ul>
+<li>Value Area Relationship: Dec-18 VA 7306.25–7384.25, <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> 7360.75. Overnight trade accepted above the <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> for most of the session (7384.50–7418.00 since 01:00 CT) — an open above value.</li>
+<li>Balance or Imbalance: The overnight low tested the Dec-18 POC / 30-min <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> and was bought; since then a slow, one-sided climb on light volume.</li>
+<li>Acceptance / Rejection notes: The 7384.25 <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> and the 7393.25 <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr> were rejected on Friday and accepted overnight; the <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> must hold them to confirm.</li>
+<li>Structural anomalies: Single prints 7342.25 / 7348.25 / 7300.25 and <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">buying tail</abbr> 7267.25 below; the naked VAH 7407.75 was only touched on Globex; the selling tail 7446.75 and naked POC 7470.00 are the next RTH references above.</li>
+</ul>
+</div></details><details class="sec" id="structure"><summary><h2>5. Market Structure Summary</h2></summary><div class="sec-body"><ul>
+<li>HH/HL or LH/LL: Higher high (7418.00 over 7383.75) and higher low (7354.50 over 7218.50) on the daily.</li>
+<li>Range behavior: Overnight 7354.50–7418.00 (63.50 points, about 0.4 daily <abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr>), mostly above Friday&#39;s value.</li>
+<li>Current structural position: Above Dec-18 value and the LVNs, under the overnight high and the 7446.75–7450.50 EMA50 band.</li>
+<li>Structural bias: Short-term bullish inside a bearish daily trend.</li>
+</ul>
+</div></details><details class="sec" id="full-scenarios"><summary><h2>6. Forward Scenarios — Ranked</h2><span class="hint">all six in full</span></summary><div class="sec-body"><article class="rank star" data-rank="1"><h3 id="full-scenarios-rank-1-7393-25-dec-18-vah-lvn-holds-as-support-long">★ RANK 1 — 7393.25 · Dec-18 VAH / LVN holds as support → <span class="d-LONG">LONG</span></h3><p>Price accepted above Friday&#39;s value overnight. A first <abbr title="Regular trading hours, 08:30–15:00 CT.">RTH</abbr> pullback that holds the <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr>, the <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> and the LVNs keeps the open-above-value structure and points to the overnight high and the EMA50 band.</p>
+<ul>
+<li>Trigger: price tags 7384.25–7393.25 and a 30-min bar closes back above 7393.25.</li>
+<li>Entry: long ≈ 7393.25</li>
+<li>Target: T1 7418.00 · T2 7446.75 · T3 7470.00</li>
+<li>Stop Loss: tactical 7372.00 (21.25 risk from the 7393.25 entry), below the 7373.00 overnight pullback low</li>
+<li>R:R: T1 1.2 · T2 2.5 · T3 3.6</li>
+</ul>
+<p>Favoured: <span class="d-LONG">LONG</span></p>
+</article><article class="rank" data-rank="2"><h3 id="full-scenarios-rank-2-7384-25-back-inside-dec-18-value-short">RANK 2 — 7384.25 · back inside Dec-18 value → <span class="d-SHORT">SHORT</span></h3><p>If the open above value fails, a 30-min close back below the VAH returns price to Friday&#39;s value and its <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr>.</p>
+<ul>
+<li>Trigger: a 30-min close below 7384.25.</li>
+<li>Entry: short ≈ 7384.25</li>
+<li>Target: T1 7360.75 · T2 7342.25 · T3 7306.25</li>
+<li>Stop Loss: tactical 7400.00 (15.75 risk from the 7384.25 entry)</li>
+<li>R:R: T1 1.5 · T2 2.7 · T3 5.0</li>
+</ul>
+<p>Favoured: <span class="d-SHORT">SHORT</span></p>
+</article><article class="rank" data-rank="3"><h3 id="full-scenarios-rank-3-7418-00-overnight-high-breaks-long">RANK 3 — 7418.00 · overnight high breaks → <span class="d-LONG">LONG</span></h3><p>Two 30-min closes above the overnight high open the EMA50 / <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr> / selling-tail band and the naked POC.</p>
+<ul>
+<li>Trigger: two 30-min closes above 7418.00.</li>
+<li>Entry: long ≈ 7418.00</li>
+<li>Target: T1 7446.75 · T2 7470.00 · T3 7500.75</li>
+<li>Stop Loss: tactical 7398.00 (20.00 risk from the 7418.00 entry)</li>
+<li>R:R: T1 1.4 · T2 2.6 · T3 4.1</li>
+</ul>
+<p>Favoured: <span class="d-LONG">LONG</span></p>
+</article><article class="rank" data-rank="4"><h3 id="full-scenarios-rank-4-7354-50-overnight-low-fails-short">RANK 4 — 7354.50 · overnight low fails → <span class="d-SHORT">SHORT</span></h3><p>A 30-min close below the overnight low breaks the Dec-18 POC / <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> support; the thin HVN, the <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> and the daily EMA20 come next.</p>
+<ul>
+<li>Trigger: a 30-min close below 7354.50.</li>
+<li>Entry: short ≈ 7354.50</li>
+<li>Target: T1 7330.00 · T2 7306.25 · T3 7294.00</li>
+<li>Stop Loss: tactical 7374.00 (19.50 risk from the 7354.50 entry)</li>
+<li>R:R: T1 1.3 · T2 2.5 · T3 3.1</li>
+</ul>
+<p>Favoured: <span class="d-SHORT">SHORT</span></p>
+</article></div></details><details class="sec" id="alerts"><summary><h2>Alerts — ES1! / MES1! (4 levels)</h2><span class="hint">repeating level alerts</span></summary><div class="sec-body"><div class="tw"><table>
+<thead>
+<tr>
+<th>★</th>
+<th>Level</th>
+<th>Name</th>
+<th><span class="d-LONG">LONG</span></th>
+<th><span class="d-SHORT">SHORT</span></th>
+<th>ID</th>
+</tr>
+</thead>
+<tbody><tr class="star">
+<td>★</td>
+<td>7393.25</td>
+<td>Dec-18 <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr> / <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr> holds</td>
+<td>T1 7418.00 T2 7446.75 T3 7470.00 SL 7372.00</td>
+<td>—</td>
+<td>ES-M1</td>
+</tr>
+<tr>
+<td></td>
+<td>7384.25</td>
+<td>Back inside Dec-18 value</td>
+<td>—</td>
+<td>T1 7360.75 T2 7342.25 T3 7306.25 SL 7400.00</td>
+<td>ES-M2</td>
+</tr>
+<tr>
+<td></td>
+<td>7418.00</td>
+<td>Overnight high breaks</td>
+<td>T1 7446.75 T2 7470.00 T3 7500.75 SL 7398.00</td>
+<td>—</td>
+<td>ES-M3</td>
+</tr>
+<tr>
+<td></td>
+<td>7354.50</td>
+<td>Overnight low fails</td>
+<td>—</td>
+<td>T1 7330.00 T2 7306.25 T3 7294.00 SL 7374.00</td>
+<td>ES-M4</td>
+</tr>
+</tbody></table></div>
+</div></details>
+<footer>Built from ES1-structured-2026-12-21.md · 2026-12-21 14:07 UTC</footer>
+</div>
+<script type="application/json" id="report-data">{"key":"ES","ticker":"ES","decimals":2,"last":7408,"star":7393.25,"favoured":"LONG","atr30":9.25,"atrD":152.75,"ladder":[{"side":"up","p":[7418],"src":"Overnight high","cls":"target","dec":false},{"side":"up","p":[7446.75,7450.5],"src":"Naked selling tail + daily / 30-min LVN 7447.75 + daily EMA50 7449.50 + naked VAL 7450.50","cls":"target","dec":false},{"side":"up","p":[7468.75,7475],"src":"Daily HVN + naked POC 7470.00 + 30-min HVN","cls":"target","dec":false},{"side":"up","p":[7489.5,7495.5],"src":"Naked VAH + daily EMA200 7492.00 + selling tail","cls":"target","dec":false},{"side":"up","p":[7500.75],"src":"Naked weak high","cls":"target","dec":false},{"side":"up","p":[7523],"src":"Daily LVN","cls":"target","dec":false},{"side":"down","p":[7407.75],"src":"Naked VAH (RTH; traded overnight)","cls":"pass","dec":false},{"side":"down","p":[7384.25,7393.25],"src":"Dec-18 VAH / selling tail 7384.25 + daily LVN 7386.50 + 30-min LVN 7393.25","cls":"target","dec":true},{"side":"down","p":[7373],"src":"Overnight pullback low (23:00 CT)","cls":"target","dec":false},{"side":"down","p":[7354.5,7364.75],"src":"Overnight low + 30-min HVN 7355.00 + Dec-18 POC 7360.75 + daily EMA300","cls":"target","dec":false},{"side":"down","p":[7342.25,7348.25],"src":"Dec-18 single prints","cls":"target","dec":false},{"side":"down","p":[7330],"src":"Daily HVN (thin)","cls":"target","dec":false},{"side":"down","p":[7306.25],"src":"Dec-18 VAL (week-ahead ★)","cls":"target","dec":false},{"side":"down","p":[7294,7300.25],"src":"Daily EMA20 + 30-min LVN 7298.75 + daily LVN 7299.50 + single print 7300.25","cls":"target","dec":false},{"side":"down","p":[7267.25],"src":"Dec-18 buying tail","cls":"target","dec":false}],"alerts":[{"star":true,"level":7393.25,"name":"Dec-18 VAH / LVN holds","long":{"t":[7418,7446.75,7470],"sl":7372},"short":null},{"star":false,"level":7384.25,"name":"Back inside Dec-18 value","long":null,"short":{"t":[7360.75,7342.25,7306.25],"sl":7400}},{"star":false,"level":7418,"name":"Overnight high breaks","long":{"t":[7446.75,7470,7500.75],"sl":7398},"short":null},{"star":false,"level":7354.5,"name":"Overnight low fails","long":null,"short":{"t":[7330,7306.25,7294],"sl":7374}}],"scenarios":[{"rank":1,"slot":"","name":"7393.25 · Dec-18 VAH / LVN holds as support → LONG","star":true,"trigger":"","why":"Price accepted above Friday's value overnight. A first RTH pullback that holds the VAH, the selling tail and the LVNs keeps the open-above-value structure and points to the overnight high and the EMA50 band.","favoured":"LONG","branches":[{"label":"price tags 7384.25–7393.25 and a 30-min bar closes back above 7393.25.","dir":"LONG","entry":7393.25,"targets":[{"k":"T1","p":7418},{"k":"T2","p":7446.75},{"k":"T3","p":7470}],"runner":null,"stop":7372,"rr":1.2}]},{"rank":2,"slot":"","name":"7384.25 · back inside Dec-18 value → SHORT","star":false,"trigger":"","why":"If the open above value fails, a 30-min close back below the VAH returns price to Friday's value and its POC.","favoured":"SHORT","branches":[{"label":"a 30-min close below 7384.25.","dir":"SHORT","entry":7384.25,"targets":[{"k":"T1","p":7360.75},{"k":"T2","p":7342.25},{"k":"T3","p":7306.25}],"runner":null,"stop":7400,"rr":1.5}]},{"rank":3,"slot":"","name":"7418.00 · overnight high breaks → LONG","star":false,"trigger":"","why":"Two 30-min closes above the overnight high open the EMA50 / LVN / selling-tail band and the naked POC.","favoured":"LONG","branches":[{"label":"two 30-min closes above 7418.00.","dir":"LONG","entry":7418,"targets":[{"k":"T1","p":7446.75},{"k":"T2","p":7470},{"k":"T3","p":7500.75}],"runner":null,"stop":7398,"rr":1.4}]},{"rank":4,"slot":"","name":"7354.50 · overnight low fails → SHORT","star":false,"trigger":"","why":"A 30-min close below the overnight low breaks the Dec-18 POC / HVN support; the thin HVN, the VAL and the daily EMA20 come next.","favoured":"SHORT","branches":[{"label":"a 30-min close below 7354.50.","dir":"SHORT","entry":7354.5,"targets":[{"k":"T1","p":7330},{"k":"T2","p":7306.25},{"k":"T3","p":7294}],"runner":null,"stop":7374,"rr":1.3}]}]}</script>
+<script src="../assets/report.js?v=ebf186d6"></script>
+</body>
+</html>
