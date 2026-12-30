@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GC price map — 2026-12-30</title>
+<script>if (window.self !== window.top) document.documentElement.classList.add("framed");</script>
+<link rel="stylesheet" href="../assets/report.css?v=ebf186d6">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="crumbs">
+    <a href="../../index.html#futures/2026-12-30/GC">Trading Plans</a><span>/</span><span>Futures · Wed, Dec 30, 2026</span>
+    <nav class="sib" aria-label="Products"><a href="ES.html">ES</a><a href="NQ.html">NQ</a><a href="GC.html" aria-current="page">GC</a></nav>
+  </div>
+  <h1>GC1!<span class="desc">Gold futures · COMEX</span></h1>
+  <p class="snap">3548.6 at 07:57 CT Wed 2026-12-30 · Dec-29 daily close 3564.2 · GC1! = Feb-27 GCG2027 (quotes checked, within 0.4 on the same bar) · Overnight H/L 3583.0 / 3531.7 · Dec-29 full-session O/H/L 3609.2 / 3637.7 / 3550.2 · Plan for Wed Dec-30</p>
+  <div class="kpis"><div class="kpi"><span>Last</span><b>3548.6</b><small>30m ATR 8.6</small></div><div class="kpi star"><span>★ Level</span><b>3560.6</b><small>+12.0 from last · 1.40× 30m ATR</small></div><div class="kpi"><span>Favoured branch</span><b class="d-SHORT">▼ SHORT</b></div><div class="kpi"><span>Bias</span><b class="txt" title="BEARISH while below 3572.4 — a new low overnight, price below Dec-29 value, and under every daily and 30-min EMA.">BEARISH</b></div></div>
+</header>
+<nav class="toc" aria-label="Sections"><a href="#primary">Setup</a><a href="#desk">Map & planner</a><a href="#ranked">Scenarios</a><a href="#takeaway">Takeaway</a><a href="#long-term">Long-term</a><a href="#trend-vol">Trend &amp; vol</a><a href="#price-map">Price map</a><a href="#profile">Profile</a><a href="#structure">Structure</a><a href="#full-scenarios">Full scenarios</a><a href="#alerts">Alerts</a></nav>
+<section class="primary" id="primary">
+  <div class="lbl">★ Primary setup</div>
+  <p>★ <code>3560.6</code> — <span class="d-SHORT">SHORT</span>-favoured: sell a failed retest of the Dec-29 <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> / <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> and 30-min EMA50 at 3560.6–3567.7, stop 3574.0 (above the Dec-29 <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> 3572.4), targets 3531.7 → 3524.6 → 3482.0.</p>
+  <div class="notes"><h3>Changes since 2026-12-29</h3>
+<ul>
+<li>Same contract (GCG2027). This update adds the overnight session: high 3583.0 (00:00 CT bar), low 3531.7 (07:00 CT bar), a 51.3-point range. The 07:30 CT bar has bounced to 3551.6.</li>
+<li>The favoured side stays <span class="d-SHORT">SHORT</span>; the ★ moves down from 3572.4 to 3560.6.</li>
+<li>Dec-29 evening plan results: RANK 1 (short 3572.4) triggered on the 23:00 CT bar (close 3571.7) and was <strong>stopped out</strong> when the 00:00 CT bar traded exactly 3583.0; price fell to 3531.7 afterwards. RANK 3 (long 3552.6) triggered on the 17:30 CT bar (close 3552.7) and was <strong>stopped out</strong> at 3543.0 on the 19:00 CT bar (low 3541.3). RANK 2 (short 3550.2) triggered on the 06:00 CT close (closes 3544.3 and 3538.0); neither its T1 3524.6 nor its stop 3562.0 has traded. RANK 4 did not trigger.</li>
+<li>Levels taken out overnight: the Dec-29 session low 3550.2, the buying tail 3552.6 and the 30-min HVN 3555.1.</li>
+<li>Daily EMAs re-read: EMA20 3672.3, EMA50 3820.7, EMA100 4006.7, EMA200 4175.8, EMA300 4179.9; daily ATR 91.2 (was 88.3). 30-min ATR ≈ 8.6 (was 7.4); 30-min EMA20 3554.5, EMA50 3567.7, EMA100 3584.1, EMA200 3604.1.</li>
+</ul>
+</div>
+</section>
+
+
+<section class="desk" id="desk">
+  <div class="desk-grid">
+    <div class="card map-card" id="map-card">
+      <div class="card-head">
+        <h2>Price map</h2>
+        <div class="seg" id="zoomSeg" role="group" aria-label="Map range">
+          <button type="button" data-zoom="plan" aria-pressed="true">This plan</button>
+          <button type="button" data-zoom="levels" aria-pressed="false">All levels</button>
+          <button type="button" data-zoom="wide" aria-pressed="false">±2 daily ATR</button>
+        </div>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="k-line k-price"></i>Last price</span>
+        <span><i class="k-star">★</i>Decision level</span>
+        <span><i class="k-line"></i>Alert level</span>
+        <span><i class="k-dot k-long"></i>Long targets</span>
+        <span><i class="k-dot k-short"></i>Short targets</span>
+        <span><i class="k-zone"></i>Thin zone / risk</span>
+      </div>
+      <div class="map-wrap"><svg id="map" role="img" aria-label="Price map"></svg><div class="tip" id="tip" hidden></div></div>
+      <p class="map-note">Hover a line for its source; click an alert level to plan it. Every level is also in the <a href="#price-map">Price map</a> tables.</p>
+    </div>
+    <div class="card plan-card">
+      <div class="card-head"><h2>Trade planner</h2><span class="sub">4 alert levels</span></div>
+      <div class="lvls" id="lvls" role="listbox" aria-label="Alert levels"></div>
+      <div class="plan-ctl">
+        <div class="seg" id="dirSeg" role="group" aria-label="Direction">
+          <button type="button" data-dir="long">▲ Long</button>
+          <button type="button" data-dir="short">▼ Short</button>
+          <button type="button" data-dir="both">Both</button>
+        </div>
+        <span class="note">R measured from the level — your fill is the confirming 30-min close.</span>
+      </div>
+      <div id="planOut"></div>
+      <div class="popup" id="popupBox">
+        <div class="popup-head"><span>Alert text</span><button type="button" class="btn" id="copyBtn">Copy</button></div>
+        <pre id="popupText"></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scen" id="ranked">
+  <div class="card">
+    <div class="card-head"><h2>Ranked scenarios</h2><span class="sub">best first · ★ = today's A+ level</span></div>
+    <div class="rank-tabs" id="rankTabs" role="tablist" aria-label="Scenarios"></div>
+    <div id="rankOut"></div>
+  </div>
+</section>
+<details class="sec" id="takeaway" open><summary><h2>7. Final Takeaway</h2></summary><div class="sec-body"><ul>
+<li><strong>Current bias:</strong> BEARISH while below 3572.4 — a new low overnight, price below Dec-29 value, and under every daily and 30-min EMA.</li>
+<li>Best levels to monitor: 3560.6–3567.7 and 3572.4 above; 3531.7 and 3519.8–3524.6 below.</li>
+<li>Primary risk: The 07:30 CT bounce was sharp, and a move back over the <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> would trap late sellers.</li>
+<li>Highest-probability setup: RANK 1, a short on a failed retest of 3560.6.</li>
+</ul>
+</div></details><details class="sec" id="long-term"><summary><h2>1. Long-Term Context</h2></summary><div class="sec-body"><ul>
+<li>Major HVNs (daily AVP, anchor Mar-2020; carried from Dec-29): 4430.9 · 4223.4 · 3911.0 · 3634.4 · 3271.9 · 3031.0 · 2811.6 · 2461.1. LVNs: 4271.1 · 3872.9 · 3522.3 · 3322.0.</li>
+<li>Price vs HVNs: below the daily <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr> 3634.4 and just under the 30-min HVN 3555.1; the next 30-min HVN below is 3475.2.</li>
+<li>Long-term bias: Bearish. Price is under every daily EMA and below the 3634.4 HVN.</li>
+</ul>
+</div></details><details class="sec" id="trend-vol"><summary><h2>2. Daily Trend &amp; Volatility</h2></summary><div class="sec-body"><ul>
+<li>Trend: Down (MA Explorer &quot;Bearish Trend&quot; on daily and 30-min).</li>
+<li>MA slope: EMA20 3672.3 · EMA50 3820.7 · EMA100 4006.7 · EMA200 4175.8 · EMA300 4179.9. Price is below all five.</li>
+<li><abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr>: 91.2 (2.6% of price) — normal.</li>
+<li>30-min ATR ≈ 8.6</li>
+<li>Environment classification: Downtrend, with a new low overnight.</li>
+<li>Unfilled gaps: None.</li>
+</ul>
+</div></details><details class="sec" id="price-map"><summary><h2>3. Key Price Map</h2><span class="hint">full ladders, profile tables, naked levels</span></summary><div class="sec-body"><div class="sub"><h3 id="price-map-upside-ladder-from-3548-6">🔼 UPSIDE LADDER (from 3548.6)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Source</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3550.2 – 3555.1</td>
+<td>Dec-29 session low + <abbr title="Excess at a low — a finished, decisive rejection. Trade against it with confidence.">buying tail</abbr> 3552.6 + 30-min EMA20 3554.5 + 30-min <abbr title="High-volume node — heavy trade at a price: acceptance, price slows here (Law 9).">HVN</abbr></td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td><strong>3560.6 – 3567.7</strong></td>
+<td>Dec-29 <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> + <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> + 30-min EMA50</td>
+<td>★ DECISION</td>
+</tr>
+<tr>
+<td>3572.4</td>
+<td>Dec-29 <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3583.0 – 3587.0</td>
+<td>Overnight high + 30-min EMA100 3584.1 + Dec-29 single print</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3597.4</td>
+<td>Dec-29 <abbr title="Value Area High — top of the range where ~70% of the session traded.">VAH</abbr></td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3604.1 – 3606.5</td>
+<td>30-min EMA200 + Dec-29 <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> 3604.6 + Dec-28 VAH</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3611.5</td>
+<td>Dec-28 <abbr title="Unfinished high — a repair magnet likely to be revisited.">weak high</abbr></td>
+<td class="k-pass">PASS-THROUGH</td>
+</tr>
+<tr>
+<td>3619.4</td>
+<td>Dec-23 POC</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3630.0 – 3638.4</td>
+<td>Daily HVN 3634.4 + 30-min HVN 3633.1 + Dec-23 single print, <abbr title="Where the prior session's closing spike began. Open above = support; below = rejected.">spike base</abbr> and VAH + Dec-29 session high 3637.7</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3643.0 – 3646.0</td>
+<td>Dec-24 buying tail, VAL 3645.0 and POC</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3668.0 – 3672.3</td>
+<td>Dec-18 POC + daily EMA20</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+</tbody></table></div>
+</div><div class="sub"><h3 id="price-map-downside-ladder-from-3548-6">🔽 DOWNSIDE LADDER (from 3548.6)</h3><div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Source</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3531.7</td>
+<td>Overnight low</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3519.8 – 3524.6</td>
+<td>30-min <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr> + daily LVN 3522.3 + naked single print</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3475.2 – 3482.0</td>
+<td>Naked POC + 30-min HVN</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+<tr>
+<td>3460.2</td>
+<td>Naked VAL + buying tail</td>
+<td class="k-tgt">TARGET</td>
+</tr>
+</tbody></table></div>
+</div></div></details><details class="sec" id="profile"><summary><h2>4. Market Profile Context</h2></summary><div class="sec-body"><ul>
+<li>Value Area Relationship: Dec-29 VA 3560.6–3597.4 — Lower than Dec-28 (3599.7–3606.5), no overlap. Price is below Dec-29 value.</li>
+<li>Balance or Imbalance: Imbalanced: a bounce to 3583.0, then a steady decline from 01:00 to 07:30 CT.</li>
+<li>Acceptance / Rejection notes: The bounce was sold inside Dec-29 value. The 07:30 CT bar has recovered from 3532.4 to 3551.6, back at the broken Dec-29 low.</li>
+<li>Structural anomalies: Single prints 3560.6 and 3587.0 and <abbr title="Excess at a high — a finished, decisive rejection. Trade against it with confidence.">selling tail</abbr> 3604.6 above; naked <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> 3524.6 below.</li>
+</ul>
+</div></details><details class="sec" id="structure"><summary><h2>5. Market Structure Summary</h2></summary><div class="sec-body"><ul>
+<li>HH/HL or LH/LL: Lower highs and lower lows on daily; overnight made a lower low at 3531.7 after a lower high at 3583.0.</li>
+<li>Range behavior: Overnight range about 0.56 daily <abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr>.</li>
+<li>Current structural position: Below Dec-29 value and every 30-min EMA, retesting the broken Dec-29 low from below.</li>
+<li>Structural bias: Bearish.</li>
+</ul>
+</div></details><details class="sec" id="full-scenarios"><summary><h2>6. Forward Scenarios — Ranked</h2><span class="hint">all six in full</span></summary><div class="sec-body"><article class="rank star" data-rank="1"><h3 id="full-scenarios-rank-1-3560-6-dec-29-value-low-30-min-ema50-rejects-short">★ RANK 1 — 3560.6 · Dec-29 value low / 30-min EMA50 rejects → <span class="d-SHORT">SHORT</span></h3><p>The Dec-29 low broke and price is under value. A bounce into the value low that fails points back to the overnight low and then the thin area near 3520.</p>
+<ul>
+<li>Trigger: a 30-min bar trades up into 3560.6–3567.7 or slightly higher and closes back below 3560.6, without trading at 3574.0.</li>
+<li>Entry: short ≈ 3560.6</li>
+<li>Target: T1 3531.7 · T2 3524.6 · T3 3482.0</li>
+<li>Stop Loss: tactical 3574.0 (13.4 risk from the 3560.6 entry), above the Dec-29 <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> 3572.4</li>
+<li>R:R: T1 2.2 · T2 2.7 · T3 5.9</li>
+</ul>
+<p>Favoured: <span class="d-SHORT">SHORT</span></p>
+</article><article class="rank" data-rank="2"><h3 id="full-scenarios-rank-2-3531-7-overnight-low-lost-short">RANK 2 — 3531.7 · Overnight low lost → <span class="d-SHORT">SHORT</span></h3><p>Two 30-min closes below the overnight low open the low-volume area. Expect a possible pause at 3519.8–3524.6 before T1.</p>
+<ul>
+<li>Trigger: two 30-min closes below 3531.7.</li>
+<li>Entry: short ≈ 3531.7</li>
+<li>Target: T1 3482.0 · T2 3475.2 · T3 3460.2</li>
+<li>Stop Loss: tactical 3545.0 (13.3 risk from the 3531.7 entry), above the 06:30 CT bar high 3542.4</li>
+<li>R:R: T1 3.7 · T2 4.2 · T3 5.4</li>
+</ul>
+<p>Favoured: <span class="d-SHORT">SHORT</span></p>
+</article><article class="rank" data-rank="3"><h3 id="full-scenarios-rank-3-3524-6-single-print-low-volume-area-holds-long">RANK 3 — 3524.6 · Single print / low-volume area holds → <span class="d-LONG">LONG</span></h3><p>Against the trend. A flush into the naked <abbr title="One-timeframe zone left by a fast move; revisits travel fast.">single print</abbr> and <abbr title="Low-volume node — thin trade: rejection, price moves fast through it (Law 9).">LVN</abbr> that is bought back can rotate price to the broken Dec-29 low.</p>
+<ul>
+<li>Trigger: a 30-min bar trades into 3519.8–3524.6 and closes back above 3524.6, without trading at 3511.0.</li>
+<li>Entry: long ≈ 3524.6</li>
+<li>Target: T1 3550.2 · T2 3560.6 · T3 3572.4</li>
+<li>Stop Loss: tactical 3511.0 (13.6 risk from the 3524.6 entry), about one 30-min <abbr title="Average True Range. Stops here are sized ~0.5× the 30-minute ATR.">ATR</abbr> below the 30-min LVN 3519.8</li>
+<li>R:R: T1 1.9 · T2 2.6 · T3 3.5</li>
+</ul>
+<p>Favoured: <span class="d-LONG">LONG</span></p>
+</article><article class="rank" data-rank="4"><h3 id="full-scenarios-rank-4-3572-4-dec-29-poc-reclaimed-long">RANK 4 — 3572.4 · Dec-29 POC reclaimed → <span class="d-LONG">LONG</span></h3><p>Two 30-min closes above the Dec-29 POC would make the overnight low a failed breakdown. The overnight high 3583.0 and 30-min EMA100 3584.1 are in the way before T1.</p>
+<ul>
+<li>Trigger: two 30-min closes above 3572.4.</li>
+<li>Entry: long ≈ 3572.4</li>
+<li>Target: T1 3587.0 · T2 3597.4 · T3 3619.4</li>
+<li>Stop Loss: tactical 3559.0 (13.4 risk from the 3572.4 entry), below the Dec-29 <abbr title="Value Area Low — bottom of the value area.">VAL</abbr> 3560.6</li>
+<li>R:R: T1 1.1 · T2 1.9 · T3 3.5</li>
+</ul>
+<p>Favoured: <span class="d-LONG">LONG</span></p>
+</article></div></details><details class="sec" id="alerts"><summary><h2>Alerts — GC1! (4 levels)</h2><span class="hint">repeating level alerts</span></summary><div class="sec-body"><div class="tw"><table>
+<thead>
+<tr>
+<th>★</th>
+<th>Level</th>
+<th>Name</th>
+<th><span class="d-LONG">LONG</span></th>
+<th><span class="d-SHORT">SHORT</span></th>
+<th>ID</th>
+</tr>
+</thead>
+<tbody><tr class="star">
+<td>★</td>
+<td>3560.6</td>
+<td>Dec-29 value low / 30-min EMA50 rejects</td>
+<td>—</td>
+<td>T1 3531.7 T2 3524.6 T3 3482.0 SL 3574.0</td>
+<td>GC-1</td>
+</tr>
+<tr>
+<td></td>
+<td>3531.7</td>
+<td>Overnight low lost</td>
+<td>—</td>
+<td>T1 3482.0 T2 3475.2 T3 3460.2 SL 3545.0</td>
+<td>GC-2</td>
+</tr>
+<tr>
+<td></td>
+<td>3524.6</td>
+<td><abbr title="One-timeframe zone left by a fast move; revisits travel fast.">Single print</abbr> / low-volume area holds</td>
+<td>T1 3550.2 T2 3560.6 T3 3572.4 SL 3511.0</td>
+<td>—</td>
+<td>GC-3</td>
+</tr>
+<tr>
+<td></td>
+<td>3572.4</td>
+<td>Dec-29 <abbr title="Point of Control — the most-traded price; a magnet.">POC</abbr> reclaimed</td>
+<td>T1 3587.0 T2 3597.4 T3 3619.4 SL 3559.0</td>
+<td>—</td>
+<td>GC-4</td>
+</tr>
+</tbody></table></div>
+</div></details>
+<footer>Built from GC1-structured-2026-12-30.md · 2026-12-30 14:00 UTC</footer>
+</div>
+<script type="application/json" id="report-data">{"key":"GC","ticker":"GC1!","decimals":1,"last":3548.6,"star":3560.6,"favoured":"SHORT","atr30":8.6,"atrD":91.2,"ladder":[{"side":"up","p":[3550.2,3555.1],"src":"Dec-29 session low + buying tail 3552.6 + 30-min EMA20 3554.5 + 30-min HVN","cls":"pass","dec":false},{"side":"up","p":[3560.6,3567.7],"src":"Dec-29 VAL + single print + 30-min EMA50","cls":"target","dec":true},{"side":"up","p":[3572.4],"src":"Dec-29 POC","cls":"target","dec":false},{"side":"up","p":[3583,3587],"src":"Overnight high + 30-min EMA100 3584.1 + Dec-29 single print","cls":"target","dec":false},{"side":"up","p":[3597.4],"src":"Dec-29 VAH","cls":"target","dec":false},{"side":"up","p":[3604.1,3606.5],"src":"30-min EMA200 + Dec-29 selling tail 3604.6 + Dec-28 VAH","cls":"target","dec":false},{"side":"up","p":[3611.5],"src":"Dec-28 weak high","cls":"pass","dec":false},{"side":"up","p":[3619.4],"src":"Dec-23 POC","cls":"target","dec":false},{"side":"up","p":[3630,3638.4],"src":"Daily HVN 3634.4 + 30-min HVN 3633.1 + Dec-23 single print, spike base and VAH + Dec-29 session high 3637.7","cls":"target","dec":false},{"side":"up","p":[3643,3646],"src":"Dec-24 buying tail, VAL 3645.0 and POC","cls":"target","dec":false},{"side":"up","p":[3668,3672.3],"src":"Dec-18 POC + daily EMA20","cls":"target","dec":false},{"side":"down","p":[3531.7],"src":"Overnight low","cls":"target","dec":false},{"side":"down","p":[3519.8,3524.6],"src":"30-min LVN + daily LVN 3522.3 + naked single print","cls":"target","dec":false},{"side":"down","p":[3475.2,3482],"src":"Naked POC + 30-min HVN","cls":"target","dec":false},{"side":"down","p":[3460.2],"src":"Naked VAL + buying tail","cls":"target","dec":false}],"alerts":[{"star":true,"level":3560.6,"name":"Dec-29 value low / 30-min EMA50 rejects","long":null,"short":{"t":[3531.7,3524.6,3482],"sl":3574}},{"star":false,"level":3531.7,"name":"Overnight low lost","long":null,"short":{"t":[3482,3475.2,3460.2],"sl":3545}},{"star":false,"level":3524.6,"name":"Single print / low-volume area holds","long":{"t":[3550.2,3560.6,3572.4],"sl":3511},"short":null},{"star":false,"level":3572.4,"name":"Dec-29 POC reclaimed","long":{"t":[3587,3597.4,3619.4],"sl":3559},"short":null}],"scenarios":[{"rank":1,"slot":"","name":"3560.6 · Dec-29 value low / 30-min EMA50 rejects → SHORT","star":true,"trigger":"","why":"The Dec-29 low broke and price is under value. A bounce into the value low that fails points back to the overnight low and then the thin area near 3520.","favoured":"SHORT","branches":[{"label":"a 30-min bar trades up into 3560.6–3567.7 or slightly higher and closes back below 3560.6, without trading at 3574.0.","dir":"SHORT","entry":3560.6,"targets":[{"k":"T1","p":3531.7},{"k":"T2","p":3524.6},{"k":"T3","p":3482}],"runner":null,"stop":3574,"rr":2.2}]},{"rank":2,"slot":"","name":"3531.7 · Overnight low lost → SHORT","star":false,"trigger":"","why":"Two 30-min closes below the overnight low open the low-volume area. Expect a possible pause at 3519.8–3524.6 before T1.","favoured":"SHORT","branches":[{"label":"two 30-min closes below 3531.7.","dir":"SHORT","entry":3531.7,"targets":[{"k":"T1","p":3482},{"k":"T2","p":3475.2},{"k":"T3","p":3460.2}],"runner":null,"stop":3545,"rr":3.7}]},{"rank":3,"slot":"","name":"3524.6 · Single print / low-volume area holds → LONG","star":false,"trigger":"","why":"Against the trend. A flush into the naked single print and LVN that is bought back can rotate price to the broken Dec-29 low.","favoured":"LONG","branches":[{"label":"a 30-min bar trades into 3519.8–3524.6 and closes back above 3524.6, without trading at 3511.0.","dir":"LONG","entry":3524.6,"targets":[{"k":"T1","p":3550.2},{"k":"T2","p":3560.6},{"k":"T3","p":3572.4}],"runner":null,"stop":3511,"rr":1.9}]},{"rank":4,"slot":"","name":"3572.4 · Dec-29 POC reclaimed → LONG","star":false,"trigger":"","why":"Two 30-min closes above the Dec-29 POC would make the overnight low a failed breakdown. The overnight high 3583.0 and 30-min EMA100 3584.1 are in the way before T1.","favoured":"LONG","branches":[{"label":"two 30-min closes above 3572.4.","dir":"LONG","entry":3572.4,"targets":[{"k":"T1","p":3587},{"k":"T2","p":3597.4},{"k":"T3","p":3619.4}],"runner":null,"stop":3559,"rr":1.1}]}]}</script>
+<script src="../assets/report.js?v=ebf186d6"></script>
+</body>
+</html>
